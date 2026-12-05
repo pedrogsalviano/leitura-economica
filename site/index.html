@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rio Brembo — dados (página provisória)</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 1.5rem auto; max-width: 46rem; padding: 0 1rem; color: #1b2a22; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  td, th { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #ddd; vertical-align: top; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  small { color: #5a6b62; }
+</style>
+</head>
+<body>
+<h1>Rio Brembo</h1>
+<p>Página provisória da Fase 2: prova de que o pipeline publica os dados. O site de verdade vem na próxima fase.</p>
+<p id="estado">Carregando…</p>
+<table id="tabela" hidden>
+  <thead><tr><th>Indicador</th><th>Valor</th><th>Referência e fonte</th></tr></thead>
+  <tbody></tbody>
+</table>
+<p><small>Arquivos: <a href="data/latest.json">latest.json</a> · <a href="data/status.json">status.json</a> ·
+<a href="data/calendario.json">calendario.json</a> · <a href="data/verificacao.json">verificacao.json</a></small></p>
+<script>
+fetch("data/latest.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  const corpo = document.querySelector("#tabela tbody");
+  for (const c of d.indicadores) {
+    const tr = document.createElement("tr");
+    const celulas = c.disponivel
+      ? [c.rotulo, c.ultimo_valor.toLocaleString("pt-BR") + " " + c.unidade, c.data_referencia + " · " + c.fonte + " · " + c.codigo]
+      : [c.rotulo, "—", "ainda sem dados"];
+    celulas.forEach((t, i) => { const td = document.createElement("td"); td.textContent = t; if (i === 1) td.className = "n"; tr.appendChild(td); });
+    corpo.appendChild(tr);
+  }
+  document.getElementById("tabela").hidden = false;
+  document.getElementById("estado").textContent = "Dados gerados em " + new Date(d.gerado_em).toLocaleString("pt-BR");
+}).catch(e => { document.getElementById("estado").textContent = "Não foi possível ler os dados: " + e; });
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+# Projeto Rio Brembo
+
+## O que é
+Um site público e gratuito, bilíngue (pt-BR padrão, inglês por botão), chamado **Rio Brembo**,
+que dá uma leitura contínua da saúde da economia brasileira, com uma seção resumida dos EUA.
+Referência de funcionamento: https://econvitals.org/ (estudar a fundo o que mostra, como organiza
+e como atualiza; NÃO copiar marca, textos ou identidade visual, pois o Rio Brembo é um produto próprio).
+
+## Público
+Público geral. Cada seção abre com perguntas em linguagem simples respondidas com 2–3 números
+(como as "4 perguntas" do econvitals) e, abaixo, tabelas e gráficos com a profundidade de um
+economista de banco central.
+
+## Regras de dados (inegociáveis)
+- Somente fontes OFICIAIS: BCB (SGS, Olinda/Focus, PTAX), IBGE (SIDRA), Tesouro Nacional
+  (Tesouro Direto, Resultado do Tesouro, dívida), Anbima (ETTJ, IMA, NTN-B), B3 (arquivos oficiais
+  de fechamento/ajustes), CAGED/MTE, ANP etc. EUA: BEA, BLS, U.S. Treasury, Federal Reserve Board,
+  FRED (St. Louis Fed), NY Fed, Atlanta Fed, Cleveland Fed, EIA.
+- Nada de Yahoo, Investing.com ou scraping de terceiros. Se não existir fonte oficial gratuita
+  para algo, declarar isso e propor a melhor alternativa oficial (ex.: fechamento D-1 em vez de intraday).
+- Toda série tem: fonte, código (ex.: SGS 433, SIDRA 1737/v63), URL do endpoint, frequência,
+  horário de divulgação (fuso de Brasília), defasagem típica e licença de uso.
+- Histórico desde 2013-01-01.
+- Toda tabela/gráfico do site mostra a nota de fonte e a data de referência do dado.
+
+## Arquitetura (decidida)
+- Repositório no GitHub, site estático no GitHub Pages.
+- Coleta: scripts Python (um conector por fonte) rodados por GitHub Actions agendado (cron, em UTC),
+  gravando JSON versionado em /data. O site só lê esses JSON.
+- Botão "Atualizar" no site: relê os JSON mais recentes (não chama APIs oficiais pelo navegador).
+- Chaves (ex.: FRED_API_KEY) só em GitHub Secrets, nunca no front-end.
+- Calendário de divulgações gerado a partir dos calendários oficiais (IBGE, BCB/Copom, BLS, BEA, FOMC).
+
+## Decisões da Fase 1 (Pedro, 05/12/2026)
+- D1: Anbima e B3 contam como fontes oficiais de mercado (ler os termos de uso antes de publicar).
+- D2: conta no FRED criada pelo Pedro. A chave da API é gerada por ele e fica só em GitHub Secrets
+  (FRED_API_KEY). Nunca usar nem gravar a senha da conta.
+- D3: coleta por cron do GitHub Actions, **uma vez ao dia, uma coleta por dado** (sem rodadas ao longo
+  do dia, por enquanto). Isso suspende a meta de "macro em até 30 min após a divulgação": o dado macro
+  aparece na coleta do dia seguinte. A meta de mercado D-1 às 07:00 de Brasília continua.
+- D4: confiança do consumidor = Fecomércio-SP via BCB (SGS 4393), com a origem declarada.
+- D5: versão 1 inclui dessazonalização própria do IPCA e Copom implícito na curva de DI; nowcast do PIB
+  fica para depois.
+- D6: seção EUA sem S&P 500, VIX, DXY e probabilidades do Fed.
+- Detalhes e evidências: docs/01-econvitals.md, docs/02-fontes.csv e .md, docs/03-horarios.md.
+
+## Pipeline (Fase 2)
+- Estrutura: /connectors (um módulo por fonte), /pipeline, /data (JSON publicados), /site, /tests, /docs.
+- Toda série publicada está em pipeline/catalogo.py. Esquema dos JSON: docs/04-esquema.md.
+- Rodar: `.venv\Scripts\python -m pipeline.executar` (incremental) ou `--completo` (desde 2013);
+  testes: `.venv\Scripts\python -m pytest tests -q`; aceite: `.venv\Scripts\python tests\verify_sources.py`.
+- tests/verify_sources.py não pode importar /connectors nem /pipeline (verificação independente).
+- Série com `verificacao_nome: "pendente"` não vai para o site sem aviso.
+- Relatório e pendências: docs/05-relatorio-fase2.md.
+
+## Design
+Estilo visual Rio Brembo (usar a skill `rio-brembo`): verde Grove, lima Zest, Oat/Paper,
+Red Hat Display + Hanken Grotesk. Mobile-first, sem rolagem horizontal, gráficos com download PNG.
+
+## Como trabalhar (padrão de ambição)
+- Antes de executar cada fase, liste: o que um economista-chefe de banco central / pesquisador do
+  BCB faria nesta etapa que não foi pedido; qual é a fonte mais bruta disponível; quais métodos e
+  ferramentas um profissional de ponta usaria. Incorpore isso ao plano.
+- Monte uma equipe de perspectivas e EXECUTE o trabalho de cada uma (não só o tom): economista
+  macro, econometrista, analista de renda fixa, engenheiro de dados, designer de informação e um
+  revisor cético (red team) que tenta achar números errados.
+- Metas exigentes: dado de mercado do dia útil anterior disponível às 07:00 de Brasília; dado macro
+  no site em até 30 min após a divulgação oficial; zero número sem fonte rastreável.
+- Verificação externa, nunca autoavaliação: scripts que comparam cada valor publicado com a fonte
+  oficial e testes automatizados que falham se algo divergir.
+- Ao final de cada fase: resumo do que foi feito, o que ficou de fora, riscos, e PARE para revisão.

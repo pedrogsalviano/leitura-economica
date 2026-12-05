@@ -1,0 +1,171 @@
+name: Coleta diária
+
+# Decisão D3: UMA coleta por dia, uma chamada por dado. Horários em UTC (Brasília = UTC-3).
+#
+# Limitações conhecidas do cron do GitHub e como são tratadas aqui:
+# - atraso: o agendador é "melhor esforço" e pode atrasar minutos ou dezenas de minutos. Por isso o
+#   horário é 09:30 UTC (06:30 BRT), fora de hora cheia e com folga para a meta das 07:00 BRT;
+# - execução pulada: uma segunda entrada às 12:30 UTC serve só de rede de segurança. Ela verifica
+#   se a coleta do dia já aconteceu e, se sim, termina sem coletar nada;
+# - desativação por inatividade: workflows agendados são desligados após 60 dias sem atividade no
+#   repositório. O commit diário dos dados já conta como atividade e, além disso, o último passo
+#   reativa o workflow pela API a cada execução.
+on:
+  schedule:
+    - cron: "30 9 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      completo:
+        description: "Carga histórica completa desde 2013 (confere revisões)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      rodou: ${{ steps.decidir.outputs.rodar }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decidir se coleta
+        id: decidir
+        run: |
+          rodar=true
+          if [ "${{ github.event.schedule }}" = "30 12 * * *" ]; then
+            ultima=$(jq -r '.gerado_em // ""' data/status.json 2>/dev/null | cut -c1-10)
+            if [ "$ultima" = "$(date -u +%F)" ]; then
+              echo "A coleta de hoje ($ultima) já rodou; rede de segurança não precisa agir."
+              rodar=false
+            else
+              echo "::warning::A coleta das 09:30 UTC não rodou hoje (última: ${ultima:-nunca}). Coletando agora."
+            fi
+          fi
+          # domingo: a coleta do dia é a carga completa, que também detecta revisões no histórico
+          completo="${{ inputs.completo }}"
+          if [ "$(date -u +%u)" = "7" ]; then completo=true; fi
+          echo "rodar=$rodar" >> "$GITHUB_OUTPUT"
+          echo "completo=$completo" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.decidir.outputs.rodar == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        if: steps.decidir.outputs.rodar == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Testes unitários
+        if: steps.decidir.outputs.rodar == 'true'
+        run: python -m pytest tests -q
+
+      - name: Coletar
+        if: steps.decidir.outputs.rodar == 'true'
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: |
+          if [ "${{ steps.decidir.outputs.completo }}" = "true" ]; then
+            python -m pipeline.executar --completo
+          else
+            python -m pipeline.executar
+          fi
+
+      - name: Verificação externa (30 valores conferidos na fonte)
+        id: verificar
+        if: steps.decidir.outputs.rodar == 'true'
+        continue-on-error: true
+        env:
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: python tests/verify_sources.py --n 30 --relatorio data/verificacao.json
+
+      - name: Gravar os JSON no repositório
+        if: steps.decidir.outputs.rodar == 'true'
+        run: |
+          git config user.name "rio-brembo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -q -m "dados: coleta de $(date -u +%F)"
+            git pull -q --rebase origin "${{ github.ref_name }}"
+            git push -q origin "HEAD:${{ github.ref_name }}"
+          fi
+
+      - name: Abrir alerta (issue) se algo falhou
+        if: steps.decidir.outputs.rodar == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERIFICACAO: ${{ steps.verificar.outcome }}
+        run: |
+          n=$(jq '.alertas | length' data/_alertas.json)
+          if [ "$n" = "0" ] && [ "$VERIFICACAO" != "failure" ]; then
+            echo "Sem alertas."
+            exit 0
+          fi
+          {
+            echo "Coleta de $(date -u +'%F %H:%M') UTC — execução ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            if [ "$VERIFICACAO" = "failure" ]; then
+              echo "**A verificação externa falhou**: nem todos os 30 valores sorteados conferiram com a fonte oficial."
+              jq -r '.resultados[] | select(.confere | not) | "- `\(.serie)` em \(.data): publicado \(.publicado), fonte \(.oficial) \(.erro // "")"' data/verificacao.json 2>/dev/null || true
+              echo
+            fi
+            if [ "$n" != "0" ]; then
+              echo "**$n alerta(s) do pipeline** (o último JSON válido de cada série foi mantido):"
+              jq -r '.alertas[] | "- `\(.serie)` — \(.tipo): \(.mensagem)"' data/_alertas.json
+            fi
+          } > corpo.md
+          gh label create alerta-dados --color B60205 --description "Aberto automaticamente pela coleta" --force
+          aberta=$(gh issue list --label alerta-dados --state open --json number --jq '.[0].number // empty')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file corpo.md
+          else
+            gh issue create --title "Alerta de dados — $(date -u +%F)" --label alerta-dados --body-file corpo.md
+          fi
+
+      - name: Montar o site (páginas + dados)
+        if: steps.decidir.outputs.rodar == 'true'
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r data _site/data
+          rm -f _site/data/_alertas.json
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.decidir.outputs.rodar == 'true'
+        with:
+          path: _site
+
+      - name: Manter o agendamento ativo
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/coleta.yml/enable" || true
+
+  publicar:
+    needs: coleta
+    if: needs.coleta.outputs.rodou == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

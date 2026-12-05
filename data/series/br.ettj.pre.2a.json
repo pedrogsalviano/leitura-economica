@@ -1,0 +1,31 @@
+{
+ "esquema": "1.0",
+ "id": "br.ettj.pre.2a",
+ "nome": "Juro prefixado - 2 ano(s) (ETTJ Anbima)",
+ "pais": "BR",
+ "secao": "juros",
+ "unidade": "% a.a.",
+ "frequencia": "diaria",
+ "fonte": "Anbima (ETTJ)",
+ "codigo": "ETTJ PRE / vertice 504 d.u.",
+ "url": "https://www.anbima.com.br/informacoes/est-termo/CZ.asp",
+ "licenca": "Anbima: termos de uso a confirmar antes de publicar (decisao D1)",
+ "verificacao_nome": "arquivo_oficial",
+ "derivada": false,
+ "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
+ "data_referencia": "2026-12-04",
+ "ultimo_valor": 13.904,
+ "valor_anterior": 13.8052,
+ "coletado_em": "2026-12-05T21:35:34+00:00",
+ "atualizado_em": "2026-12-05T21:11:31+00:00",
+ "proxima_divulgacao": null,
+ "n_observacoes": 6,
+ "observacoes": [
+  ["2026-11-27", 13.7223],
+  ["2026-11-30", 13.6071],
+  ["2026-12-01", 13.6919],
+  ["2026-12-02", 13.6605],
+  ["2026-12-03", 13.8052],
+  ["2026-12-04", 13.904]
+ ]
+}
