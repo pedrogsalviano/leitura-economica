@@ -1,11 +1,10 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-05T21:37:53+00:00",
+ "gerado_em": "2026-12-05T21:40:38+00:00",
  "resumo": {
-  "erro_fonte": 3,
-  "sem_novidade": 126
+  "sem_novidade": 129
  },
- "n_alertas": 3,
+ "n_alertas": 0,
  "series": {
   "br.caged.estoque": {
    "conector": "bcb_sgs",
@@ -1035,10 +1034,12 @@
   },
   "us.cpi_mediana": {
    "conector": "fred",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 3.6649805553,
+   "n_observacoes": 166,
    "idade_dias": 65
   },
   "us.cpi_nucleo.12m": {
@@ -1073,10 +1074,12 @@
   },
   "us.expectativa_inflacao_10a": {
    "conector": "fred",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 2.66630958,
+   "n_observacoes": 167,
    "idade_dias": 34
   },
   "us.fed.effr": {
@@ -1121,10 +1124,12 @@
   },
   "us.gdpnow": {
    "conector": "fred",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 3.1036,
+   "n_observacoes": 56,
    "idade_dias": 65
   },
   "us.participacao": {
