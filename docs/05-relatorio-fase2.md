@@ -1,7 +1,7 @@
 # 05 — Relatório da Fase 2: pipeline de dados
 
-Data: 05/12/2026. Estado: **pipeline rodando localmente e verificado; execução no GitHub Actions
-depende da criação do repositório** (ver §6).
+Data: 05/12/2026. Estado: **pipeline rodando localmente e no GitHub Actions, verificado nos dois**.
+Repositório: https://github.com/pedrogsalviano/rio-brembo — página: https://pedrogsalviano.github.io/rio-brembo/
 
 ## 1. O que foi construído
 
@@ -62,9 +62,9 @@ de 02/05/2013 e o Treasury de 5 anos de 10/09/2015).
 
 | Item | Situação |
 |---|---|
-| **Execução no GitHub Actions** | Os workflows estão escritos, mas **nunca rodaram**: o repositório remoto ainda não existe. Cron, commit automático, issue automática e deploy no Pages não foram testados. |
+| **Disparo pelo cron** | O workflow rodou duas vezes por disparo manual (ver §6). O disparo automático das 06:30 e a rede de segurança das 09:30 de Brasília ainda não aconteceram: conferir na manhã de 06/12. |
 | Dessazonalização do IPCA e Copom implícito (decisão D5) | Não implementados nesta fase. A matéria-prima do Copom implícito (curva de DI por vencimento) já é coletada. |
-| Séries do FRED (GDPNow, mediana do CPI, expectativa de 10 anos) | Conector pronto e testado com resposta simulada; nunca rodou de verdade por falta da chave. Os códigos das séries não foram conferidos. |
+| Séries do FRED | Resolvido depois: chave configurada, três séries coletadas desde 2013 e nomes conferidos no cadastro do FRED. O verificador externo ainda não sorteia séries do FRED. |
 | Núcleos EX3 e P55; média dos cinco núcleos | Os códigos continuam sem nome confirmado; não entraram. Entraram EX0, EX2, MS, MA e DP. |
 | Novo CAGED direto do MTE | Segue pelo espelho do BCB (estoque) e o saldo é calculado por diferença. Marcado `pendente`. |
 | Resultado do Tesouro, perfil da dívida, Brent, preços da ANP | Sem conector (planilhas XLS/XLSX). |
@@ -88,14 +88,17 @@ de 02/05/2013 e o Treasury de 5 anos de 10/09/2015).
 - **Uma coleta por dia** (decisão D3): se a execução das 06:30 e a rede de segurança das 09:30 de
   Brasília falharem, o site fica um dia parado.
 
-## 6. O que falta para rodar no GitHub Actions
+## 6. Execução no GitHub Actions (05/12/2026)
 
-1. Login no GitHub CLI (feito por você, no navegador).
-2. Confirmar nome e visibilidade do repositório. O GitHub Pages gratuito exige repositório público.
-3. Criar o repositório, enviar o código e ligar o Pages com origem "GitHub Actions".
-4. Cadastrar o segredo `FRED_API_KEY` (e, se quiser, `BLS_API_KEY`).
-5. Disparar a coleta manualmente uma vez e conferir: commit do robô, página no ar e issue de alerta.
+| Execução | Resultado |
+|---|---|
+| 1ª (manual) | Testes 40/40; coleta com **3 erros no FRED** (o segredo tinha sido gravado com quebra de linha no fim); verificação externa 30/30; commit do robô feito; página publicada; **issue de alerta aberta automaticamente** (nº 1). |
+| 2ª (manual, segredo corrigido) | 129 itens sem novidade, 0 alertas; verificação externa 30/30; duração 1 min 41 s. |
 
+Conferido de fora: a página e `data/latest.json` respondem HTTP 200, com os 12 cartões preenchidos.
+A falha da 1ª execução serviu de teste real do alerta. Ainda não testado: o disparo pelo cron, a
+rede de segurança, a carga completa de domingo e a rejeição de um dado inválido em produção (só nos
+testes unitários).
 ## 7. Como rodar
 
 ```
