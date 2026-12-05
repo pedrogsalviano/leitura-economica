@@ -1,4 +1,20 @@
 {
- "gerado_em": "2026-12-05T21:35:34+00:00",
- "alertas": []
+ "gerado_em": "2026-12-05T21:37:53+00:00",
+ "alertas": [
+  {
+   "serie": "us.gdpnow",
+   "tipo": "erro_fonte",
+   "mensagem": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '"
+  },
+  {
+   "serie": "us.cpi_mediana",
+   "tipo": "erro_fonte",
+   "mensagem": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '"
+  },
+  {
+   "serie": "us.expectativa_inflacao_10a",
+   "tipo": "erro_fonte",
+   "mensagem": "HTTP 400 em https://api.stlouisfed.org/fred/series/observations: '{\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not a 32 character alpha-numeric lower-case string.  Read https:\\\\/\\\\/fred.stlouisfed.org\\\\/docs\\\\/api\\\\/api_key.html for '"
+  }
+ ]
 }
