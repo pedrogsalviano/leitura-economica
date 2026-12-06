@@ -170,7 +170,7 @@ jobs:
           cp -r data _site/data
           rm -f _site/data/_alertas.json
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v3
         if: steps.decidir.outputs.rodar == 'true'
         with:
           path: _site
@@ -190,4 +190,4 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4
