@@ -61,7 +61,9 @@ export function quando(iso, comHora = true) {
 const memoria = new Map();
 export async function descobrirBase() {
   // No GitHub Pages os dados ficam em ./data; rodando da raiz do repositório, em ../data.
-  for (const base of ["data/", "../data/"]) {
+  // (a página /status/ fica uma pasta abaixo: ../data no Pages, ../../data localmente)
+  const candidatas = location.pathname.includes("/status") ? ["../data/", "../../data/"] : ["data/", "../data/"];
+  for (const base of candidatas) {
     try {
       const r = await fetch(base + "latest.json", { cache: "no-store" });
       if (r.ok) { estado.base = base; memoria.set("latest.json", r.json()); return; }
@@ -143,6 +145,7 @@ export function oficial(serie, { i = -1, casas = 2, sufixo = "", prefixo = "" } 
 /** O mesmo, para cartões de latest.json (que trazem só o último valor). */
 export function oficialCartao(c, casas, sufixo = "") {
   const marca = c.verificacao_nome === "derivada" ? "" : ` data-serie="${c.serie}" data-data="${c.data_referencia}" data-valor="${c.ultimo_valor}" data-casas="${casas}"`;
+  if (sufixo === "R$") return `<small>R$ </small><span${marca}>${num(c.ultimo_valor, casas)}</span>`;
   return `<span${marca}>${num(c.ultimo_valor, casas)}</span>${sufixo ? `<small> ${sufixo}</small>` : ""}`;
 }
 /** Observação mais recente com data <= alvo (para "há 12 meses", "fim do ano anterior"). */

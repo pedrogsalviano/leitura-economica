@@ -39,7 +39,7 @@ jobs:
     outputs:
       rodou: ${{ steps.decidir.outputs.rodar }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Decidir se coleta
         id: decidir
@@ -60,7 +60,7 @@ jobs:
           echo "rodar=$rodar" >> "$GITHUB_OUTPUT"
           echo "completo=$completo" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         if: steps.decidir.outputs.rodar == 'true'
         with:
           python-version: "3.12"
@@ -170,7 +170,7 @@ jobs:
           cp -r data _site/data
           rm -f _site/data/_alertas.json
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: steps.decidir.outputs.rodar == 'true'
         with:
           path: _site
@@ -190,4 +190,4 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

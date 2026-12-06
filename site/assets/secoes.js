@@ -26,7 +26,7 @@ const obsDe = (s, desde = "2013-01-01") => (s ? s.observacoes.filter((o) => o[0]
 // ============================================================== faixa de indicadores
 const FAIXA = {
   "br.pib.tt_dessaz": ["PIB (trimestre contra trimestre)", "GDP (quarter on quarter)", 1, "%"],
-  "br.caged.saldo": ["Empregos formais criados no mês", "Formal jobs added in the month", 0, ""],
+  "br.rendimento.real": ["Rendimento médio real do trabalho", "Average real labor earnings", 0, "R$"],
   "br.desocupacao": ["Desocupação", "Unemployment", 1, "%"],
   "br.ipca.12m": ["Inflação (IPCA) em 12 meses", "Inflation (IPCA), 12 months", 2, "%"],
   "br.ipca15.12m": ["Prévia da inflação (IPCA-15), 12 meses", "Inflation preview (IPCA-15), 12 months", 2, "%"],
@@ -50,17 +50,17 @@ export async function indicadores() {
       `${ref(c.data_referencia, c.frequencia)} · ${String(c.fonte).startsWith("Calculo") ? tx("cálculo Rio Brembo sobre dados oficiais", "Rio Brembo estimate on official data") : esc(c.fonte)}${seloPendente(c)}${seloDefasado(meta)}`, i === 3 || i === 6);
   });
   return `<div class="faixa">${cartoes.join("")}</div>
-    <p class="fonte">${tx("Cada cartão mostra o último dado oficial, o período a que ele se refere e quem publica. Os dados são coletados uma vez por dia, às 6h30 de Brasília.",
-    "Each card shows the latest official figure, the period it refers to and the publisher. Data are collected once a day, at 6:30 am Brasília time.")}</p>`;
+    <p class="fonte">${tx("Cada cartão mostra o último dado oficial, o período a que ele se refere e quem publica. Os dados são coletados uma vez por dia, por volta das 6h30 de Brasília.",
+    "Each card shows the latest official figure, the period it refers to and the publisher. Data are collected once a day, at around 6:30 am Brasília time.")}</p>`;
 }
 
 // ============================================================== 4 perguntas
 export async function perguntas() {
   const [dz, cv, nc, s] = await Promise.all([analise("dessaz"), analise("curvas"), analise("nowcast"),
-    S(["br.focus.ipca.ano1", "br.desocupacao", "br.caged.saldo", "br.pib.tt_dessaz", "br.pib.4tri", "br.inflacao.meta"])]);
+    S(["br.focus.ipca.ano1", "br.desocupacao", "br.pnad.ocupados", "br.pib.tt_dessaz", "br.pib.4tri", "br.inflacao.meta"])]);
   const nuc = dz.series.media_nucleos, meta = s["br.inflacao.meta"] ? ultimo(s["br.inflacao.meta"].observacoes)[1] : 3;
-  const des = s["br.desocupacao"], k12 = meses12(des), caged = s["br.caged.saldo"];
-  const media3 = caged ? caged.observacoes.slice(-3).reduce((a, o) => a + o[1], 0) / 3 : null;
+  const des = s["br.desocupacao"], k12 = meses12(des), ocup = s["br.pnad.ocupados"], ko = ocup ? meses12(ocup) : -1;
+  const ocup12 = ko >= 0 ? (ocup.ultimo_valor / ocup.observacoes[ko][1] - 1) * 100 : null;
   const v = cv.variacao_no_ano_pb;
   const par = (dt, dd) => `<div class="par"><dt>${dt}</dt><dd>${dd}</dd></div>`;
   const q = (titulo, pares, texto, alvo, rot) => `<div class="pergunta"><h3>${titulo}</h3><dl>${pares.join("")}</dl><p>${texto}</p><a href="#${alvo}">${rot} →</a></div>`;
@@ -74,9 +74,9 @@ export async function perguntas() {
   ${q(tx("O mercado de trabalho está esfriando?", "Is the labor market cooling?"), [
     par(tx("Desocupação", "Unemployment rate"), oficial(des, { casas: 1, sufixo: "%" })),
     par(tx("Um ano antes", "A year earlier"), k12 >= 0 ? oficial(des, { i: k12, casas: 1, sufixo: "%" }) : "–"),
-    par(tx("Empregos formais, média de 3 meses", "Formal jobs, 3-month average") + seloPendente(caged), media3 === null ? "–" : sinal(media3 / 1000, 0) + tx(" mil", "k")),
-  ], tx("A taxa de desocupação e a criação de empregos com carteira mostram, juntas, se as empresas seguem contratando.",
-    "The unemployment rate and formal job creation together show whether firms are still hiring."), "trabalho", tx("Trabalho", "Labor"))}
+    par(tx("Pessoas ocupadas, em 12 meses", "Employed people, 12-month change"), ocup12 === null ? "–" : sinal(ocup12, 1) + "%"),
+  ], tx("A taxa de desocupação e o número de pessoas trabalhando mostram, juntos, se a economia segue criando vagas. Os dois vêm da pesquisa domiciliar do IBGE.",
+    "The unemployment rate and the number of people at work together show whether the economy is still creating jobs. Both come from the IBGE household survey."), "trabalho", tx("Trabalho", "Labor"))}
   ${q(tx("A atividade está forte ou fraca?", "Is activity strong or weak?"), [
     par(tx("PIB, último trimestre", "GDP, latest quarter") + ` <small>(${ref(s["br.pib.tt_dessaz"].data_referencia, "trimestral")})</small>`, oficial(s["br.pib.tt_dessaz"], { casas: 1, sufixo: "%" })),
     par(tx("PIB, quatro trimestres", "GDP, four quarters"), oficial(s["br.pib.4tri"], { casas: 1, sufixo: "%" })),
@@ -169,8 +169,8 @@ export async function trabalho() {
     [tx("Indicador", "Indicator"), tx("1 mês", "1 month"), tx("Média 3 m", "3-mo avg"), tx("Média 12 m", "12-mo avg")],
     `<tr><th scope="row">${tx("Saldo", "Net jobs")}<small>${ref(caged.data_referencia, "mensal")}</small></th>${td(med(1), 0)}${td(med(3), 0)}${td(med(12), 0)}</tr>`,
     notaFonte([s["br.caged.estoque"]]),
-    `<p class="fonte">${tx("Atenção: este saldo é a variação do estoque de empregos que o BCB republica, não o saldo divulgado pelo Ministério do Trabalho. Os dois podem divergir; o número ainda não foi conferido na fonte primária.",
-      "Caution: this is the change in the employment stock republished by the central bank, not the net figure announced by the Labor Ministry. The two can differ; the number has not yet been checked against the primary source.")}</p>`)}
+    `<p class="fonte">${tx("Atenção: este saldo é a variação do estoque de empregos que o BCB republica, não o saldo divulgado pelo Ministério do Trabalho. Os dois podem divergir, e o mês mais recente pode estar incompleto; o número ainda não foi conferido na fonte primária.",
+      "Caution: this is the change in the employment stock republished by the central bank, not the net figure announced by the Labor Ministry. The two can differ, and the latest month may be incomplete; the number has not yet been checked against the primary source.")}</p>`)}
   </div></div>`;
 }
 
@@ -199,7 +199,7 @@ export async function renda() {
 }
 
 // ============================================================== inflação
-const NOMES_INFL = { "IPCA": "IPCA (headline)", "IPCA-15": "IPCA-15 (preview)", "Média dos 5 núcleos": "Average of 5 core measures", "Núcleo EX0": "Core EX0", "Núcleo EX2": "Core EX2",
+const NOMES_INFL = { "IPCA": "IPCA (headline)", "IPCA-15": "IPCA-15 (preview)", "Média dos 5 núcleos": "Average of 5 core measures (EX0, EX2, MS, MA, DP)", "Núcleo EX0": "Core EX0", "Núcleo EX2": "Core EX2",
   "Núcleo MS": "Core MS (smoothed trimmed mean)", "Núcleo MA": "Core MA (trimmed mean)", "Núcleo DP": "Core DP (double weighted)", "Serviços": "Services", "Livres": "Market prices",
   "Monitorados": "Regulated prices", "Comercializáveis": "Tradables", "Não comercializáveis": "Non-tradables", "Duráveis": "Durables", "Semiduráveis": "Semi-durables", "Não duráveis": "Non-durables" };
 export async function inflacao() {
@@ -207,13 +207,13 @@ export async function inflacao() {
   const meta = s["br.inflacao.meta"] ? ultimo(s["br.inflacao.meta"].observacoes)[1] : 3;
   const grupos = { 0: tx("Índices", "Headline"), 2: tx("Núcleos", "Core measures"), 8: tx("Grupos", "Groups") };
   const linhas = dz.tabela.map((r, i) => `${grupos[i] ? `<tr class="grupo"><th colspan="5" scope="colgroup">${grupos[i]}</th></tr>` : ""}
-    <tr${i === 0 || i === 2 ? ' class="destaque"' : ""}><th scope="row">${tx(r.nome, NOMES_INFL[r.nome] || r.nome)}</th><td class="some-estreito"${cls(r.m1_aa)}>${num(r.m1_aa, 1)}</td>${td(r.m3_aa)}${td(r.m6_aa)}${td(r.m12)}</tr>`).join("");
+    <tr${i === 0 || i === 2 ? ' class="destaque"' : ""}><th scope="row">${tx(r.nome === "Média dos 5 núcleos" ? "Média de 5 núcleos (EX0, EX2, MS, MA, DP)" : r.nome, NOMES_INFL[r.nome] || r.nome)}</th><td class="some-estreito"${cls(r.m1_aa)}>${num(r.m1_aa, 1)}</td>${td(r.m3_aa)}${td(r.m6_aa)}${td(r.m12)}</tr>`).join("");
   const nuc = dz.series.media_nucleos, ip = dz.series["br.ipca.mensal"];
   return `<div class="grade g2">
   ${caixa(tx("Inflação em quatro horizontes", "Inflation at four horizons") + " " + seloOriginal(), tx(`Em % ao ano, com ajuste sazonal próprio nos horizontes de 1, 3 e 6 meses · até ${ref(dz.tabela[0].data_referencia, "mensal")}`, `Percent, annual rate, with our own seasonal adjustment at 1, 3 and 6 months · through ${ref(dz.tabela[0].data_referencia, "mensal")}`),
     [tx("Medida", "Measure"), { t: tx("1 mês", "1 mo"), estreito: true }, tx("3 meses", "3 mo"), tx("6 meses", "6 mo"), tx("12 meses", "12 mo")], linhas,
     tx("IBGE (SIDRA 1737, 3065) e BCB (SGS); ajuste sazonal e anualização: cálculo Rio Brembo.", "IBGE (SIDRA 1737, 3065) and BCB (SGS); seasonal adjustment and annualization: Rio Brembo estimate."),
-    `<p class="fonte">${tx("O IBGE não publica o IPCA com ajuste sazonal. Em tempo real, o ritmo de 3 meses costuma ser revisado em cerca de 0,6 ponto.", "IBGE does not publish a seasonally adjusted IPCA. In real time the 3-month pace is typically revised by about 0.6 point.")} ${metodo("01-dessazonalizacao.md")}</p>`)}
+    `<p class="fonte">${tx("O IBGE não publica o IPCA com ajuste sazonal. Em tempo real, o ritmo de 3 meses costuma ser revisado em cerca de 0,6 ponto.", "IBGE does not publish a seasonally adjusted IPCA. In real time the 3-month pace is typically revised by about 0.6 point.")} ${tx("A média usa os núcleos EX0, EX2, MS, MA e DP. Não é o conjunto de cinco núcleos que o Banco Central costuma destacar (EX0, EX3, MS, DP e P55): os códigos de EX3 e P55 ainda não foram confirmados na fonte.", "The average uses the EX0, EX2, MS, MA and DP core measures. It is not the set of five the central bank usually highlights (EX0, EX3, MS, DP and P55): the source codes for EX3 and P55 have not been confirmed yet.")} ${metodo("01-dessazonalizacao.md")}</p>`)}
   <div class="bloco grade">
   ${grafico({ id: "g-ipca12", titulo: tx("Inflação em 12 meses e a meta", "12-month inflation and the target"), sub: tx("Em %", "Percent"), casas: 2, freq: "mensal", data: s["br.ipca.12m"].data_referencia,
     fonte: notaFonte([s["br.ipca.12m"]], tx("média dos núcleos: cálculo Rio Brembo sobre BCB (SGS)", "core average: Rio Brembo estimate on BCB (SGS) data")),
@@ -499,7 +499,8 @@ export async function metodologia() {
     <h3 style="margin-top:1rem">${tx("Notas metodológicas", "Methodology notes")}</h3>
     <ul class="notas">${notas.map(([a, pt, en]) => `<li><a href="${linkDoc("docs/metodologia/" + a)}" rel="noopener">${tx(pt, en)}</a></li>`).join("")}
       <li><a href="${linkDoc("docs/02-fontes.md")}" rel="noopener">${tx("Catálogo completo de fontes e endpoints", "Full catalog of sources and endpoints")}</a></li>
-      <li><a href="${linkDoc("docs/04-esquema.md")}" rel="noopener">${tx("Formato dos arquivos de dados", "Data file format")}</a></li></ul>
+      <li><a href="${linkDoc("docs/04-esquema.md")}" rel="noopener">${tx("Formato dos arquivos de dados", "Data file format")}</a></li>
+      <li><a href="status/">${tx("Status dos dados: última coleta de cada fonte", "Data status: latest collection for each source")}</a></li></ul>
   </div>
   ${caixa(tx("Fontes e atualização", "Sources and freshness"), tx(`${series.length} séries · última coleta: ${st ? quando(st.gerado_em) : "–"}`, `${series.length} series · latest collection: ${st ? quando(st.gerado_em) : "–"}`),
     [tx("Fonte e licença", "Source and license"), tx("Séries", "Series"), { t: tx("Atualizado em", "Updated at"), estreito: true }, tx("Defasadas", "Stale")], linhas,

@@ -1,10 +1,9 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-06T08:04:06+00:00",
+ "gerado_em": "2026-12-06T08:52:07+00:00",
  "resumo": {
-  "atualizada": 1,
   "sem_chave": 4,
-  "sem_novidade": 132
+  "sem_novidade": 133
  },
  "n_alertas": 0,
  "series": {
@@ -1030,7 +1029,7 @@
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-06",

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status dos dados — Rio Brembo</title>
+<meta name="description" content="Quando cada fonte foi coletada pela última vez, quais dados estão fora do prazo e o resultado da última verificação contra as fontes oficiais.">
+<meta name="theme-color" content="#1C3A27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%231C3A27%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23B5D334%27%3Erb%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/estilo.css">
+<script type="module">
+  import { catalogo, defasagem, definirIdioma, descobrirBase, esc, estado, idiomaInicial, ler, quando, ref, tx } from "../assets/nucleo.js";
+
+  const SITUACAO = {
+    atualizada: ["dado novo na última coleta", "new data in the latest collection"], revisada: ["valores revisados pela fonte", "values revised by the source"],
+    sem_novidade: ["sem novidade", "no change"], nao_publicado: ["ainda não publicado", "not published yet"],
+    sem_chave: ["sem chave de acesso", "no access key"], sem_dados: ["sem dados", "no data"],
+    erro_fonte: ["a fonte falhou", "source failed"], rejeitada: ["dado novo rejeitado", "new data rejected"] };
+  const RUINS = new Set(["erro_fonte", "rejeitada", "sem_dados"]);
+  const cartao = (rotulo, numero, texto, escuro) => `<div class="cartao${escuro ? " escuro" : ""}"><p class="rotulo">${rotulo}</p><p class="numero">${numero}</p><p class="ref">${texto}</p></div>`;
+
+  async function desenhar() {
+    const alvo = document.getElementById("c-status");
+    try {
+      const [cat, st, ver] = await Promise.all([catalogo(), ler("status.json"), ler("verificacao.json").catch(() => null)]);
+      const series = Object.values(cat), agora = new Date();
+      const horas = (agora - new Date(st.gerado_em)) / 36e5;
+      const info = series.map((s) => ({ s, motivo: defasagem(s, agora), sit: (st.series[s.id] || {}).situacao || "sem_novidade" }));
+      const defasadas = info.filter((i) => i.motivo), falhas = info.filter((i) => RUINS.has(i.sit));
+      const tudoOk = horas <= 30 && !defasadas.length && !falhas.length && (!ver || ver.conferem === ver.total);
+
+      const porFonte = {};
+      info.forEach((i) => { const f = i.s.derivada ? tx("Cálculo Rio Brembo (séries derivadas)", "Rio Brembo estimates (derived series)") : i.s.fonte; (porFonte[f] = porFonte[f] || []).push(i); });
+      const linhasFonte = Object.entries(porFonte).sort((a, b) => a[0].localeCompare(b[0])).map(([f, lista]) => {
+        const coleta = lista.map((i) => i.s.coletado_em).sort()[0];
+        const novo = lista.map((i) => i.s.atualizado_em).sort().at(-1);
+        const d = lista.filter((i) => i.motivo).length, e = lista.filter((i) => RUINS.has(i.sit)).length;
+        return `<tr><th scope="row">${esc(f)}</th><td>${lista.length}</td><td>${quando(coleta)}</td><td class="some-estreito">${quando(novo, false)}</td>
+          <td>${d ? `<span class="selo defasado">${d}</span>` : "0"}</td><td>${e ? `<span class="selo pendente">${e}</span>` : "0"}</td></tr>`;
+      }).join("");
+
+      const linhasSerie = info.sort((a, b) => (b.motivo ? 1 : 0) - (a.motivo ? 1 : 0) || a.s.fonte.localeCompare(b.s.fonte) || a.s.id.localeCompare(b.s.id)).map((i) => {
+        const [pt, en] = SITUACAO[i.sit] || [i.sit, i.sit];
+        return `<tr><th scope="row">${esc(i.s.id)}<small>${esc(i.s.fonte)} · ${esc(i.s.codigo)}</small></th>
+          <td>${ref(i.s.data_referencia, i.s.frequencia)}</td><td class="some-estreito">${quando(i.s.atualizado_em, false)}</td>
+          <td>${i.motivo ? `<span class="selo defasado">${tx("fora do prazo", "overdue")}</span><small>${esc(i.motivo)}</small>` : RUINS.has(i.sit) ? `<span class="selo pendente">${tx(pt, en)}</span>` : tx(pt, en)}
+          ${i.s.verificacao_nome === "pendente" ? `<small>${tx("código ainda não confirmado na fonte", "source code not yet confirmed")}</small>` : ""}</td></tr>`;
+      }).join("");
+
+      alvo.innerHTML = `
+        <div class="takeaway"><span class="etq">${tx("Situação", "Status")}</span>
+          <p>${tudoOk ? tx("Tudo dentro do prazo: a coleta diária rodou e nenhuma série está atrasada.", "Everything is on schedule: the daily collection ran and no series is overdue.")
+            : tx(`Atenção: ${horas > 30 ? "a coleta diária está atrasada; " : ""}${defasadas.length} série(s) fora do prazo e ${falhas.length} com falha na última coleta.`,
+                 `Attention: ${horas > 30 ? "the daily collection is late; " : ""}${defasadas.length} series overdue and ${falhas.length} failed in the latest collection.`)}</p></div>
+        <div class="kpis" style="margin-top:1rem">
+          ${cartao(tx("Última coleta", "Latest collection"), tx(`há ${Math.round(horas)} h`, `${Math.round(horas)} h ago`), quando(st.gerado_em), true)}
+          ${cartao(tx("Séries acompanhadas", "Series tracked"), series.length, tx(`${Object.keys(porFonte).length} fontes`, `${Object.keys(porFonte).length} sources`))}
+          ${cartao(tx("Fora do prazo", "Overdue"), defasadas.length, tx("pela regra da próxima divulgação ou da idade do dado", "by the next-release rule or the age of the data"))}
+          ${cartao(tx("Conferência na fonte", "Check against sources"), ver ? `${ver.conferem}/${ver.total}` : "–", ver ? quando(ver.executado_em) : tx("sem registro", "no record"))}
+        </div>
+        <div class="tabela-caixa" style="margin-top:1rem"><h3>${tx("Por fonte", "By source")}</h3>
+          <p class="sub">${tx("Quando cada fonte foi consultada pela última vez e quando trouxe um dado novo", "When each source was last queried and when it last brought new data")}</p>
+          <table><thead><tr><th scope="col">${tx("Fonte", "Source")}</th><th scope="col">${tx("Séries", "Series")}</th><th scope="col">${tx("Última coleta", "Latest collection")}</th>
+            <th scope="col" class="some-estreito">${tx("Último dado novo", "Latest new data")}</th><th scope="col">${tx("Fora do prazo", "Overdue")}</th><th scope="col">${tx("Com falha", "Failed")}</th></tr></thead>
+            <tbody>${linhasFonte}</tbody></table></div>
+        <details class="dados" style="margin-top:1rem" ${defasadas.length || falhas.length ? "open" : ""}>
+          <summary>${tx(`Ver as ${series.length} séries, uma a uma`, `Show all ${series.length} series, one by one`)}</summary>
+          <div class="tabela-caixa" style="margin-top:.6rem"><table><thead><tr><th scope="col">${tx("Série", "Series")}</th><th scope="col">${tx("Período do último dado", "Latest data period")}</th>
+            <th scope="col" class="some-estreito">${tx("Mudou pela última vez em", "Last changed on")}</th><th scope="col">${tx("Situação", "Status")}</th></tr></thead><tbody>${linhasSerie}</tbody></table></div>
+        </details>
+        <ul class="notas">
+          <li>${tx("Uma série está fora do prazo quando a divulgação oficial seguinte já passou há mais de 30 horas sem que ela mudasse, ou quando o último dado é mais velho que o limite da sua frequência (7 dias para dados diários, 14 para semanais, 100 para mensais, 200 para trimestrais).",
+                   "A series is overdue when the next official release passed more than 30 hours ago without it changing, or when its latest data point is older than the limit for its frequency (7 days for daily data, 14 for weekly, 100 for monthly, 200 for quarterly).")}</li>
+          <li>${tx("A coleta roda uma vez por dia, por volta das 6h30 de Brasília. Um monitor separado confere estes prazos ao meio-dia e abre um aviso público quando algo atrasa.",
+                   "Collection runs once a day at around 6:30 am Brasília time. A separate monitor checks these deadlines at noon and opens a public alert when something is late.")}</li>
+        </ul>
+        <p class="fonte"><a href="https://github.com/pedrogsalviano/rio-brembo/issues?q=is%3Aissue+label%3Amonitor%2Calerta-dados" rel="noopener">${tx("Histórico de avisos →", "Alert history →")}</a>
+          · <a href="https://github.com/pedrogsalviano/rio-brembo/actions" rel="noopener">${tx("Execuções da coleta →", "Collection runs →")}</a></p>`;
+    } catch (e) {
+      console.error(e);
+      alvo.innerHTML = `<p class="erro">${tx("Não foi possível ler os arquivos de status.", "The status files could not be read.")}</p>`;
+    }
+  }
+  definirIdioma(idiomaInicial());
+  document.getElementById("b-idioma").addEventListener("click", () => { definirIdioma(estado.idioma === "pt" ? "en" : "pt"); desenhar(); });
+  descobrirBase().then(desenhar).catch(() => { document.getElementById("c-status").innerHTML = `<p class="erro">${tx("Não foi possível ler os dados.", "Data could not be read.")}</p>`; });
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-linha">
+    <a class="marca" href="../" aria-label="Rio Brembo">rio brembo</a>
+    <div class="topo-acoes">
+      <a class="elo" href="../" data-pt="← Voltar ao painel" data-en="← Back to the dashboard">← Voltar ao painel</a>
+      <button type="button" id="b-idioma" lang="en" data-pt="English" data-en="Português" aria-label="Switch language" data-aria-pt="Switch to English" data-aria-en="Mudar para português">English</button>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="abre">
+    <p class="kicker" data-pt="Transparência" data-en="Transparency">Transparência</p>
+    <h1 data-pt="Status dos dados" data-en="Data status">Status dos dados</h1>
+    <p class="intro" data-pt="Quando cada fonte foi coletada pela última vez, o que está fora do prazo e o resultado da última conferência contra as fontes oficiais."
+       data-en="When each source was last collected, what is overdue and the result of the latest check against official sources.">Quando cada fonte foi coletada pela última vez, o que está fora do prazo e o resultado da última conferência contra as fontes oficiais.</p>
+    <div id="c-status" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+</main>
+<footer>
+  <div class="dentro">
+    <strong>rio brembo</strong> ·
+    <a href="../" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a> ·
+    <a href="../sobre.html" data-pt="Sobre o projeto" data-en="About the project">Sobre o projeto</a>
+  </div>
+</footer>
+</body>
+</html>

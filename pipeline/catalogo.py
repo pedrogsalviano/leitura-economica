@@ -290,7 +290,7 @@ for _cod, _slug, _nome, _un, _freq in [
 # ---------------------------------------------------------------- faixa de indicadores (latest.json)
 FAIXA = [
     ("PIB (t/t, com ajuste sazonal)", "br.pib.tt_dessaz"),
-    ("Empregos formais (saldo CAGED)", "br.caged.saldo"),
+    ("Rendimento real do trabalho", "br.rendimento.real"),
     ("Desocupacao", "br.desocupacao"),
     ("IPCA 12 meses", "br.ipca.12m"),
     ("IPCA-15 12 meses", "br.ipca15.12m"),

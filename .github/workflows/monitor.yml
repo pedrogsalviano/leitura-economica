@@ -1,0 +1,71 @@
+name: Monitor de prazos
+
+# Não coleta nada: só lê os JSON publicados e acusa o que passou do prazo. Roda em horário diferente
+# da coleta (09:30 UTC) para avisar também quando a própria coleta não rodou.
+# Se houver problema, o workflow FALHA (o GitHub avisa o dono do repositório por e-mail) e uma issue
+# com a etiqueta "monitor" é aberta ou comentada.
+on:
+  schedule:
+    - cron: "17 15 * * *"   # 12:17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Conferir prazos
+        id: prazos
+        continue-on-error: true
+        run: python -m pipeline.monitor --saida corpo.md
+
+      - name: Abrir ou comentar a issue
+        if: steps.prazos.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            cat corpo.md
+            echo
+            echo "Execução: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "Página de status: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/status/"
+          } > issue.md
+          gh label create monitor --color D93F0B --description "Aberto automaticamente pelo monitor de prazos" --force
+          aberta=$(gh issue list --label monitor --state open --json number --jq '.[0].number // empty')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file issue.md
+          else
+            gh issue create --title "Dados fora do prazo — $(date -u +%F)" --label monitor --body-file issue.md
+          fi
+
+      - name: Fechar a issue quando tudo voltar ao normal
+        if: steps.prazos.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          aberta=$(gh issue list --label monitor --state open --json number --jq '.[0].number // empty')
+          if [ -n "$aberta" ]; then
+            gh issue close "$aberta" --comment "O monitor de $(date -u +'%F %H:%M') UTC não encontrou mais problemas."
+          fi
+
+      - name: Manter o agendamento ativo
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/monitor.yml/enable" || true
+
+      - name: Falhar se houver dado fora do prazo
+        if: steps.prazos.outcome == 'failure'
+        run: |
+          cat corpo.md
+          exit 1
