@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-05T22:37:52+00:00",
+ "gerado_em": "2026-12-06T17:09:36+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -34,15 +34,15 @@
   "implicita_5a5a": 6.6114
  },
  "variacao_no_ano_pb": {
-  "pre_10a": 99.599,
+  "pre_10a": 99.5974,
   "real_10a": 18.4369,
-  "implicita_10a": 74.4876,
-  "implicita_5a5a": 45.4666
+  "implicita_10a": 74.4862,
+  "implicita_5a5a": 45.4638
  },
  "leitura": {
   "pergunta": "Por que os juros longos se moveram no ano?",
-  "prefixado_10a_pb": 99.599,
-  "implicita_10a_pb": 74.4876,
+  "prefixado_10a_pb": 99.5974,
+  "implicita_10a_pb": 74.4862,
   "real_10a_pb": 18.4369
  },
  "premio_inflacao_aprox": {
@@ -35650,12 +35650,12 @@
   "pre_1a": {
    "dias": 6,
    "dif_media_pb": 7.9781,
-   "dif_max_abs_pb": 20.2054
+   "dif_max_abs_pb": 20.2057
   },
   "pre_2a": {
    "dias": 6,
    "dif_media_pb": 1.5559,
-   "dif_max_abs_pb": 12.3663
+   "dif_max_abs_pb": 12.3669
   },
   "pre_5a": {
    "dias": 6,
@@ -35664,7 +35664,7 @@
   },
   "pre_10a": {
    "dias": 6,
-   "dif_media_pb": -3.7601,
+   "dif_media_pb": -3.7602,
    "dif_max_abs_pb": 24.3283
   },
   "real_1a": {
@@ -35678,12 +35678,12 @@
   "real_5a": {
    "dias": 6,
    "dif_media_pb": -0.4038,
-   "dif_max_abs_pb": 22.1596
+   "dif_max_abs_pb": 22.1595
   },
   "real_10a": {
    "dias": 6,
    "dif_media_pb": 0.7243,
-   "dif_max_abs_pb": 20.7234
+   "dif_max_abs_pb": 20.7235
   },
   "implicita_1a": {
    "dias": 0,
@@ -35700,8 +35700,8 @@
   },
   "implicita_10a": {
    "dias": 6,
-   "dif_media_pb": -4.2211,
-   "dif_max_abs_pb": 13.214
+   "dif_media_pb": -4.2212,
+   "dif_max_abs_pb": 13.2139
   }
  }
 }

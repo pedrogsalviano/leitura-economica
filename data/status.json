@@ -1,9 +1,9 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-06T08:52:07+00:00",
+ "gerado_em": "2026-12-06T17:04:44+00:00",
  "resumo": {
-  "sem_chave": 4,
-  "sem_novidade": 133
+  "atualizada": 1,
+  "sem_novidade": 136
  },
  "n_alertas": 0,
  "series": {
@@ -1105,10 +1105,13 @@
   },
   "us.cpi_mediana": {
    "conector": "fred",
-   "situacao": "sem_chave",
-   "detalhe": "FRED_API_KEY nao configurada",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-10-01"
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 3.6649805553,
+   "n_observacoes": 166,
+   "idade_dias": 66
   },
   "us.cpi_nucleo.12m": {
    "conector": "derivada",
@@ -1142,17 +1145,23 @@
   },
   "us.desemprego_natural": {
    "conector": "fred",
-   "situacao": "sem_chave",
-   "detalhe": "FRED_API_KEY nao configurada",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": null
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 4.38842541458118,
+   "n_observacoes": 56,
+   "idade_dias": 66
   },
   "us.expectativa_inflacao_10a": {
    "conector": "fred",
-   "situacao": "sem_chave",
-   "detalhe": "FRED_API_KEY nao configurada",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-11-01"
+   "data_referencia": "2026-11-01",
+   "ultimo_valor": 2.66630958,
+   "n_observacoes": 167,
+   "idade_dias": 35
   },
   "us.fed.effr": {
    "conector": "nyfed",
@@ -1196,10 +1205,13 @@
   },
   "us.gdpnow": {
    "conector": "fred",
-   "situacao": "sem_chave",
-   "detalhe": "FRED_API_KEY nao configurada",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-10-01"
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 3.1036,
+   "n_observacoes": 56,
+   "idade_dias": 66
   },
   "us.participacao": {
    "conector": "bls",
