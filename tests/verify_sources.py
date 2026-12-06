@@ -235,14 +235,90 @@ def conector_de(meta: dict) -> str | None:
     return None  # FRED: precisa de chave; fica fora do sorteio
 
 
+def numero_da_tela(texto: str, idioma: str) -> float:
+    """Converte o texto exibido ("−0,4%", "170.284", "5.6934") de volta em número."""
+    t = texto.replace("−", "-").replace(" ", " ")
+    t = re.search(r"-?[\d.,]+", t).group(0)
+    t = t.replace(".", "").replace(",", ".") if idioma == "pt" else t.replace(",", "")
+    return float(t)
+
+
+def verificar_tela(a, semente: int) -> int:
+    """Confere o que está NA TELA do site: cada item é {serie, data, valor, casas, modulo, texto, idioma},
+    extraído do DOM por window.rbTela(). Três testes por item:
+      1. o texto exibido, lido de volta, é o valor arredondado nas casas mostradas;
+      2. o valor é o que está no JSON publicado para aquela série e data;
+      3. o valor é o que a fonte oficial devolve agora para aquela série e data.
+    """
+    itens = json.loads(Path(a.tela).read_text(encoding="utf-8"))
+    unicos = {}
+    for it in itens:
+        unicos.setdefault((it["serie"], it["data"], it["texto"], it["idioma"]), it)
+    itens = list(unicos.values())
+    if a.n and a.n < len(itens):
+        itens = random.Random(semente).sample(itens, a.n)
+    print(f"semente {semente} | {len(unicos)} valores distintos na tela | conferindo {len(itens)}\n")
+    resultados, cota_bls = [], 0
+    for it in itens:
+        doc = json.loads((Path(a.dados) / "series" / f"{it['serie']}.json").read_text(encoding="utf-8"))
+        fonte = conector_de(doc)
+        problemas = []
+        esperado = abs(it["valor"]) if it.get("modulo") else it["valor"]
+        try:
+            # o texto é o valor arredondado nas casas exibidas: tem de estar a no máximo meia unidade da última
+            # casa (não se usa round() do Python aqui: ele arredonda 22,15 para 22,1 e o navegador, para 22,2)
+            lido = numero_da_tela(it["texto"], it["idioma"])
+            if abs(lido - esperado) > 0.5 * 10 ** -it["casas"] + 1e-9:
+                problemas.append(f"texto '{it['texto']}' = {lido}, esperado {esperado} com {it['casas']} casa(s)")
+        except (AttributeError, ValueError):
+            problemas.append(f"texto ilegivel: {it['texto']!r}")
+        no_json = dict(map(tuple, doc["observacoes"])).get(it["data"])
+        if no_json is None or abs(no_json - it["valor"]) > TOLERANCIA * max(1.0, abs(it["valor"])):
+            problemas.append(f"JSON publicado tem {no_json}")
+        oficial, pulado = None, None
+        if fonte is None:
+            pulado = "sem verificador para esta fonte (FRED ou derivada)"
+        elif fonte == "bls" and cota_bls >= 6:
+            pulado = "cota do BLS preservada"
+        else:
+            cota_bls += fonte == "bls"
+            try:
+                oficial = FONTES[fonte](doc, it["data"])
+                if abs(oficial - it["valor"]) > TOLERANCIA * max(1.0, abs(oficial)):
+                    problemas.append(f"fonte oficial tem {oficial}")
+            except NaoVerificavel as e:
+                pulado = str(e)
+            except Exception as e:
+                problemas.append(f"erro ao consultar a fonte: {e!r}"[:200])
+        ok = not problemas
+        resultados.append({**it, "fonte": doc["fonte"], "codigo": doc["codigo"], "oficial": oficial,
+                           "confere": ok, "problemas": problemas, "fonte_nao_consultada": pulado})
+        print(f"{len(resultados):>3}. {'OK   ' if ok else 'FALHA'} {it['serie']:<34} {it['data']}  tela={it['texto']!r:<14} "
+              f"oficial={oficial!r:<12} [{doc['fonte']}]" + (f"  ({pulado})" if pulado else "") + ("  " + "; ".join(problemas) if problemas else ""))
+    certos = sum(r["confere"] for r in resultados)
+    na_fonte = sum(r["oficial"] is not None for r in resultados)
+    print(f"\nRESULTADO (tela): {certos}/{len(resultados)} conferem | {na_fonte} consultados na fonte oficial, "
+          f"{len(resultados) - na_fonte} conferidos so contra o JSON e o texto")
+    if a.relatorio:
+        Path(a.relatorio).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.relatorio).write_text(json.dumps({
+            "executado_em": datetime.now(timezone.utc).replace(microsecond=0).isoformat(), "semente": semente,
+            "valores_na_tela": len(unicos), "conferidos": len(resultados), "conferem": certos,
+            "consultados_na_fonte": na_fonte, "resultados": resultados}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return 0 if resultados and certos == len(resultados) else 1
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--n", type=int, default=30)
     p.add_argument("--semente", type=int, default=None)
     p.add_argument("--dados", default="data")
     p.add_argument("--relatorio", default=None, help="grava o resultado em JSON")
+    p.add_argument("--tela", default=None, help="JSON com os valores extraidos do site por window.rbTela(); --n 0 confere todos")
     a = p.parse_args(argv)
     semente = a.semente if a.semente is not None else int(time.time())
+    if a.tela:
+        return verificar_tela(a, semente)
     sorteio = random.Random(semente)
 
     candidatas = []

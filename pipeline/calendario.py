@@ -17,6 +17,7 @@ log = logging.getLogger("riobrembo.calendario")
 BRT = timezone(timedelta(hours=-3))
 URL_IBGE = "https://servicodados.ibge.gov.br/api/v3/calendario/"
 URL_BEA = "https://apps.bea.gov/API/signup/release_dates.json"
+URL_FED = "https://www.federalreserve.gov/json/calendar.json"
 
 
 def _ibge(http: Http, agora: datetime) -> dict[str, list[str]]:
@@ -51,6 +52,26 @@ def _bea(http: Http, agora: datetime) -> dict[str, list[str]]:
     return eventos
 
 
+def _fed(http: Http, agora: datetime) -> dict[str, list[str]]:
+    """Reuniões do FOMC (decisão às 14:00 de Nova York no dia indicado) do calendário oficial do Fed."""
+    from zoneinfo import ZoneInfo
+    ny = ZoneInfo("America/New_York")
+    dados = http.json(URL_FED, timeout=60)
+    datas = []
+    for e in dados.get("events", []):
+        if e.get("type") != "FOMC" or e.get("title") != "FOMC Meeting":
+            continue
+        try:
+            ano, mes = (int(x) for x in e["month"].split("-"))
+            dia = int(str(e["days"]).replace(",", "-").split("-")[-1].strip())  # "8-9" -> dia da decisão
+            quando = datetime(ano, mes, dia, 14, 0, tzinfo=ny)
+        except (KeyError, ValueError):
+            continue
+        if quando >= agora:
+            datas.append(quando.astimezone(BRT).isoformat())
+    return {"fomc meeting": sorted(datas)}
+
+
 def _proxima_focus(agora: datetime) -> str:
     local = agora.astimezone(BRT)
     alvo = local.replace(hour=8, minute=25, second=0, microsecond=0) + timedelta(days=(7 - local.weekday()) % 7)
@@ -61,11 +82,11 @@ def _proxima_focus(agora: datetime) -> str:
 
 def carregar(http: Http, agora: datetime | None = None) -> dict:
     agora = agora or datetime.now(timezone.utc)
-    cal = {"ibge": {}, "bea": {}, "regra": {"focus": [_proxima_focus(agora)]}}
-    for nome, funcao in (("ibge", _ibge), ("bea", _bea)):
+    cal = {"ibge": {}, "bea": {}, "fed": {}, "regra": {"focus": [_proxima_focus(agora)]}}
+    for nome, funcao in (("ibge", _ibge), ("bea", _bea), ("fed", _fed)):
         try:
             cal[nome] = funcao(http, agora)
-        except (ErroFonte, KeyError, TypeError, AttributeError) as e:
+        except (ErroFonte, KeyError, TypeError, AttributeError, ImportError, LookupError) as e:
             log.warning("calendario %s indisponivel: %s", nome, e)
     return cal
 

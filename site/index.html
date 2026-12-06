@@ -3,39 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rio Brembo — dados (página provisória)</title>
-<style>
-  body { font-family: system-ui, sans-serif; margin: 1.5rem auto; max-width: 46rem; padding: 0 1rem; color: #1b2a22; }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-  td, th { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #ddd; vertical-align: top; }
-  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  small { color: #5a6b62; }
-</style>
+<title>Rio Brembo — a economia brasileira em dados oficiais</title>
+<meta name="description" content="Leitura contínua da economia brasileira com dados oficiais do IBGE, Banco Central, Tesouro Nacional, Anbima e B3, e um resumo dos Estados Unidos.">
+<meta name="theme-color" content="#1C3A27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%231C3A27%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23B5D334%27%3Erb%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+<script type="module" src="assets/app.js"></script>
 </head>
 <body>
-<h1>Rio Brembo</h1>
-<p>Página provisória da Fase 2: prova de que o pipeline publica os dados. O site de verdade vem na próxima fase.</p>
-<p id="estado">Carregando…</p>
-<table id="tabela" hidden>
-  <thead><tr><th>Indicador</th><th>Valor</th><th>Referência e fonte</th></tr></thead>
-  <tbody></tbody>
-</table>
-<p><small>Arquivos: <a href="data/latest.json">latest.json</a> · <a href="data/status.json">status.json</a> ·
-<a href="data/calendario.json">calendario.json</a> · <a href="data/verificacao.json">verificacao.json</a></small></p>
-<script>
-fetch("data/latest.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  const corpo = document.querySelector("#tabela tbody");
-  for (const c of d.indicadores) {
-    const tr = document.createElement("tr");
-    const celulas = c.disponivel
-      ? [c.rotulo, c.ultimo_valor.toLocaleString("pt-BR") + " " + c.unidade, c.data_referencia + " · " + c.fonte + " · " + c.codigo]
-      : [c.rotulo, "—", "ainda sem dados"];
-    celulas.forEach((t, i) => { const td = document.createElement("td"); td.textContent = t; if (i === 1) td.className = "n"; tr.appendChild(td); });
-    corpo.appendChild(tr);
-  }
-  document.getElementById("tabela").hidden = false;
-  document.getElementById("estado").textContent = "Dados gerados em " + new Date(d.gerado_em).toLocaleString("pt-BR");
-}).catch(e => { document.getElementById("estado").textContent = "Não foi possível ler os dados: " + e; });
-</script>
+<a class="pular" href="#conteudo" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-linha">
+    <a class="marca" href="#conteudo" aria-label="Rio Brembo">rio brembo</a>
+    <div class="topo-acoes">
+      <a class="elo so-largo" href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a>
+      <button type="button" id="b-idioma" lang="en" data-pt="English" data-en="Português" aria-label="Switch language" data-aria-pt="Switch to English" data-aria-en="Mudar para português">English</button>
+    </div>
+  </div>
+  <details class="menu" id="menu">
+    <summary data-pt="Seções" data-en="Sections">Seções</summary>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections">
+      <a href="#indicadores" data-pt="Indicadores" data-en="Indicators">Indicadores</a>
+      <a href="#perguntas" data-pt="4 perguntas" data-en="4 questions">4 perguntas</a>
+      <a href="#compostos" data-pt="Termômetro" data-en="Thermometer">Termômetro</a>
+      <a href="#atividade" data-pt="PIB" data-en="GDP">PIB</a>
+      <a href="#trabalho" data-pt="Trabalho" data-en="Labor market">Trabalho</a>
+      <a href="#renda" data-pt="Renda" data-en="Income">Renda</a>
+      <a href="#inflacao" data-pt="Inflação" data-en="Inflation">Inflação</a>
+      <a href="#juros" data-pt="Juros" data-en="Rates">Juros</a>
+      <a href="#copom" data-pt="Copom" data-en="Copom">Copom</a>
+      <a href="#fiscal" data-pt="Fiscal" data-en="Fiscal">Fiscal</a>
+      <a href="#credito" data-pt="Crédito" data-en="Credit">Crédito</a>
+      <a href="#externo" data-pt="Externo" data-en="External">Externo</a>
+      <a href="#expectativas" data-pt="Focus" data-en="Focus">Focus</a>
+      <a href="#eua" data-pt="EUA" data-en="US">EUA</a>
+      <a href="#calendario" data-pt="Calendário" data-en="Calendar">Calendário</a>
+      <a href="#metodologia" data-pt="Fontes" data-en="Sources">Fontes</a>
+      <a class="so-menu" href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a>
+    </nav>
+  </details>
+</header>
+<p class="aviso-geral" id="aviso-geral" role="status" hidden></p>
+<p class="estado" id="estado" role="status" data-pt="Carregando dados…" data-en="Loading data…">Carregando dados…</p>
+<main id="conteudo">
+  <section id="indicadores" class="abre" aria-labelledby="t-indicadores">
+    <p class="kicker" data-pt="Dados oficiais, atualizados todo dia" data-en="Official data, updated every day">Dados oficiais, atualizados todo dia</p>
+    <h1 id="t-indicadores" data-pt="Como está a economia brasileira" data-en="How Brazil's economy is doing">Como está a economia brasileira</h1>
+    <p data-pt="Uma leitura contínua da economia do Brasil, com números do IBGE, do Banco Central, do Tesouro, da Anbima e da B3, e um resumo dos Estados Unidos. Gratuito e sem cadastro." data-en="A running read on Brazil&#x27;s economy, with figures from IBGE, the Central Bank, the Treasury, Anbima and B3, plus a summary of the United States. Free, no sign-up.">Uma leitura contínua da economia do Brasil, com números do IBGE, do Banco Central, do Tesouro, da Anbima e da B3, e um resumo dos Estados Unidos. Gratuito e sem cadastro.</p>
+    <div id="c-indicadores" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="perguntas" aria-labelledby="t-perguntas">
+    <p class="kicker" data-pt="Em resumo" data-en="In short">Em resumo</p>
+    <h2 id="t-perguntas"><span data-pt="A economia em 4 perguntas" data-en="The economy in 4 questions">A economia em 4 perguntas</span></h2>
+    <p class="intro" data-pt="Quatro perguntas que resumem o momento, cada uma respondida com dois ou três números." data-en="Four questions that sum up the moment, each answered with two or three numbers.">Quatro perguntas que resumem o momento, cada uma respondida com dois ou três números.</p>
+    <div id="c-perguntas" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="compostos" aria-labelledby="t-compostos">
+    <p class="kicker" data-pt="Termômetro" data-en="Thermometer">Termômetro</p>
+    <h2 id="t-compostos"><span data-pt="Como está a economia e quão surpreendente tem sido" data-en="How the economy is doing and how surprising it has been">Como está a economia e quão surpreendente tem sido</span></h2>
+    <p class="intro" data-pt="Dois termômetros próprios: um compara os dados recentes com a história desde 2013; o outro, com o que o mercado esperava." data-en="Two gauges of our own: one compares recent data with history since 2013; the other, with what the market expected.">Dois termômetros próprios: um compara os dados recentes com a história desde 2013; o outro, com o que o mercado esperava.</p>
+    <div id="c-compostos" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="atividade" aria-labelledby="t-atividade">
+    <p class="kicker" data-pt="Atividade" data-en="Activity">Atividade</p>
+    <h2 id="t-atividade"><span data-pt="PIB e atividade" data-en="GDP and activity">PIB e atividade</span></h2>
+    <p class="intro" data-pt="O PIB mede tudo o que o país produz. Como ele sai com atraso, acompanhamos também os indicadores mensais e uma estimativa própria do trimestre em curso." data-en="GDP measures everything the country produces. Because it comes out late, we also track monthly indicators and our own estimate for the current quarter.">O PIB mede tudo o que o país produz. Como ele sai com atraso, acompanhamos também os indicadores mensais e uma estimativa própria do trimestre em curso.</p>
+    <div id="c-atividade" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="trabalho" aria-labelledby="t-trabalho">
+    <p class="kicker" data-pt="Emprego" data-en="Jobs">Emprego</p>
+    <h2 id="t-trabalho"><span data-pt="Trabalho" data-en="Labor market">Trabalho</span></h2>
+    <p class="intro" data-pt="Quanta gente procura trabalho e não encontra, e quantas vagas com carteira estão sendo criadas." data-en="How many people are looking for work and not finding it, and how many formal jobs are being created.">Quanta gente procura trabalho e não encontra, e quantas vagas com carteira estão sendo criadas.</p>
+    <div id="c-trabalho" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="renda" aria-labelledby="t-renda">
+    <p class="kicker" data-pt="Renda" data-en="Income">Renda</p>
+    <h2 id="t-renda"><span data-pt="Salários e renda" data-en="Wages and income">Salários e renda</span></h2>
+    <p class="intro" data-pt="Quanto os trabalhadores ganham, já descontada a inflação, e se os salários crescem mais rápido do que a produtividade." data-en="How much workers earn after inflation, and whether wages are growing faster than productivity.">Quanto os trabalhadores ganham, já descontada a inflação, e se os salários crescem mais rápido do que a produtividade.</p>
+    <div id="c-renda" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="inflacao" aria-labelledby="t-inflacao">
+    <p class="kicker" data-pt="Preços" data-en="Prices">Preços</p>
+    <h2 id="t-inflacao"><span data-pt="Inflação" data-en="Inflation">Inflação</span></h2>
+    <p class="intro" data-pt="A meta de inflação é de 3% ao ano. Olhamos o índice cheio, os núcleos (que tiram os preços mais voláteis) e o ritmo dos últimos meses." data-en="The inflation target is 3% a year. We look at the headline index, core measures (which strip out the most volatile prices) and the pace of recent months.">A meta de inflação é de 3% ao ano. Olhamos o índice cheio, os núcleos (que tiram os preços mais voláteis) e o ritmo dos últimos meses.</p>
+    <div id="c-inflacao" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="juros" aria-labelledby="t-juros">
+    <p class="kicker" data-pt="Mercados" data-en="Markets">Mercados</p>
+    <h2 id="t-juros"><span data-pt="Juros e mercados" data-en="Rates and markets">Juros e mercados</span></h2>
+    <p class="intro" data-pt="Os juros que o governo paga para se financiar, o dólar e a bolsa, sempre pelo fechamento oficial do dia útil anterior." data-en="The rates the government pays to borrow, the dollar and the stock market, always at the previous business day&#x27;s official close.">Os juros que o governo paga para se financiar, o dólar e a bolsa, sempre pelo fechamento oficial do dia útil anterior.</p>
+    <div id="c-juros" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="copom" aria-labelledby="t-copom">
+    <p class="kicker" data-pt="Política monetária" data-en="Monetary policy">Política monetária</p>
+    <h2 id="t-copom"><span data-pt="Copom" data-en="Copom (monetary policy committee)">Copom</span></h2>
+    <p class="intro" data-pt="O Copom define o juro básico da economia oito vezes por ano. Aqui está o que os juros futuros embutem para as próximas reuniões." data-en="Copom sets the economy&#x27;s policy rate eight times a year. Here is what rate futures price in for the coming meetings.">O Copom define o juro básico da economia oito vezes por ano. Aqui está o que os juros futuros embutem para as próximas reuniões.</p>
+    <div id="c-copom" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="fiscal" aria-labelledby="t-fiscal">
+    <p class="kicker" data-pt="Contas públicas" data-en="Public finances">Contas públicas</p>
+    <h2 id="t-fiscal"><span data-pt="Fiscal" data-en="Fiscal">Fiscal</span></h2>
+    <p class="intro" data-pt="Se o governo gasta mais do que arrecada, quanto paga de juros e para onde vai a dívida pública." data-en="Whether the government spends more than it collects, how much interest it pays and where public debt is heading.">Se o governo gasta mais do que arrecada, quanto paga de juros e para onde vai a dívida pública.</p>
+    <div id="c-fiscal" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="credito" aria-labelledby="t-credito">
+    <p class="kicker" data-pt="Crédito" data-en="Credit">Crédito</p>
+    <h2 id="t-credito"><span data-pt="Crédito" data-en="Credit">Crédito</span></h2>
+    <p class="intro" data-pt="Quanto os bancos emprestam, a que custo, e quantas famílias e empresas estão atrasando pagamentos." data-en="How much banks lend, at what cost, and how many households and firms are falling behind on payments.">Quanto os bancos emprestam, a que custo, e quantas famílias e empresas estão atrasando pagamentos.</p>
+    <div id="c-credito" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="externo" aria-labelledby="t-externo">
+    <p class="kicker" data-pt="Resto do mundo" data-en="Rest of the world">Resto do mundo</p>
+    <h2 id="t-externo"><span data-pt="Setor externo" data-en="External sector">Setor externo</span></h2>
+    <p class="intro" data-pt="As trocas do Brasil com o exterior: o saldo das contas externas, o investimento estrangeiro e as reservas em dólar." data-en="Brazil&#x27;s dealings with the rest of the world: the external balance, foreign investment and dollar reserves.">As trocas do Brasil com o exterior: o saldo das contas externas, o investimento estrangeiro e as reservas em dólar.</p>
+    <div id="c-externo" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="expectativas" aria-labelledby="t-expectativas">
+    <p class="kicker" data-pt="Expectativas" data-en="Expectations">Expectativas</p>
+    <h2 id="t-expectativas"><span data-pt="Expectativas (Focus)" data-en="Expectations (Focus survey)">Expectativas (Focus)</span></h2>
+    <p class="intro" data-pt="Toda semana o Banco Central pergunta a cerca de cem instituições o que esperam para inflação, PIB, juros e câmbio." data-en="Every week the central bank asks about a hundred institutions what they expect for inflation, GDP, rates and the exchange rate.">Toda semana o Banco Central pergunta a cerca de cem instituições o que esperam para inflação, PIB, juros e câmbio.</p>
+    <div id="c-expectativas" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="eua" aria-labelledby="t-eua">
+    <p class="kicker" data-pt="Estados Unidos" data-en="United States">Estados Unidos</p>
+    <h2 id="t-eua"><span data-pt="EUA em resumo" data-en="The US at a glance">EUA em resumo</span></h2>
+    <p class="intro" data-pt="A maior economia do mundo influencia juros, dólar e comércio no Brasil. Um resumo com dados oficiais americanos." data-en="The world&#x27;s largest economy shapes rates, the dollar and trade in Brazil. A summary built on official US data.">A maior economia do mundo influencia juros, dólar e comércio no Brasil. Um resumo com dados oficiais americanos.</p>
+    <div id="c-eua" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="calendario" aria-labelledby="t-calendario">
+    <p class="kicker" data-pt="Agenda" data-en="Agenda">Agenda</p>
+    <h2 id="t-calendario"><span data-pt="Calendário de divulgações" data-en="Release calendar">Calendário de divulgações</span></h2>
+    <p class="intro" data-pt="As próximas datas que podem mexer com os números desta página. Reuniões do Copom e do Fed em destaque." data-en="The upcoming dates that can move the numbers on this page. Copom and Fed meetings are highlighted.">As próximas datas que podem mexer com os números desta página. Reuniões do Copom e do Fed em destaque.</p>
+    <div id="c-calendario" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+  <section id="metodologia" aria-labelledby="t-metodologia">
+    <p class="kicker" data-pt="Transparência" data-en="Transparency">Transparência</p>
+    <h2 id="t-metodologia"><span data-pt="Metodologia e fontes" data-en="Methodology and sources">Metodologia e fontes</span></h2>
+    <p class="intro" data-pt="De onde vem cada número, como os cálculos próprios são feitos e o que ainda não foi confirmado." data-en="Where each number comes from, how our own estimates are built and what has not been confirmed yet.">De onde vem cada número, como os cálculos próprios são feitos e o que ainda não foi confirmado.</p>
+    <div id="c-metodologia" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
+  </section>
+</main>
+<footer>
+  <div class="dentro">
+    <strong>rio brembo</strong> ·
+    <span data-pt="Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos próprios identificados." data-en="A free public dashboard. Not investment advice. Data from official sources; our own estimates are labeled.">Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos próprios identificados.</span>
+    <a href="sobre.html" data-pt="Sobre o projeto" data-en="About the project">Sobre o projeto</a> · <a href="https://github.com/pedrogsalviano/rio-brembo" rel="noopener" data-pt="Código e dados abertos" data-en="Open code and data">Código e dados abertos</a>
+    <svg class="onda" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 150 -6, 300 34, 450 14 S 750 -6, 900 14 S 1100 34, 1200 14" fill="none" stroke="#B5D334" stroke-width="6" stroke-linecap="round"/></svg>
+  </div>
+</footer>
+<noscript><p style="padding:1rem">Este site precisa de JavaScript para ler os arquivos de dados. Os dados brutos estão em <a href="data/latest.json">data/latest.json</a>.</p></noscript>
 </body>
 </html>

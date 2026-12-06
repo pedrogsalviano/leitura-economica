@@ -161,6 +161,15 @@ def _publicar_agregados(dados: Path, cal: dict, agora: str, status: dict, alerta
                                                    "frequencia", "fonte", "codigo", "coletado_em",
                                                    "proxima_divulgacao", "verificacao_nome")}})
     arm.gravar_json(dados / "latest.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora, "indicadores": cartoes})
+    # catálogo leve: metadados de todas as séries, sem observações (para "atualizado em" e a tabela de fontes)
+    leves = []
+    for spec in catalogo.SERIES:
+        doc = arm.ler_serie(dados, spec["id"])
+        if doc:
+            leve = {k: v for k, v in doc.items() if k != "observacoes"}
+            leve["max_atraso_dias"] = spec["max_atraso_dias"]
+            leves.append(leve)
+    arm.gravar_json(dados / "catalogo.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora, "series": leves})
     arm.gravar_json(dados / "calendario.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora,
                                                 "eventos": calendario.agenda(cal, catalogo.SERIES)})
     contagem = defaultdict(int)

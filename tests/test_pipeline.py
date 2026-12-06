@@ -99,8 +99,15 @@ def test_calendario_hora_do_ibge_em_utc_e_regra_do_focus(http_falso):
     from datetime import datetime, timezone
     agora = datetime(2026, 12, 5, 21, 0, tzinfo=timezone.utc)  # sábado
     h = http_falso({"ibge": {"items": [{"nome_produto": "PIM-PF Brasil#pimpf1", "data_divulgacao": "08/01/2027 12:00:00"}]},
-                    "bea": {"Gross Domestic Product": {"release_dates": ["2026-12-23T13:30:00+00:00", "2025-01-30T13:30:00+00:00"]}}})
+                    "bea": {"Gross Domestic Product": {"release_dates": ["2026-12-23T13:30:00+00:00", "2025-01-30T13:30:00+00:00"]}},
+                    "federalreserve": {"events": [
+                        {"type": "FOMC", "title": "FOMC Meeting", "month": "2026-12", "days": "8-9", "time": "2:00 p.m."},
+                        {"type": "FOMC", "title": "FOMC Minutes", "month": "2026-12", "days": "30"},
+                        {"type": "FOMC", "title": "FOMC Meeting", "month": "2026-07", "days": "29"}]}})
     cal = calendario.carregar(h, agora)
+    # decisão às 14:00 de Nova York (inverno dos EUA) = 16:00 de Brasília; atas e reuniões passadas ficam fora
+    assert cal["fed"] == {"fomc meeting": ["2026-12-09T16:00:00-03:00"]}
+    assert calendario.proxima(cal, ("fed", "FOMC Meeting")) == "2026-12-09T16:00:00-03:00"
     assert calendario.proxima(cal, ("ibge", "PIM-PF Brasil")) == "2027-01-08T09:00:00-03:00"
     assert calendario.proxima(cal, ("bea", "Gross Domestic Product")) == "2026-12-23T10:30:00-03:00"
     assert calendario.proxima(cal, ("regra", "focus")) == "2026-12-07T08:25:00-03:00"

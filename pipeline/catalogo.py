@@ -243,7 +243,8 @@ _eua("us.fed.effr", "Taxa efetiva dos Fed funds (EFFR)", "nyfed", {"campo": "per
 _eua("us.fed.meta_min", "Fed funds - piso da faixa-alvo", "nyfed", {"campo": "targetRateFrom"}, unidade="% a.a.",
      freq="diaria", fonte="Federal Reserve Bank of New York", codigo="EFFR / targetRateFrom", url=NYFED, licenca="NY Fed: termos de uso")
 _eua("us.fed.meta_max", "Fed funds - teto da faixa-alvo", "nyfed", {"campo": "targetRateTo"}, unidade="% a.a.",
-     freq="diaria", fonte="Federal Reserve Bank of New York", codigo="EFFR / targetRateTo", url=NYFED, licenca="NY Fed: termos de uso")
+     freq="diaria", fonte="Federal Reserve Bank of New York", codigo="EFFR / targetRateTo", url=NYFED, licenca="NY Fed: termos de uso",
+     calendario=("fed", "FOMC Meeting"))
 BLS = "https://api.bls.gov/publicAPI/v2/timeseries/data/"
 for _cod, _slug, _nome, _un in [
     ("CES0000000001", "payroll.nivel", "Emprego nao agricola (payroll), nivel", "mil pessoas"),

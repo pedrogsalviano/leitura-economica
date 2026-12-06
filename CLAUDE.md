@@ -27,7 +27,8 @@ economista de banco central.
 - Repositório no GitHub, site estático no GitHub Pages.
 - Coleta: scripts Python (um conector por fonte) rodados por GitHub Actions agendado (cron, em UTC),
   gravando JSON versionado em /data. O site só lê esses JSON.
-- Botão "Atualizar" no site: relê os JSON mais recentes (não chama APIs oficiais pelo navegador).
+- Sem botão "Atualizar" no site (removido por Pedro em 06/12/2026: os dados mudam uma vez por dia e
+  recarregar a página já relê os JSON). O site nunca chama APIs oficiais pelo navegador.
 - Chaves (ex.: FRED_API_KEY) só em GitHub Secrets, nunca no front-end.
 - Calendário de divulgações gerado a partir dos calendários oficiais (IBGE, BCB/Copom, BLS, BEA, FOMC).
 
@@ -62,6 +63,15 @@ economista de banco central.
   independente: `.venv\Scripts\python testserify_analise.py` (não pode importar /analise nem /pipeline).
 - Calendário oficial do Copom: preencher analise/config/copom_calendario.json (senão as reuniões além da
   próxima são estimadas e marcadas assim).
+
+## Site (Fase 4)
+- /site: index.html + assets (estilo.css, nucleo.js, graficos.js, secoes.js, app.js). Sem biblioteca externa
+  além das fontes do Google. O site lê `data/` (no Pages) ou `../data/` (rodando da raiz do repositório).
+- Ver localmente: `.venv\Scripts\python tests\servidor_local.py` e abrir http://localhost:8765/site/.
+- Todo valor oficial na tela sai de `oficial()` / `oficialCartao()` (nucleo.js), que marcam série, data e
+  valor no HTML. Conferência da tela: ver docs/07-relatorio-fase4.md §7 (`verify_sources.py --tela`).
+- Texto novo no site sempre nas duas línguas (`tx("pt", "en")` ou `data-pt` / `data-en`).
+- Relatório e pendências: docs/07-relatorio-fase4.md.
 
 ## Design
 Estilo visual Rio Brembo (usar a skill `rio-brembo`): verde Grove, lima Zest, Oat/Paper,
