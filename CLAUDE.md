@@ -73,6 +73,16 @@ economista de banco central.
 - Texto novo no site sempre nas duas línguas (`tx("pt", "en")` ou `data-pt` / `data-en`).
 - Relatório e pendências: docs/07-relatorio-fase4.md.
 
+## Operação (Fase 5)
+- Site: https://pedrogsalviano.github.io/rio-brembo/ (painel, sobre.html, status/). Repositório público
+  pedrogsalviano/rio-brembo. GitHub CLI em "C:\Program Files\GitHub CLI\gh.exe" (fora do PATH).
+- Workflows: coleta.yml (diária, também publica), monitor.yml (prazos, sem coletar; falha e abre issue),
+  publicar.yml (republica o site quando site/ muda, sem coletar), testes.yml.
+- Ações do Pages fixadas em upload-pages-artifact@v3 e deploy-pages@v4: as v5 falharam no deploy.
+- Não enviar ao GitHub um data/ gerado localmente (falta a chave do FRED); deixar a coleta do GitHub gravar.
+- A regra de "dado defasado" existe em site/assets/nucleo.js e em pipeline/monitor.py: mudar as duas juntas.
+- Manutenção e "série nova em 5 passos": docs/09-manutencao.md. Pendências e riscos: docs/08-relatorio-final.md.
+
 ## Design
 Estilo visual Rio Brembo (usar a skill `rio-brembo`): verde Grove, lima Zest, Oat/Paper,
 Red Hat Display + Hanken Grotesk. Mobile-first, sem rolagem horizontal, gráficos com download PNG.
@@ -85,7 +95,8 @@ Red Hat Display + Hanken Grotesk. Mobile-first, sem rolagem horizontal, gráfico
   macro, econometrista, analista de renda fixa, engenheiro de dados, designer de informação e um
   revisor cético (red team) que tenta achar números errados.
 - Metas exigentes: dado de mercado do dia útil anterior disponível às 07:00 de Brasília; dado macro
-  no site em até 30 min após a divulgação oficial; zero número sem fonte rastreável.
+  no site em até 30 min após a divulgação oficial (SUSPENSA pela decisão D3: hoje o dado macro entra na
+  coleta do dia seguinte); zero número sem fonte rastreável.
 - Verificação externa, nunca autoavaliação: scripts que comparam cada valor publicado com a fonte
   oficial e testes automatizados que falham se algo divergir.
 - Ao final de cada fase: resumo do que foi feito, o que ficou de fora, riscos, e PARE para revisão.
