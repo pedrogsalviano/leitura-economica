@@ -26,7 +26,7 @@ from . import armazenamento as arm
 from . import calendario, catalogo, transformacoes, validacao
 
 log = logging.getLogger("riobrembo.pipeline")
-MARGEM_REVISAO = {"diaria": 15, "semanal": 35, "mensal": 400, "trimestral": 800}  # dias recarregados
+MARGEM_REVISAO = {"diaria": 15, "semanal": 35, "mensal": 400, "trimestral": 800, "anual": 1500}  # dias recarregados
 DIAS_CURVA_DI = 260
 
 

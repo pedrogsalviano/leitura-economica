@@ -86,6 +86,22 @@ jobs:
             python -m pipeline.executar
           fi
 
+      - name: Análises (Fase 3) — backtests aos domingos
+        if: steps.decidir.outputs.rodar == 'true'
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then
+            python -m analise.executar --backtest
+          else
+            python -m analise.executar
+          fi
+
+      - name: Verificação independente das análises
+        id: verificar_analise
+        if: steps.decidir.outputs.rodar == 'true'
+        continue-on-error: true
+        run: python tests/verify_analise.py | tee data/analise/_verificacao.txt
+
       - name: Verificação externa (30 valores conferidos na fonte)
         id: verificar
         if: steps.decidir.outputs.rodar == 'true'
@@ -113,9 +129,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERIFICACAO: ${{ steps.verificar.outcome }}
+          VERIFICACAO_ANALISE: ${{ steps.verificar_analise.outcome }}
         run: |
           n=$(jq '.alertas | length' data/_alertas.json)
-          if [ "$n" = "0" ] && [ "$VERIFICACAO" != "failure" ]; then
+          if [ "$n" = "0" ] && [ "$VERIFICACAO" != "failure" ] && [ "$VERIFICACAO_ANALISE" != "failure" ]; then
             echo "Sem alertas."
             exit 0
           fi
@@ -125,6 +142,11 @@ jobs:
             if [ "$VERIFICACAO" = "failure" ]; then
               echo "**A verificação externa falhou**: nem todos os 30 valores sorteados conferiram com a fonte oficial."
               jq -r '.resultados[] | select(.confere | not) | "- `\(.serie)` em \(.data): publicado \(.publicado), fonte \(.oficial) \(.erro // "")"' data/verificacao.json 2>/dev/null || true
+              echo
+            fi
+            if [ "$VERIFICACAO_ANALISE" = "failure" ]; then
+              echo "**A verificação independente das análises falhou:**"
+              grep '^FALHA' data/analise/_verificacao.txt | sed 's/^/- /' || true
               echo
             fi
             if [ "$n" != "0" ]; then

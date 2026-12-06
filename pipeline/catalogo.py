@@ -1,4 +1,4 @@
-﻿"""Catálogo de séries publicadas. Uma entrada por série; é a única lista do que o site mostra.
+"""Catálogo de séries publicadas. Uma entrada por série; é a única lista do que o site mostra.
 
 Regra da Fase 1: só entram códigos cujo nome foi confirmado numa fonte oficial de metadados
 ("catalogo_bcb", "sidra", "arquivo_oficial") ou por conferência cruzada com a fonte primária
@@ -10,7 +10,7 @@ ODBL = "ODbL (dados abertos do BCB)"
 IBGE = "IBGE: uso livre com citacao da fonte"
 EUA = "Dominio publico (governo federal dos EUA)"
 
-ATRASO_PADRAO = {"diaria": 7, "semanal": 14, "mensal": 100, "trimestral": 200}
+ATRASO_PADRAO = {"diaria": 7, "semanal": 14, "mensal": 100, "trimestral": 200, "anual": 400}
 
 SERIES: list[dict] = []
 
@@ -52,6 +52,8 @@ def derivada(id, nome, funcao, entradas, *, secao, unidade, freq, **kw):
 # ---------------------------------------------------------------- Brasil: juros e câmbio (BCB)
 sgs("br.selic.meta", "Meta Selic", 432, secao="juros", unidade="% a.a.", freq="diaria", minimo=0, maximo=60)
 sgs("br.selic.diaria", "Selic efetiva diaria", 11, secao="juros", unidade="% a.d.", freq="diaria")
+sgs("br.cdi.anualizado", "CDI anualizado (base 252)", 4389, secao="juros", unidade="% a.a.", freq="diaria",
+    verificacao="conferencia_cruzada")
 sgs("br.selic.anualizada", "Selic efetiva anualizada (base 252)", 1178, secao="juros", unidade="% a.a.", freq="diaria")
 serie("br.cambio.ptax_venda", "Dolar PTAX (venda)", "bcb_ptax", {"campo": "cotacaoVenda"}, secao="mercados",
       unidade="R$/US$", freq="diaria", fonte="BCB (Olinda PTAX)", codigo="PTAX CotacaoDolarPeriodo / cotacaoVenda",
@@ -92,6 +94,8 @@ for _id, _nome, _cod in [
     sgs(f"br.ipca.{_id}.mensal", f"{_nome} - variacao mensal", _cod, secao="inflacao", unidade="%")
     derivada(f"br.ipca.{_id}.12m", f"{_nome} - acumulado em 12 meses", "acumulado_12m",
              [f"br.ipca.{_id}.mensal"], secao="inflacao", unidade="%", freq="mensal")
+sgs("br.inflacao.meta", "Meta para a inflacao (CMN), por ano-calendario", 13521, secao="inflacao", unidade="%",
+    freq="anual", verificacao="conferencia_cruzada", max_atraso=800)
 sgs("br.ipca.difusao", "IPCA - indice de difusao", 21379, secao="inflacao", unidade="%", minimo=0, maximo=100)
 
 # ---------------------------------------------------------------- Brasil: atividade
@@ -127,6 +131,14 @@ sidra("br.desocupacao", "Taxa de desocupacao (PNAD Continua, trimestre movel)", 
       secao="trabalho", unidade="%", calendario=PNAD_CAL, minimo=0, maximo=40)
 sidra("br.rendimento.real", "Rendimento medio real habitual (PNAD Continua)", 6390, 5933, "trimestre_movel",
       secao="trabalho", unidade="R$", calendario=PNAD_CAL, revisao_ampla_ok=True)
+sidra("br.pnad.ocupados", "Pessoas ocupadas (PNAD Continua, trimestre movel)", 6320, 4090, "trimestre_movel",
+      secao="trabalho", unidade="mil pessoas", calendario=PNAD_CAL, revisao_ampla_ok=True)
+sidra("br.rendimento.nominal", "Rendimento medio nominal habitual (PNAD Continua)", 6390, 5929, "trimestre_movel",
+      secao="trabalho", unidade="R$", calendario=PNAD_CAL, revisao_ampla_ok=True)
+sidra("br.massa.nominal", "Massa de rendimento nominal habitual (PNAD Continua)", 6392, 6288, "trimestre_movel",
+      secao="trabalho", unidade="R$ milhoes", calendario=PNAD_CAL, revisao_ampla_ok=True)
+sidra("br.massa.real", "Massa de rendimento real habitual (PNAD Continua)", 6392, 6293, "trimestre_movel",
+      secao="trabalho", unidade="R$ milhoes", calendario=PNAD_CAL, revisao_ampla_ok=True)
 sgs("br.caged.estoque", "Novo CAGED - estoque de empregos formais (MTE, via BCB)", 28763, secao="trabalho",
     unidade="vinculos", orgao="MTE via BCB", verificacao="pendente", revisao_ampla_ok=True)
 derivada("br.caged.saldo", "Novo CAGED - saldo mensal (variacao do estoque)", "diferenca", ["br.caged.estoque"],
@@ -139,6 +151,8 @@ sgs("br.fiscal.nominal_12m_pib", "Resultado nominal do setor publico, 12 meses (
     secao="fiscal", unidade="% do PIB", revisao_ampla_ok=True)
 sgs("br.fiscal.primario_mensal", "Resultado primario do setor publico, fluxo mensal (NFSP)", 4649, secao="fiscal",
     unidade="R$ milhoes")
+sgs("br.pib.nominal_12m", "PIB acumulado em 12 meses, valores correntes (BCB)", 4382, secao="fiscal",
+    unidade="R$ milhoes", verificacao="conferencia_cruzada", revisao_ampla_ok=True)
 sgs("br.fiscal.dlsp_pib", "Divida liquida do setor publico", 4513, secao="fiscal", unidade="% do PIB", revisao_ampla_ok=True)
 sgs("br.fiscal.dbgg_pib", "Divida bruta do governo geral", 13762, secao="fiscal", unidade="% do PIB", revisao_ampla_ok=True)
 
@@ -266,6 +280,7 @@ for _cod, _slug, _nome, _un, _freq in [
     ("GDPNOW", "gdpnow", "GDPNow (Atlanta Fed)", "%", "trimestral"),
     ("MEDCPIM158SFRBCLE", "cpi_mediana", "CPI mediana (Cleveland Fed), mensal anualizada", "%", "mensal"),
     ("EXPINF10YR", "expectativa_inflacao_10a", "Expectativa de inflacao de 10 anos (Cleveland Fed)", "%", "mensal"),
+    ("NROU", "desemprego_natural", "Taxa natural de desemprego de longo prazo (CBO, via FRED)", "%", "trimestral"),
 ]:
     _eua(f"us.{_slug}", _nome, "fred", {"serie": _cod}, unidade=_un, freq=_freq,
          fonte="FRED (Federal Reserve Bank of St. Louis)", codigo=f"FRED {_cod}", url=FRED + _cod,

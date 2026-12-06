@@ -53,6 +53,16 @@ economista de banco central.
 - Série com `verificacao_nome: "pendente"` não vai para o site sem aviso.
 - Relatório e pendências: docs/05-relatorio-fase2.md.
 
+## Análises (Fase 3)
+- Decisões (Pedro, 05/12/2026): nowcast do PIB entra já (revoga essa parte da D5); sem X-13 — dessazonalização
+  com STL robusto + regressão de calendário (diferença para o X-13 medida no IBC-Br).
+- Pacote /analise: um módulo por método, saídas em data/analise/<nome>.json (todas com "rio_brembo_original").
+  Notas metodológicas em docs/metodologia/01..09; relatório em docs/06-relatorio-fase3.md.
+- Rodar: `.venv\Scripts\python -m analise.executar` (`--backtest` refaz nowcast e Copom); verificação
+  independente: `.venv\Scripts\python testserify_analise.py` (não pode importar /analise nem /pipeline).
+- Calendário oficial do Copom: preencher analise/config/copom_calendario.json (senão as reuniões além da
+  próxima são estimadas e marcadas assim).
+
 ## Design
 Estilo visual Rio Brembo (usar a skill `rio-brembo`): verde Grove, lima Zest, Oat/Paper,
 Red Hat Display + Hanken Grotesk. Mobile-first, sem rolagem horizontal, gráficos com download PNG.

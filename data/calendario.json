@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-05T21:40:38+00:00",
+ "gerado_em": "2026-12-05T22:33:37+00:00",
  "eventos": [
   {
    "quando": "2026-12-07T08:25:00-03:00",
@@ -77,7 +77,11 @@
    "evento": "Divulgação mensal",
    "series": [
     "br.desocupacao",
-    "br.rendimento.real"
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
    ]
   },
   {
@@ -138,7 +142,11 @@
    "evento": "Divulgação mensal",
    "series": [
     "br.desocupacao",
-    "br.rendimento.real"
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
    ]
   },
   {

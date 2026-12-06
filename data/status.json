@@ -1,8 +1,9 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-05T21:40:38+00:00",
+ "gerado_em": "2026-12-05T22:33:37+00:00",
  "resumo": {
-  "sem_novidade": 129
+  "sem_chave": 4,
+  "sem_novidade": 133
  },
  "n_alertas": 0,
  "series": {
@@ -45,6 +46,16 @@
    "ultimo_valor": 5.6934,
    "n_observacoes": 3497,
    "idade_dias": 1
+  },
+  "br.cdi.anualizado": {
+   "conector": "bcb_sgs",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-12-03",
+   "ultimo_valor": 13.65,
+   "n_observacoes": 3496,
+   "idade_dias": 2
   },
   "br.confianca.consumidor": {
    "conector": "bcb_sgs",
@@ -526,6 +537,16 @@
    "n_observacoes": 167,
    "idade_dias": 34
   },
+  "br.inflacao.meta": {
+   "conector": "bcb_sgs",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-01-01",
+   "ultimo_valor": 3.0,
+   "n_observacoes": 14,
+   "idade_dias": 338
+  },
   "br.inpc.mensal": {
    "conector": "ibge_sidra",
    "situacao": "sem_novidade",
@@ -846,6 +867,26 @@
    "n_observacoes": 167,
    "idade_dias": 34
   },
+  "br.massa.nominal": {
+   "conector": "ibge_sidra",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 390272.0,
+   "n_observacoes": 166,
+   "idade_dias": 65
+  },
+  "br.massa.real": {
+   "conector": "ibge_sidra",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 390272.0,
+   "n_observacoes": 166,
+   "idade_dias": 65
+  },
   "br.pib.4tri": {
    "conector": "ibge_sidra",
    "situacao": "sem_novidade",
@@ -875,6 +916,16 @@
    "ultimo_valor": 198.03,
    "n_observacoes": 55,
    "idade_dias": 157
+  },
+  "br.pib.nominal_12m": {
+   "conector": "bcb_sgs",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 13462356.1,
+   "n_observacoes": 166,
+   "idade_dias": 65
   },
   "br.pib.tt_dessaz": {
    "conector": "ibge_sidra",
@@ -925,6 +976,26 @@
    "ultimo_valor": -0.1,
    "n_observacoes": 165,
    "idade_dias": 95
+  },
+  "br.pnad.ocupados": {
+   "conector": "ibge_sidra",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 103677.0,
+   "n_observacoes": 166,
+   "idade_dias": 65
+  },
+  "br.rendimento.nominal": {
+   "conector": "ibge_sidra",
+   "situacao": "sem_novidade",
+   "detalhe": null,
+   "avisos": [],
+   "data_referencia": "2026-10-01",
+   "ultimo_valor": 3812.0,
+   "n_observacoes": 166,
+   "idade_dias": 65
   },
   "br.rendimento.real": {
    "conector": "ibge_sidra",
@@ -1034,13 +1105,10 @@
   },
   "us.cpi_mediana": {
    "conector": "fred",
-   "situacao": "sem_novidade",
-   "detalhe": null,
+   "situacao": "sem_chave",
+   "detalhe": "FRED_API_KEY nao configurada",
    "avisos": [],
-   "data_referencia": "2026-10-01",
-   "ultimo_valor": 3.6649805553,
-   "n_observacoes": 166,
-   "idade_dias": 65
+   "data_referencia": "2026-10-01"
   },
   "us.cpi_nucleo.12m": {
    "conector": "derivada",
@@ -1072,15 +1140,19 @@
    "n_observacoes": 166,
    "idade_dias": 34
   },
+  "us.desemprego_natural": {
+   "conector": "fred",
+   "situacao": "sem_chave",
+   "detalhe": "FRED_API_KEY nao configurada",
+   "avisos": [],
+   "data_referencia": null
+  },
   "us.expectativa_inflacao_10a": {
    "conector": "fred",
-   "situacao": "sem_novidade",
-   "detalhe": null,
+   "situacao": "sem_chave",
+   "detalhe": "FRED_API_KEY nao configurada",
    "avisos": [],
-   "data_referencia": "2026-11-01",
-   "ultimo_valor": 2.66630958,
-   "n_observacoes": 167,
-   "idade_dias": 34
+   "data_referencia": "2026-11-01"
   },
   "us.fed.effr": {
    "conector": "nyfed",
@@ -1124,13 +1196,10 @@
   },
   "us.gdpnow": {
    "conector": "fred",
-   "situacao": "sem_novidade",
-   "detalhe": null,
+   "situacao": "sem_chave",
+   "detalhe": "FRED_API_KEY nao configurada",
    "avisos": [],
-   "data_referencia": "2026-10-01",
-   "ultimo_valor": 3.1036,
-   "n_observacoes": 56,
-   "idade_dias": 65
+   "data_referencia": "2026-10-01"
   },
   "us.participacao": {
    "conector": "bls",

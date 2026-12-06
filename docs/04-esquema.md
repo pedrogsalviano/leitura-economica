@@ -153,3 +153,13 @@ diária 7, semanal 14, mensal 100, trimestral 200) recebe `desatualizada: true` 
 
 Rejeitou: o arquivo antigo fica intacto (a gravação é atômica), a situação vira `rejeitada` e o
 workflow abre ou comenta uma issue com a etiqueta `alerta-dados`.
+
+## 9. Análises (`data/analise/<nome>.json`, Fase 3)
+
+Cálculos próprios do Rio Brembo sobre séries oficiais. Todo arquivo traz: `esquema`, `id` (`analise.<nome>`),
+`rio_brembo_original: true`, `gerado_em`, `nome`, `metodo` (uma frase), `nota` (caminho da nota metodológica),
+`data_referencia` e os resultados. Arquivos: `dessaz`, `compostos`, `nowcast`, `curvas`, `copom`, `taylor`,
+`trabalho_fiscal`, `eua`. Séries dentro deles seguem o formato `[[data, valor], ...]`.
+Uso interno (não vão para a interface): `_status.json` (situação de cada análise), `_curvas_ajustes.json`
+(cache do ajuste de curvas), `_nowcast_backtest.json` (backtest detalhado), `_verificacao.txt` (saída do
+verify_analise no Actions). Falha de uma análise mantém o JSON anterior e entra em `_alertas.json`.
