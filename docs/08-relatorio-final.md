@@ -53,6 +53,17 @@ GitHub com resultado "tudo dentro do prazo (135 séries)"; verificação indepen
 | 9b | **CLAUDE.md** ainda listava a meta "macro no site em até 30 min", suspensa pela decisão D3. | Anotado no próprio arquivo. |
 | 10 | Erros achados nas fases anteriores e já corrigidos: filtro do Focus, coluna da curva da Anbima, fuso do calendário do IBGE, segredo do FRED com quebra de linha, tabela estourando no celular, contraste dos rótulos, arredondamento do verificador. | Ver relatórios 05 e 07. |
 
+**Atualização de 06/12/2026, depois deste relatório.** O site de séries do Banco Central recusa
+consultas ("Requisição inválida"), então a conferência foi feita por outro caminho: o Ipeadata (Ipea,
+governo federal), que republica as mesmas séries com nome.
+- **IGP-M confirmado**: a SGS 189 é igual à série "IGP-M (% a.m.)" do Ipeadata em 167 de 167 meses
+  desde 2013.
+- **CAGED confirmado**: a variação mensal da SGS 28763 é igual ao "saldo com ajuste do Novo Caged" do
+  Ipeadata em 79 de 81 meses desde fev/2020, inclusive o mais recente. **A suspeita do item 1 da
+  tabela acima estava errada**: o saldo de +3.271 em outubro é o número oficial, não um dado parcial.
+  As duas séries deixaram de ser "pendentes". O CAGED continua fora da faixa do topo até decisão do Pedro.
+- **EX3 e P55 continuam sem confirmação**: o Ipeadata não tem esses dois núcleos.
+
 ### 3.2 Pode estar errado (não corrigido)
 
 | # | Risco | Por que não foi resolvido |

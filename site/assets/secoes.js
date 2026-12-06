@@ -26,6 +26,7 @@ const obsDe = (s, desde = "2013-01-01") => (s ? s.observacoes.filter((o) => o[0]
 // ============================================================== faixa de indicadores
 const FAIXA = {
   "br.pib.tt_dessaz": ["PIB (trimestre contra trimestre)", "GDP (quarter on quarter)", 1, "%"],
+  "br.caged.saldo": ["Empregos formais criados no mês", "Formal jobs added in the month", 0, ""],
   "br.rendimento.real": ["Rendimento médio real do trabalho", "Average real labor earnings", 0, "R$"],
   "br.desocupacao": ["Desocupação", "Unemployment", 1, "%"],
   "br.ipca.12m": ["Inflação (IPCA) em 12 meses", "Inflation (IPCA), 12 months", 2, "%"],
@@ -57,10 +58,10 @@ export async function indicadores() {
 // ============================================================== 4 perguntas
 export async function perguntas() {
   const [dz, cv, nc, s] = await Promise.all([analise("dessaz"), analise("curvas"), analise("nowcast"),
-    S(["br.focus.ipca.ano1", "br.desocupacao", "br.pnad.ocupados", "br.pib.tt_dessaz", "br.pib.4tri", "br.inflacao.meta"])]);
+    S(["br.focus.ipca.ano1", "br.desocupacao", "br.caged.saldo", "br.pib.tt_dessaz", "br.pib.4tri", "br.inflacao.meta"])]);
   const nuc = dz.series.media_nucleos, meta = s["br.inflacao.meta"] ? ultimo(s["br.inflacao.meta"].observacoes)[1] : 3;
-  const des = s["br.desocupacao"], k12 = meses12(des), ocup = s["br.pnad.ocupados"], ko = ocup ? meses12(ocup) : -1;
-  const ocup12 = ko >= 0 ? (ocup.ultimo_valor / ocup.observacoes[ko][1] - 1) * 100 : null;
+  const des = s["br.desocupacao"], k12 = meses12(des), caged = s["br.caged.saldo"];
+  const media3 = caged ? caged.observacoes.slice(-3).reduce((a, o) => a + o[1], 0) / 3 : null;
   const v = cv.variacao_no_ano_pb;
   const par = (dt, dd) => `<div class="par"><dt>${dt}</dt><dd>${dd}</dd></div>`;
   const q = (titulo, pares, texto, alvo, rot) => `<div class="pergunta"><h3>${titulo}</h3><dl>${pares.join("")}</dl><p>${texto}</p><a href="#${alvo}">${rot} →</a></div>`;
@@ -74,9 +75,9 @@ export async function perguntas() {
   ${q(tx("O mercado de trabalho está esfriando?", "Is the labor market cooling?"), [
     par(tx("Desocupação", "Unemployment rate"), oficial(des, { casas: 1, sufixo: "%" })),
     par(tx("Um ano antes", "A year earlier"), k12 >= 0 ? oficial(des, { i: k12, casas: 1, sufixo: "%" }) : "–"),
-    par(tx("Pessoas ocupadas, em 12 meses", "Employed people, 12-month change"), ocup12 === null ? "–" : sinal(ocup12, 1) + "%"),
-  ], tx("A taxa de desocupação e o número de pessoas trabalhando mostram, juntos, se a economia segue criando vagas. Os dois vêm da pesquisa domiciliar do IBGE.",
-    "The unemployment rate and the number of people at work together show whether the economy is still creating jobs. Both come from the IBGE household survey."), "trabalho", tx("Trabalho", "Labor"))}
+    par(tx("Empregos formais, média de 3 meses", "Formal jobs, 3-month average"), media3 === null ? "–" : sinal(media3 / 1000, 0) + tx(" mil", "k")),
+  ], tx("A taxa de desocupação (IBGE) e a criação de empregos com carteira (Novo CAGED) mostram, juntas, se as empresas seguem contratando.",
+    "The unemployment rate (IBGE) and formal job creation (Novo CAGED) together show whether firms are still hiring."), "trabalho", tx("Trabalho", "Labor"))}
   ${q(tx("A atividade está forte ou fraca?", "Is activity strong or weak?"), [
     par(tx("PIB, último trimestre", "GDP, latest quarter") + ` <small>(${ref(s["br.pib.tt_dessaz"].data_referencia, "trimestral")})</small>`, oficial(s["br.pib.tt_dessaz"], { casas: 1, sufixo: "%" })),
     par(tx("PIB, quatro trimestres", "GDP, four quarters"), oficial(s["br.pib.4tri"], { casas: 1, sufixo: "%" })),
@@ -169,8 +170,8 @@ export async function trabalho() {
     [tx("Indicador", "Indicator"), tx("1 mês", "1 month"), tx("Média 3 m", "3-mo avg"), tx("Média 12 m", "12-mo avg")],
     `<tr><th scope="row">${tx("Saldo", "Net jobs")}<small>${ref(caged.data_referencia, "mensal")}</small></th>${td(med(1), 0)}${td(med(3), 0)}${td(med(12), 0)}</tr>`,
     notaFonte([s["br.caged.estoque"]]),
-    `<p class="fonte">${tx("Atenção: este saldo é a variação do estoque de empregos que o BCB republica, não o saldo divulgado pelo Ministério do Trabalho. Os dois podem divergir, e o mês mais recente pode estar incompleto; o número ainda não foi conferido na fonte primária.",
-      "Caution: this is the change in the employment stock republished by the central bank, not the net figure announced by the Labor Ministry. The two can differ, and the latest month may be incomplete; the number has not yet been checked against the primary source.")}</p>`)}
+    `<p class="fonte">${tx("Este saldo é a variação do estoque de empregos formais que o Banco Central republica. Ele corresponde ao saldo com ajuste do Novo CAGED, que inclui declarações entregues fora do prazo; por isso os meses anteriores mudam um pouco a cada divulgação e deixam de coincidir com o saldo anunciado na época pelo Ministério do Trabalho.",
+      "This is the change in the stock of formal jobs republished by the central bank. It matches the adjusted Novo CAGED balance, which includes late filings; that is why earlier months change slightly with each release and no longer match the figure the Labor Ministry announced at the time.")}</p>`)}
   </div></div>`;
 }
 

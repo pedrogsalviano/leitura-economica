@@ -75,7 +75,7 @@ sidra("br.ipca15.12m", "IPCA-15 - acumulado em 12 meses", 3065, 1120, "mensal", 
       calendario=("ibge", "Índice Nacional de Preços ao Consumidor Amplo 15"))
 sidra("br.inpc.mensal", "INPC - variacao mensal", 1736, 44, "mensal", secao="inflacao", unidade="%", calendario=IPCA_CAL)
 sgs("br.igpm.mensal", "IGP-M - variacao mensal (FGV, via BCB)", 189, secao="inflacao", unidade="%",
-    orgao="FGV via BCB", verificacao="pendente")
+    orgao="FGV via BCB", verificacao="conferencia_cruzada")  # = Ipeadata IGP12_IGPMG12 em 167 de 167 meses (06/12/2026)
 for _id, _nome, _cod in [
     ("nucleo_ex0", "Nucleo EX0 (sem monitorados e alimentos no domicilio)", 11427),
     ("nucleo_ex2", "Nucleo EX2", 16121),
@@ -140,9 +140,11 @@ sidra("br.massa.nominal", "Massa de rendimento nominal habitual (PNAD Continua)"
 sidra("br.massa.real", "Massa de rendimento real habitual (PNAD Continua)", 6392, 6293, "trimestre_movel",
       secao="trabalho", unidade="R$ milhoes", calendario=PNAD_CAL, revisao_ampla_ok=True)
 sgs("br.caged.estoque", "Novo CAGED - estoque de empregos formais (MTE, via BCB)", 28763, secao="trabalho",
-    unidade="vinculos", orgao="MTE via BCB", verificacao="pendente", revisao_ampla_ok=True)
-derivada("br.caged.saldo", "Novo CAGED - saldo mensal (variacao do estoque)", "diferenca", ["br.caged.estoque"],
-         secao="trabalho", unidade="vinculos", freq="mensal", verificacao="pendente", revisao_ampla_ok=True)
+    unidade="vinculos", orgao="MTE via BCB", verificacao="conferencia_cruzada", revisao_ampla_ok=True)
+# a variação do estoque = "Empregados - saldo - com ajuste - novo Caged" do Ipeadata (CAGED12_SALDONAJU12)
+# em 79 de 81 meses desde fev/2020, inclusive o último (conferido em 06/12/2026)
+derivada("br.caged.saldo", "Novo CAGED - saldo mensal com ajuste (variacao do estoque)", "diferenca", ["br.caged.estoque"],
+         secao="trabalho", unidade="vinculos", freq="mensal", revisao_ampla_ok=True)
 
 # ---------------------------------------------------------------- Brasil: fiscal
 sgs("br.fiscal.primario_12m_pib", "Resultado primario do setor publico, 12 meses (NFSP: positivo = deficit)", 5793,
@@ -290,7 +292,7 @@ for _cod, _slug, _nome, _un, _freq in [
 # ---------------------------------------------------------------- faixa de indicadores (latest.json)
 FAIXA = [
     ("PIB (t/t, com ajuste sazonal)", "br.pib.tt_dessaz"),
-    ("Rendimento real do trabalho", "br.rendimento.real"),
+    ("Empregos formais (saldo CAGED)", "br.caged.saldo"),
     ("Desocupacao", "br.desocupacao"),
     ("IPCA 12 meses", "br.ipca.12m"),
     ("IPCA-15 12 meses", "br.ipca15.12m"),
