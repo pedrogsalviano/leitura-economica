@@ -4,16 +4,16 @@ name: Coleta diária
 #
 # Limitações conhecidas do cron do GitHub e como são tratadas aqui:
 # - atraso: o agendador é "melhor esforço" e pode atrasar minutos ou dezenas de minutos. Por isso o
-#   horário é 09:30 UTC (06:30 BRT), fora de hora cheia e com folga para a meta das 07:00 BRT;
-# - execução pulada: uma segunda entrada às 12:30 UTC serve só de rede de segurança. Ela verifica
+#   horário é 09:25 UTC (06:25 BRT), fora de hora cheia e com folga para a meta das 07:00 BRT;
+# - execução pulada: uma segunda entrada às 12:25 UTC serve só de rede de segurança. Ela verifica
 #   se a coleta do dia já aconteceu e, se sim, termina sem coletar nada;
 # - desativação por inatividade: workflows agendados são desligados após 60 dias sem atividade no
 #   repositório. O commit diário dos dados já conta como atividade e, além disso, o último passo
 #   reativa o workflow pela API a cada execução.
 on:
   schedule:
-    - cron: "30 9 * * *"
-    - cron: "30 12 * * *"
+    - cron: "25 9 * * *"
+    - cron: "25 12 * * *"
   workflow_dispatch:
     inputs:
       completo:
@@ -51,7 +51,7 @@ jobs:
               echo "A coleta de hoje ($ultima) já rodou; rede de segurança não precisa agir."
               rodar=false
             else
-              echo "::warning::A coleta das 09:30 UTC não rodou hoje (última: ${ultima:-nunca}). Coletando agora."
+              echo "::warning::A coleta das 09:25 UTC não rodou hoje (última: ${ultima:-nunca}). Coletando agora."
             fi
           fi
           # domingo: a coleta do dia é a carga completa, que também detecta revisões no histórico

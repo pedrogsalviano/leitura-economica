@@ -22,7 +22,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-HORAS_COLETA = 30       # coleta diária às 09:30 UTC; mais que isso = uma coleta perdida
+HORAS_COLETA = 30       # coleta diária às 09:25 UTC; mais que isso = uma coleta perdida
 HORAS_TOLERANCIA = 30   # entre a divulgação oficial e a coleta seguinte
 HORAS_VERIFICACAO = 54  # a verificação roda junto com a coleta; dois dias sem ela é problema
 SITUACOES_RUINS = {"erro_fonte": "a fonte falhou na última coleta", "rejeitada": "dado novo rejeitado pela validação",

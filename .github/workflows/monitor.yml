@@ -1,12 +1,12 @@
 name: Monitor de prazos
 
 # Não coleta nada: só lê os JSON publicados e acusa o que passou do prazo. Roda em horário diferente
-# da coleta (09:30 UTC) para avisar também quando a própria coleta não rodou.
+# da coleta (09:25 UTC) para avisar também quando a própria coleta não rodou.
 # Se houver problema, o workflow FALHA (o GitHub avisa o dono do repositório por e-mail) e uma issue
 # com a etiqueta "monitor" é aberta ou comentada.
 on:
   schedule:
-    - cron: "17 15 * * *"   # 12:17 de Brasília
+    - cron: "13 15 * * *"   # 12:13 de Brasília
   workflow_dispatch:
 
 permissions:

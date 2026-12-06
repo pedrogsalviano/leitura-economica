@@ -17,9 +17,9 @@ O que roda sozinho (horários de Brasília):
 
 | Horário | Workflow | Faz |
 |---|---|---|
-| ~06:30 | `coleta.yml` | Coleta, valida, calcula as análises, confere 30 valores na fonte, grava os JSON e publica o site. |
-| ~09:30 | `coleta.yml` (rede de segurança) | Só coleta se a das 06:30 não rodou. |
-| ~12:17 | `monitor.yml` | Não coleta. Lê os JSON e falha, abrindo issue, se algo passou do prazo. |
+| ~06:25 | `coleta.yml` | Coleta, valida, calcula as análises, confere 30 valores na fonte, grava os JSON e publica o site. |
+| ~09:25 | `coleta.yml` (rede de segurança) | Só coleta se a das 06:25 não rodou. |
+| ~12:13 | `monitor.yml` | Não coleta. Lê os JSON e falha, abrindo issue, se algo passou do prazo. |
 | A cada envio de código em `site/` | `publicar.yml` | Republica o site sem coletar. |
 | Domingo | `coleta.yml` | A coleta do dia recarrega todo o histórico e refaz os testes de desempenho dos modelos. |
 
