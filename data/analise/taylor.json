@@ -2,36 +2,36 @@
  "esquema": "1.0",
  "id": "analise.taylor",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-06T17:10:11+00:00",
+ "gerado_em": "2026-12-07T12:52:18+00:00",
  "nome": "Regra de Taylor",
- "data_referencia": "2026-11-01",
+ "data_referencia": "2026-12-01",
  "nota": "docs/metodologia/06-regra-de-taylor.md",
  "metodo": "Brasil: forma prospectiva com Focus 12m; 3 juros neutros x 2 hiatos, mediana e faixa. EUA: Taylor (1993) e balanced approach, r* de 0,5 e 2,0 (hipóteses explícitas).",
  "brasil": {
-  "data_referencia": "2026-11-01",
+  "data_referencia": "2026-12-01",
   "selic_meta": 13.75,
-  "regra_mediana": 12.2982,
-  "regra_minima": 10.8014,
-  "regra_maxima": 13.6821,
-  "regra_suavizada": 13.5322,
+  "regra_mediana": 12.4441,
+  "regra_minima": 11.2038,
+  "regra_maxima": 13.7481,
+  "regra_suavizada": 13.5541,
   "variantes_ultimo": {
-   "focus_longo_prazo|hp_pib": 12.1387,
-   "focus_longo_prazo|desemprego_okun": 12.4577,
-   "media_historica_ex_ante|hp_pib": 10.8014,
-   "media_historica_ex_ante|desemprego_okun": 11.1204,
-   "juro_real_10a_mercado|hp_pib": 13.3631,
-   "juro_real_10a_mercado|desemprego_okun": 13.6821
+   "focus_longo_prazo|hp_pib": 12.2845,
+   "focus_longo_prazo|desemprego_okun": 12.6036,
+   "media_historica_ex_ante|hp_pib": 11.2038,
+   "media_historica_ex_ante|desemprego_okun": 11.5228,
+   "juro_real_10a_mercado|hp_pib": 13.429,
+   "juro_real_10a_mercado|desemprego_okun": 13.7481
   },
   "insumos_ultimo": {
-   "expectativa_12m": 5.1813,
+   "expectativa_12m": 5.4389,
    "meta_12m": 3.0,
    "hiato_hp_pib": -1.2475,
    "hiato_desemprego": -0.6093,
    "coef_okun_estimado": -0.9957,
-   "neutro_focus": 6.4904,
-   "neutro_media_hist": 5.1531,
-   "neutro_mercado_10a": 7.7148,
-   "juro_real_ex_ante": 8.1466
+   "neutro_focus": 6.25,
+   "neutro_media_hist": 5.1692,
+   "neutro_mercado_10a": 7.3945,
+   "juro_real_ex_ante": 7.8824
   },
   "serie": {
    "selic_meta": [
@@ -702,6 +702,10 @@
     [
      "2026-11-01",
      13.75
+    ],
+    [
+     "2026-12-01",
+     13.75
     ]
    ],
    "regra_mediana": [
@@ -1371,7 +1375,11 @@
     ],
     [
      "2026-11-01",
-     12.3
+     12.08
+    ],
+    [
+     "2026-12-01",
+     12.44
     ]
    ],
    "regra_minima": [
@@ -2041,7 +2049,11 @@
     ],
     [
      "2026-11-01",
-     10.8
+     10.82
+    ],
+    [
+     "2026-12-01",
+     11.2
     ]
    ],
    "regra_maxima": [
@@ -2711,7 +2723,11 @@
     ],
     [
      "2026-11-01",
-     13.68
+     13.7
+    ],
+    [
+     "2026-12-01",
+     13.75
     ]
    ],
    "regra_suavizada": [
@@ -3377,7 +3393,11 @@
     ],
     [
      "2026-11-01",
-     13.53
+     13.5
+    ],
+    [
+     "2026-12-01",
+     13.55
     ]
    ],
    "juro_real_ex_ante": [
@@ -4047,7 +4067,11 @@
     ],
     [
      "2026-11-01",
-     8.15
+     8.13
+    ],
+    [
+     "2026-12-01",
+     7.88
     ]
    ]
   }

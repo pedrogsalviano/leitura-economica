@@ -1,23 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-06T17:04:44+00:00",
+ "gerado_em": "2026-12-07T12:50:24+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-07T08:25:00-03:00",
-   "origem": "regra",
-   "evento": "focus",
-   "series": [
-    "br.focus.ipca.ano0",
-    "br.focus.ipca.ano1",
-    "br.focus.pib.ano0",
-    "br.focus.pib.ano1",
-    "br.focus.selic.ano0",
-    "br.focus.selic.ano1",
-    "br.focus.cambio.ano0",
-    "br.focus.cambio.ano1",
-    "br.focus.ipca.12m_suavizada"
-   ]
-  },
   {
    "quando": "2026-12-08T09:00:00-03:00",
    "origem": "ibge",
@@ -51,6 +35,22 @@
     "br.ipca.mensal",
     "br.ipca.12m",
     "br.inpc.mensal"
+   ]
+  },
+  {
+   "quando": "2026-12-14T08:25:00-03:00",
+   "origem": "regra",
+   "evento": "focus",
+   "series": [
+    "br.focus.ipca.ano0",
+    "br.focus.ipca.ano1",
+    "br.focus.pib.ano0",
+    "br.focus.pib.ano1",
+    "br.focus.selic.ano0",
+    "br.focus.selic.ano1",
+    "br.focus.cambio.ano0",
+    "br.focus.cambio.ano1",
+    "br.focus.ipca.12m_suavizada"
    ]
   },
   {

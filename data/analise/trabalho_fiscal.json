@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.trabalho_fiscal",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-06T17:10:16+00:00",
+ "gerado_em": "2026-12-07T12:52:22+00:00",
  "data_referencia": "2026-10-01",
  "nome": "Custo do trabalho e dinâmica da dívida",
  "nota": "docs/metodologia/07-custo-do-trabalho.md; docs/metodologia/08-fiscal.md",
@@ -5662,58 +5662,58 @@
   "trajetoria": [
    {
     "ano": 2026,
-    "dbgg_projetada": 84.5961,
-    "dbgg_projetada_custo_implicito": 82.5073,
-    "dbgg_focus": 83.6,
+    "dbgg_projetada": 84.5836,
+    "dbgg_projetada_custo_implicito": 82.4951,
+    "dbgg_focus": 83.65,
     "selic_media": 14.375,
     "custo_implicito": 11.534,
-    "pib_nominal": 6.9544,
+    "pib_nominal": 6.9703,
     "superavit_focus": -0.5,
-    "superavit_estabilizador": 5.8694
+    "superavit_estabilizador": 5.8551
    },
    {
     "ano": 2027,
-    "dbgg_projetada": 90.7678,
-    "dbgg_projetada_custo_implicito": 87.1053,
+    "dbgg_projetada": 90.8177,
+    "dbgg_projetada_custo_implicito": 87.1532,
     "dbgg_focus": 88.0,
     "selic_media": 13.375,
     "custo_implicito": 11.534,
-    "pib_nominal": 6.1339,
+    "pib_nominal": 6.0596,
     "superavit_focus": -0.4,
-    "superavit_estabilizador": 6.1927
+    "superavit_estabilizador": 6.2641
    },
    {
     "ano": 2028,
-    "dbgg_projetada": 96.5232,
-    "dbgg_projetada_custo_implicito": 92.1539,
+    "dbgg_projetada": 96.5435,
+    "dbgg_projetada_custo_implicito": 92.2757,
     "dbgg_focus": 91.5,
-    "selic_media": 12.125,
+    "selic_media": 12.0,
     "custo_implicito": 11.534,
-    "pib_nominal": 5.768,
+    "pib_nominal": 5.6859,
     "superavit_focus": -0.3,
-    "superavit_estabilizador": 5.8014
+    "superavit_estabilizador": 5.7679
    },
    {
     "ano": 2029,
-    "dbgg_projetada": 101.1,
-    "dbgg_projetada_custo_implicito": 96.9919,
-    "dbgg_focus": 94.2,
-    "selic_media": 11.0,
+    "dbgg_projetada": 100.8936,
+    "dbgg_projetada_custo_implicito": 97.12,
+    "dbgg_focus": 94.0501,
+    "selic_media": 10.75,
     "custo_implicito": 11.534,
     "pib_nominal": 6.08,
     "superavit_focus": -0.1,
-    "superavit_estabilizador": 4.689
+    "superavit_estabilizador": 4.4417
    },
    {
     "ano": 2030,
-    "dbgg_projetada": 105.4735,
-    "dbgg_projetada_custo_implicito": 102.1373,
-    "dbgg_focus": 96.6501,
-    "selic_media": 10.5,
+    "dbgg_projetada": 104.9448,
+    "dbgg_projetada_custo_implicito": 102.1984,
+    "dbgg_focus": 96.6001,
+    "selic_media": 10.25,
     "custo_implicito": 11.534,
-    "pib_nominal": 6.0035,
+    "pib_nominal": 6.08,
     "superavit_focus": -0.085,
-    "superavit_estabilizador": 4.474
+    "superavit_estabilizador": 4.1254
    }
   ],
   "limite": "Cenário (a) usa a Selic média como custo: superestima o custo quando há muita dívida prefixada/indexada antiga a taxas menores e subestima quando a curva está acima da Selic."
