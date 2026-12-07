@@ -1,7 +1,7 @@
-# Projeto Rio Brembo
+# Projeto Leitura Econômica
 
 ## O que é
-Um site público e gratuito, bilíngue (pt-BR padrão, inglês por botão), chamado **Rio Brembo**,
+Um site público e gratuito, bilíngue (pt-BR padrão, inglês por botão), chamado **Leitura Econômica** (feito pela Rio Brembo, que é só a empresa; ver "Marca"),
 que dá uma leitura contínua da saúde da economia brasileira, com uma seção resumida dos EUA.
 Referência de funcionamento: https://econvitals.org/ (estudar a fundo o que mostra, como organiza
 e como atualiza; NÃO copiar marca, textos ou identidade visual, pois a Leitura Econômica é um produto próprio).
@@ -74,8 +74,8 @@ economista de banco central.
 - Relatório e pendências: docs/07-relatorio-fase4.md.
 
 ## Operação (Fase 5)
-- Site: https://pedrogsalviano.github.io/rio-brembo/ (painel, sobre.html, status/). Repositório público
-  pedrogsalviano/rio-brembo. GitHub CLI em "C:\Program Files\GitHub CLI\gh.exe" (fora do PATH).
+- Site: https://pedrogsalviano.github.io/leitura-economica/ (painel, sobre.html, status/). Repositório público
+  pedrogsalviano/leitura-economica. GitHub CLI em "C:\Program Files\GitHub CLI\gh.exe" (fora do PATH).
 - Workflows: coleta.yml (diária, também publica), monitor.yml (prazos, sem coletar; falha e abre issue),
   publicar.yml (republica o site quando site/ muda, sem coletar), testes.yml.
 - Ações do Pages fixadas em upload-pages-artifact@v3 e deploy-pages@v4: as v5 falharam no deploy.
@@ -83,9 +83,28 @@ economista de banco central.
 - A regra de "dado defasado" existe em site/assets/nucleo.js e em pipeline/monitor.py: mudar as duas juntas.
 - Manutenção e "série nova em 5 passos": docs/09-manutencao.md. Pendências e riscos: docs/08-relatorio-final.md.
 
+
+## Marca (decisões do Pedro, 07/12/2026)
+- Produto = **Leitura Econômica**. A Rio Brembo é só a empresa e aparece UMA vez no site: no fim do
+  sobre.html (seção "Quem faz"), junto com o nome do Pedro. No README, só como autora, no fim.
+- Etiqueta de cálculo próprio: "cálculo proprietário" / "proprietary estimate".
+- Repositório e site renomeados para `leitura-economica`. Sem redirecionamento do endereço antigo.
+- Nomes internos que NÃO mudam (quebrariam verificação ou histórico): campo `rio_brembo_original` dos JSON
+  de análise, `window.rbTela` / `rbAbrirTudo`, chave `rb-idioma`, User-Agent dos conectores e do
+  verificador, loggers `riobrembo.*`, usuário `rio-brembo-bot` do workflow, nome da pasta local.
+- `pipeline/catalogo.py` grava a fonte das séries derivadas como "Calculo proprietario sobre ...";
+  `nomeFonte()` (nucleo.js) e secoes.js dependem de o texto começar com "Calculo".
+
 ## Design
-Estilo visual Rio Brembo (usar a skill `rio-brembo`): verde Grove, lima Zest, Oat/Paper,
-Red Hat Display + Hanken Grotesk. Mobile-first, sem rolagem horizontal, gráficos com download PNG.
+Estilo visual **Traço** (usar a skill `traco`): tinta azul e lápis vermelho sobre papel; Newsreader (títulos e
+números, peso 300) + Figtree (rótulos, tabelas, notas). Paleta (claro / escuro), definida em `site/assets/estilo.css`:
+papel #ffffff / #0d1645; wash #f4f6fc / #131e57; tinta #1a2a86 / #e9ecff; tinta fina #5a66a6 / #a3acdf;
+quadriculado #e6ecf8 e #cfd9f0; lápis #cf3125 / #ff6b4f; petróleo #0f7470 / #4fd0c3; ocre #c4850f / #f2b84b;
+grafite #3b4054 / #c9cde0. Séries de gráfico na ordem tinta, ocre, petróleo, grafite; o vermelho não é série.
+- Doodles e traços da página em `site/assets/traco.js` (um traço por seção, escolhido pelo significado).
+- Os gráficos leem as cores das variáveis CSS (`cores()` em graficos.js); não escrever cor fixa em JS.
+- Papel quadriculado só atrás de dados. Sem gradientes, sombras, blocos chapados ou caixa-alta espaçada.
+- Mobile-first, sem rolagem horizontal, contraste AA, gráficos com download PNG (sempre em papel branco).
 
 ## Como trabalhar (padrão de ambição)
 - Antes de executar cada fase, liste: o que um economista-chefe de banco central / pesquisador do
