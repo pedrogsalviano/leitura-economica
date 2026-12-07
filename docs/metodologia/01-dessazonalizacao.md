@@ -21,7 +21,7 @@ anualizados **dessazonalizados**; é isso que estas tabelas entregam.
    `((Π(1+x_i))^(12/k) − 1)`; 12 meses sobre a taxa **original** (a soma dos fatores sazonais em 12 meses é
    ~0, e 12 meses é o número oficial).
 4. **Média dos 5 núcleos** (EX0, EX2, MS, MA, DP): média simples das taxas ajustadas, como o BCB acompanha.
-5. **Inflação "ecumênica"** (Rio Brembo original): mediana de 18 medidas = {5 núcleos + serviços} × {3m aa,
+5. **Inflação "ecumênica"** (cálculo proprietário): mediana de 18 medidas = {5 núcleos + serviços} × {3m aa,
    6m aa, 12m}. É uma leitura robusta do "centro" da inflação, que não depende de escolher um núcleo.
 
 ## Escolhas e por quê

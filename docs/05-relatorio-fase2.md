@@ -1,7 +1,7 @@
 # 05 — Relatório da Fase 2: pipeline de dados
 
 Data: 05/12/2026. Estado: **pipeline rodando localmente e no GitHub Actions, verificado nos dois**.
-Repositório: https://github.com/pedrogsalviano/rio-brembo — página: https://pedrogsalviano.github.io/rio-brembo/
+Repositório: https://github.com/pedrogsalviano/leitura-economica — página: https://pedrogsalviano.github.io/leitura-economica/
 
 ## 1. O que foi construído
 

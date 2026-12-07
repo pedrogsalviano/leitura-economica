@@ -124,7 +124,7 @@ janela e **sai em segundos** quando o calendário diz que não há nada.
 | **VIX, DXY, CDS, EMBI, ouro, cobre** | Índices e cotações privadas. | Dólar amplo do Fed; IC-Br do BCB; Brent da EIA. Sem VIX, CDS ou EMBI. |
 | **JOLTS** brasileiro | Não existe. | Rotatividade do CAGED. |
 | Nowcast oficial do PIB brasileiro | O BCB não publica em série. | IBC-Br + nowcast próprio + Focus trimestral. |
-| IPCA **dessazonalizado** | O IBGE não publica. | Dessazonalização própria (X-13), marcada como cálculo do Rio Brembo. |
+| IPCA **dessazonalizado** | O IBGE não publica. | Dessazonalização própria (X-13), marcada como cálculo proprietário. |
 | Dot Plot | O Copom não publica. | Distribuição Focus da Selic por reunião. |
 | Histórico diário da ETTJ desde 2013 | O site aberto da Anbima guarda poucos dias (a confirmar). | Reconstruir do CSV do Tesouro Direto (desde 2004) ou coletar daqui para frente. |
 | Curva dos EUA no mesmo dia | Endpoint oficial apareceu atrasado. | H.15 do Fed como segunda via; mostrar sempre a data do fechamento. |

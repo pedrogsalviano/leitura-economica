@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Status dos dados — Leitura Econômica, da Rio Brembo</title>
+<title>Status dos dados — Leitura Econômica</title>
 <meta name="description" content="Quando cada fonte foi coletada pela última vez, quais dados estão fora do prazo e o resultado da última verificação contra as fontes oficiais.">
-<meta name="theme-color" content="#1C3A27">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%231C3A27%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23B5D334%27%3Erb%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1645" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M0 22 L11 22 C24 22 22 7 16 7 C10 7 8 22 21 22 L32 22%27 fill=%27none%27 stroke=%27%231a2a86%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Figtree:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../assets/estilo.css">
 <script type="module">
-  import { catalogo, defasagem, definirIdioma, descobrirBase, esc, estado, idiomaInicial, ler, quando, ref, tx } from "../assets/nucleo.js";
+  import { catalogo, defasagem, definirIdioma, descobrirBase, esc, estado, idiomaInicial, ler, nomeFonte, quando, ref, tx } from "../assets/nucleo.js";
+  import { tracos } from "../assets/traco.js";
 
   const SITUACAO = {
     atualizada: ["dado novo na última coleta", "new data in the latest collection"], revisada: ["valores revisados pela fonte", "values revised by the source"],
@@ -33,7 +35,7 @@
       const tudoOk = horas <= 30 && !defasadas.length && !falhas.length && (!ver || ver.conferem === ver.total);
 
       const porFonte = {};
-      info.forEach((i) => { const f = i.s.derivada ? tx("Cálculo Rio Brembo (séries derivadas)", "Rio Brembo estimates (derived series)") : i.s.fonte; (porFonte[f] = porFonte[f] || []).push(i); });
+      info.forEach((i) => { const f = i.s.derivada ? tx("Cálculo proprietário (séries derivadas)", "Proprietary estimates (derived series)") : i.s.fonte; (porFonte[f] = porFonte[f] || []).push(i); });
       const linhasFonte = Object.entries(porFonte).sort((a, b) => a[0].localeCompare(b[0])).map(([f, lista]) => {
         const coleta = lista.map((i) => i.s.coletado_em).sort()[0];
         const novo = lista.map((i) => i.s.atualizado_em).sort().at(-1);
@@ -44,7 +46,7 @@
 
       const linhasSerie = info.sort((a, b) => (b.motivo ? 1 : 0) - (a.motivo ? 1 : 0) || a.s.fonte.localeCompare(b.s.fonte) || a.s.id.localeCompare(b.s.id)).map((i) => {
         const [pt, en] = SITUACAO[i.sit] || [i.sit, i.sit];
-        return `<tr><th scope="row">${esc(i.s.id)}<small>${esc(i.s.fonte)} · ${esc(i.s.codigo)}</small></th>
+        return `<tr><th scope="row">${esc(i.s.id)}<small>${esc(nomeFonte(i.s.fonte))} · ${esc(i.s.codigo)}</small></th>
           <td>${ref(i.s.data_referencia, i.s.frequencia)}</td><td class="some-estreito">${quando(i.s.atualizado_em, false)}</td>
           <td>${i.motivo ? `<span class="selo defasado">${tx("fora do prazo", "overdue")}</span><small>${esc(i.motivo)}</small>` : RUINS.has(i.sit) ? `<span class="selo pendente">${tx(pt, en)}</span>` : tx(pt, en)}
           ${i.s.verificacao_nome === "pendente" ? `<small>${tx("código ainda não confirmado na fonte", "source code not yet confirmed")}</small>` : ""}</td></tr>`;
@@ -77,14 +79,15 @@
           <li>${tx("A coleta roda uma vez por dia, por volta das 6h30 de Brasília. Um monitor separado confere estes prazos ao meio-dia e abre um aviso público quando algo atrasa.",
                    "Collection runs once a day at around 6:30 am Brasília time. A separate monitor checks these deadlines at noon and opens a public alert when something is late.")}</li>
         </ul>
-        <p class="fonte"><a href="https://github.com/pedrogsalviano/rio-brembo/issues?q=is%3Aissue+label%3Amonitor%2Calerta-dados" rel="noopener">${tx("Histórico de avisos →", "Alert history →")}</a>
-          · <a href="https://github.com/pedrogsalviano/rio-brembo/actions" rel="noopener">${tx("Execuções da coleta →", "Collection runs →")}</a></p>`;
+        <p class="fonte"><a href="https://github.com/pedrogsalviano/leitura-economica/issues?q=is%3Aissue+label%3Amonitor%2Calerta-dados" rel="noopener">${tx("Histórico de avisos →", "Alert history →")}</a>
+          · <a href="https://github.com/pedrogsalviano/leitura-economica/actions" rel="noopener">${tx("Execuções da coleta →", "Collection runs →")}</a></p>`;
     } catch (e) {
       console.error(e);
       alvo.innerHTML = `<p class="erro">${tx("Não foi possível ler os arquivos de status.", "The status files could not be read.")}</p>`;
     }
   }
   definirIdioma(idiomaInicial());
+  tracos();
   document.getElementById("b-idioma").addEventListener("click", () => { definirIdioma(estado.idioma === "pt" ? "en" : "pt"); desenhar(); });
   descobrirBase().then(desenhar).catch(() => { document.getElementById("c-status").innerHTML = `<p class="erro">${tx("Não foi possível ler os dados.", "Data could not be read.")}</p>`; });
 </script>
@@ -93,8 +96,7 @@
 <a class="pular" href="#conteudo" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
 <header class="topo">
   <div class="topo-linha">
-    <a class="marca" href="../" aria-label="Rio Brembo">rio brembo</a>
-    <span class="produto">Leitura Econômica</span>
+    <a class="marca" href="../">Leitura Econômica</a>
     <div class="topo-acoes">
       <a class="elo" href="../" data-pt="← Voltar ao painel" data-en="← Back to the dashboard">← Voltar ao painel</a>
       <button type="button" id="b-idioma" lang="en" data-pt="English" data-en="Português" aria-label="Switch language" data-aria-pt="Switch to English" data-aria-en="Mudar para português">English</button>
@@ -107,14 +109,16 @@
     <h1 data-pt="Status dos dados" data-en="Data status">Status dos dados</h1>
     <p class="intro" data-pt="Quando cada fonte foi coletada pela última vez, o que está fora do prazo e o resultado da última conferência contra as fontes oficiais."
        data-en="When each source was last collected, what is overdue and the result of the latest check against official sources.">Quando cada fonte foi coletada pela última vez, o que está fora do prazo e o resultado da última conferência contra as fontes oficiais.</p>
+    <svg class="traco heroi" data-traco="coletas" aria-hidden="true"></svg>
     <div id="c-status" aria-live="polite"><p class="carregando" data-pt="Carregando…" data-en="Loading…">Carregando…</p></div>
   </section>
 </main>
 <footer>
   <div class="dentro">
-    <strong>rio brembo</strong> ·
-    <a href="../" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a> ·
-    <a href="../sobre.html" data-pt="Sobre o projeto" data-en="About the project">Sobre o projeto</a>
+    <svg class="traco saida" data-traco="saida" aria-hidden="true"></svg>
+    <strong>Leitura Econômica</strong> ·
+    <span data-pt="Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos proprietários identificados." data-en="A free public dashboard. Not investment advice. Data from official sources; proprietary estimates are labeled.">Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos proprietários identificados.</span>
+    <a href="../" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a> · <a href="../sobre.html" data-pt="Sobre" data-en="About">Sobre</a> · <a href="./" data-pt="Status dos dados" data-en="Data status">Status dos dados</a> · <a href="https://github.com/pedrogsalviano/leitura-economica" rel="noopener" data-pt="Código e dados no GitHub" data-en="Code and data on GitHub">Código e dados no GitHub</a>
   </div>
 </footer>
 </body>

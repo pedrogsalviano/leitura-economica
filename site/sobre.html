@@ -3,17 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sobre — Leitura Econômica, da Rio Brembo</title>
-<meta name="description" content="A Rio Brembo é uma casa de análise econômica nativa em IA. A Leitura Econômica é o seu painel gratuito: dados de fontes oficiais, indicadores calculados com métodos da literatura acadêmica usados por bancos centrais, tudo verificável.">
-<meta name="theme-color" content="#1C3A27">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%231C3A27%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-size=%2714%27 font-family=%27sans-serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23B5D334%27%3Erb%3C/text%3E%3C/svg%3E">
+<title>Sobre — Leitura Econômica</title>
+<meta name="description" content="A Leitura Econômica é um painel gratuito da economia brasileira: dados de fontes oficiais, indicadores calculados com métodos da literatura acadêmica usados por bancos centrais, tudo verificável.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1645" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M0 22 L11 22 C24 22 22 7 16 7 C10 7 8 22 21 22 L32 22%27 fill=%27none%27 stroke=%27%231a2a86%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Figtree:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/estilo.css">
 <script type="module">
   import { definirIdioma, idiomaInicial, estado } from "./assets/nucleo.js";
+  import { tracos } from "./assets/traco.js";
   definirIdioma(idiomaInicial());
+  tracos();
   document.getElementById("b-idioma").addEventListener("click", () => definirIdioma(estado.idioma === "pt" ? "en" : "pt"));
 </script>
 </head>
@@ -21,8 +24,7 @@
 <a class="pular" href="#conteudo" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
 <header class="topo">
   <div class="topo-linha">
-    <a class="marca" href="./" aria-label="Rio Brembo">rio brembo</a>
-    <span class="produto">Leitura Econômica</span>
+    <a class="marca" href="./">Leitura Econômica</a>
     <div class="topo-acoes">
       <a class="elo" href="./" data-pt="← Voltar ao painel" data-en="← Back to the dashboard">← Voltar ao painel</a>
       <button type="button" id="b-idioma" lang="en" data-pt="English" data-en="Português" aria-label="Switch language" data-aria-pt="Switch to English" data-aria-en="Mudar para português">English</button>
@@ -32,9 +34,10 @@
 <main id="conteudo">
   <section class="abre texto">
     <p class="kicker" data-pt="Sobre" data-en="About">Sobre</p>
-    <h1 data-pt="Uma casa de análise econômica nativa em IA" data-en="An AI-native economic research house">Uma casa de análise econômica nativa em IA</h1>
-    <p data-pt="A Rio Brembo é uma casa de análise econômica. A Leitura Econômica é o produto que ela oferece de graça: este painel, que acompanha a economia brasileira todos os dias. Ele compila dados de fontes oficiais, calcula indicadores próprios com métodos da literatura acadêmica usados por bancos centrais e publica tudo de forma que qualquer pessoa possa conferir. Não exige cadastro e não tem anúncios."
-       data-en="Rio Brembo is an economic research house. Leitura Econômica (“Economic Reading”) is the product it offers for free: this dashboard, which tracks Brazil's economy every day. It compiles data from official sources, computes its own indicators using methods from the academic literature used by central banks, and publishes everything so that anyone can check it. It requires no sign-up and carries no ads.">A Rio Brembo é uma casa de análise econômica. A Leitura Econômica é o produto que ela oferece de graça: este painel, que acompanha a economia brasileira todos os dias. Ele compila dados de fontes oficiais, calcula indicadores próprios com métodos da literatura acadêmica usados por bancos centrais e publica tudo de forma que qualquer pessoa possa conferir. Não exige cadastro e não tem anúncios.</p>
+    <h1 data-pt="A economia brasileira em dados oficiais, todos os dias" data-en="Brazil's economy in official data, every day">A economia brasileira em dados oficiais, todos os dias</h1>
+    <p data-pt="A Leitura Econômica é um painel gratuito que acompanha a economia brasileira todos os dias, com um resumo dos Estados Unidos. Ela compila dados de fontes oficiais, calcula indicadores proprietários com métodos da literatura acadêmica usados por bancos centrais e publica tudo de forma que qualquer pessoa possa conferir. Não exige cadastro e não tem anúncios."
+       data-en="Leitura Econômica (“Economic Reading”) is a free dashboard that tracks Brazil's economy every day, with a summary of the United States. It compiles data from official sources, computes proprietary indicators using methods from the academic literature used by central banks, and publishes everything so that anyone can check it. It requires no sign-up and carries no ads.">A Leitura Econômica é um painel gratuito que acompanha a economia brasileira todos os dias, com um resumo dos Estados Unidos. Ela compila dados de fontes oficiais, calcula indicadores proprietários com métodos da literatura acadêmica usados por bancos centrais e publica tudo de forma que qualquer pessoa possa conferir. Não exige cadastro e não tem anúncios.</p>
+    <svg class="traco heroi" data-traco="no" aria-hidden="true"></svg>
 
     <div class="takeaway" style="margin-top:1.25rem">
       <span class="etq" data-pt="Em uma frase" data-en="In one sentence">Em uma frase</span>
@@ -42,21 +45,15 @@
          data-en="Official data, explained calculations and no number you cannot trace back to its origin.">Dados oficiais, cálculos explicados e nenhum número que você não possa rastrear até a origem.</p>
     </div>
 
-    <h2 data-pt="O que “nativa em IA” quer dizer aqui" data-en="What “AI-native” means here">O que “nativa em IA” quer dizer aqui</h2>
-    <p data-pt="A Leitura Econômica não foi escrita por uma equipe de programadores e economistas. A pesquisa das fontes, os coletores de dados, os modelos, os testes e esta página foram produzidos por um modelo de inteligência artificial, sob a direção e a revisão de uma pessoa. A coleta diária e as conferências rodam sozinhas."
-       data-en="Leitura Econômica was not written by a team of programmers and economists. The source research, the data collectors, the models, the tests and this page were produced by an artificial intelligence model, under one person's direction and review. The daily collection and the checks run on their own.">A Leitura Econômica não foi escrita por uma equipe de programadores e economistas. A pesquisa das fontes, os coletores de dados, os modelos, os testes e esta página foram produzidos por um modelo de inteligência artificial, sob a direção e a revisão de uma pessoa. A coleta diária e as conferências rodam sozinhas.</p>
-    <p data-pt="O painel não traz comentário de conjuntura gerado por IA a cada dia. O que muda diariamente são números oficiais e cálculos com método publicado; os textos explicativos são fixos e foram revisados."
-       data-en="The dashboard carries no daily AI-generated commentary. What changes every day are official figures and calculations with a published method; the explanatory texts are fixed and were reviewed.">O painel não traz comentário de conjuntura gerado por IA a cada dia. O que muda diariamente são números oficiais e cálculos com método publicado; os textos explicativos são fixos e foram revisados.</p>
-
     <h2 data-pt="De onde vêm os dados" data-en="Where the data come from">De onde vêm os dados</h2>
     <p data-pt="Só de fontes oficiais, lidas direto na origem: IBGE, Banco Central do Brasil, Tesouro Nacional, Anbima e B3; e, para os Estados Unidos, BEA, BLS, Tesouro americano, Federal Reserve e os bancos regionais do Fed. Nada vem de agregadores ou de sites de cotação."
        data-en="Only from official sources, read directly at the origin: IBGE, the Central Bank of Brazil, the National Treasury, Anbima and B3; and, for the United States, the BEA, the BLS, the US Treasury, the Federal Reserve and the regional Fed banks. Nothing comes from aggregators or quote websites.">Só de fontes oficiais, lidas direto na origem: IBGE, Banco Central do Brasil, Tesouro Nacional, Anbima e B3; e, para os Estados Unidos, BEA, BLS, Tesouro americano, Federal Reserve e os bancos regionais do Fed. Nada vem de agregadores ou de sites de cotação.</p>
     <p data-pt="Onde não existe fonte oficial gratuita, o site diz isso em vez de improvisar. É por isso que não há cotação durante o pregão, nem alguns índices de mercado conhecidos: os dados de mercado são sempre do fechamento do dia útil anterior."
        data-en="Where no free official source exists, the site says so instead of improvising. That is why there are no intraday quotes and some well-known market indices are missing: market data are always from the previous business day's close.">Onde não existe fonte oficial gratuita, o site diz isso em vez de improvisar. É por isso que não há cotação durante o pregão, nem alguns índices de mercado conhecidos: os dados de mercado são sempre do fechamento do dia útil anterior.</p>
 
-    <h2 data-pt="Como os cálculos próprios são feitos" data-en="How our own estimates are built">Como os cálculos próprios são feitos</h2>
-    <p data-pt="Tudo o que não é número oficial leva a etiqueta “cálculo Rio Brembo” e tem uma nota metodológica pública, com as referências acadêmicas, as escolhas feitas e o teste de desempenho. São eles:"
-       data-en="Anything that is not an official figure is tagged “Rio Brembo estimate” and has a public methodology note, with the academic references, the choices made and the performance test. They are:">Tudo o que não é número oficial leva a etiqueta “cálculo Rio Brembo” e tem uma nota metodológica pública, com as referências acadêmicas, as escolhas feitas e o teste de desempenho. São eles:</p>
+    <h2 data-pt="Como os cálculos proprietários são feitos" data-en="How the proprietary estimates are built">Como os cálculos proprietários são feitos</h2>
+    <p data-pt="Os métodos vêm da literatura acadêmica e são os mesmos que bancos centrais usam no dia a dia. Tudo o que não é número oficial leva a etiqueta “cálculo proprietário” e tem uma nota metodológica pública, com as referências acadêmicas, as escolhas feitas e o teste de desempenho. São eles:"
+       data-en="The methods come from the academic literature and are the same ones central banks use day to day. Anything that is not an official figure is tagged “proprietary estimate” and has a public methodology note, with the academic references, the choices made and the performance test. They are:">Os métodos vêm da literatura acadêmica e são os mesmos que bancos centrais usam no dia a dia. Tudo o que não é número oficial leva a etiqueta “cálculo proprietário” e tem uma nota metodológica pública, com as referências acadêmicas, as escolhas feitas e o teste de desempenho. São eles:</p>
     <ul>
       <li data-pt="ajuste sazonal por decomposição STL com correção de calendário, para medir o ritmo recente da inflação;" data-en="seasonal adjustment by STL decomposition with calendar correction, to gauge the recent pace of inflation;">ajuste sazonal por decomposição STL com correção de calendário, para medir o ritmo recente da inflação;</li>
       <li data-pt="estimativa do PIB do trimestre em curso com equações-ponte e modelo de fatores dinâmicos, testada contra 38 trimestres;" data-en="current-quarter GDP estimate using bridge equations and a dynamic factor model, tested against 38 quarters;">estimativa do PIB do trimestre em curso com equações-ponte e modelo de fatores dinâmicos, testada contra 38 trimestres;</li>
@@ -65,39 +62,40 @@
       <li data-pt="regra de Taylor em várias versões, mostrando a faixa de respostas em vez de um número só;" data-en="the Taylor rule in several versions, showing the range of answers rather than a single number;">regra de Taylor em várias versões, mostrando a faixa de respostas em vez de um número só;</li>
       <li data-pt="termômetros de atividade e de inflação, que comparam os dados com a própria história e com o que o mercado esperava." data-en="activity and inflation gauges, which compare the data with their own history and with what the market expected.">termômetros de atividade e de inflação, que comparam os dados com a própria história e com o que o mercado esperava.</li>
     </ul>
-    <p><a href="https://github.com/pedrogsalviano/rio-brembo/tree/main/docs/metodologia" rel="noopener" data-pt="Ler as notas metodológicas →" data-en="Read the methodology notes (in Portuguese) →">Ler as notas metodológicas →</a></p>
+    <p><a href="https://github.com/pedrogsalviano/leitura-economica/tree/main/docs/metodologia" rel="noopener" data-pt="Ler as notas metodológicas →" data-en="Read the methodology notes (in Portuguese) →">Ler as notas metodológicas →</a></p>
 
-    <h2 data-pt="Por que você pode conferir" data-en="Why you can check it">Por que você pode conferir</h2>
+    <h2 data-pt="Como conferir" data-en="How to check it">Como conferir</h2>
     <ul>
       <li data-pt="Cada número mostra a fonte, o código da série na fonte e o período a que se refere." data-en="Every figure shows its source, the series code at the source and the period it refers to.">Cada número mostra a fonte, o código da série na fonte e o período a que se refere.</li>
       <li data-pt="A cada coleta, 30 valores sorteados são conferidos de novo direto na fonte oficial, por um programa separado do que faz a coleta. Se algum divergir, um alerta público é aberto." data-en="On every collection, 30 randomly drawn values are checked again directly at the official source, by a program separate from the one that collects. If any diverges, a public alert is opened.">A cada coleta, 30 valores sorteados são conferidos de novo direto na fonte oficial, por um programa separado do que faz a coleta. Se algum divergir, um alerta público é aberto.</li>
       <li data-pt="Um dado novo que pareça absurdo não é publicado: o site mantém o último valor válido e registra o problema." data-en="A new data point that looks absurd is not published: the site keeps the last valid value and logs the problem.">Um dado novo que pareça absurdo não é publicado: o site mantém o último valor válido e registra o problema.</li>
       <li data-pt="O código, os dados, o histórico de cada coleta e os testes são abertos." data-en="The code, the data, the history of every collection and the tests are open.">O código, os dados, o histórico de cada coleta e os testes são abertos.</li>
     </ul>
-    <p><a href="https://github.com/pedrogsalviano/rio-brembo" rel="noopener" data-pt="Ver o código e os dados →" data-en="See the code and the data →">Ver o código e os dados →</a></p>
+    <p><a href="https://github.com/pedrogsalviano/leitura-economica" rel="noopener" data-pt="Ver o código e os dados →" data-en="See the code and the data →">Ver o código e os dados →</a></p>
 
     <h2 data-pt="O que a Leitura Econômica não é" data-en="What Leitura Econômica is not">O que a Leitura Econômica não é</h2>
     <ul>
       <li data-pt="Não é recomendação de investimento." data-en="It is not investment advice.">Não é recomendação de investimento.</li>
-      <li data-pt="Não é uma fonte oficial: os números oficiais são dos órgãos citados, e as estimativas próprias são estimativas, com margem de erro declarada." data-en="It is not an official source: official figures belong to the agencies cited, and our own estimates are estimates, with a stated margin of error.">Não é uma fonte oficial: os números oficiais são dos órgãos citados, e as estimativas próprias são estimativas, com margem de erro declarada.</li>
+      <li data-pt="Não é uma fonte oficial: os números oficiais são dos órgãos citados, e as estimativas proprietárias são estimativas, com margem de erro declarada." data-en="It is not an official source: official figures belong to the agencies cited, and the proprietary estimates are estimates, with a stated margin of error.">Não é uma fonte oficial: os números oficiais são dos órgãos citados, e as estimativas proprietárias são estimativas, com margem de erro declarada.</li>
       <li data-pt="Não é tempo real: os dados são coletados uma vez por dia, de manhã. Um número divulgado hoje aparece aqui amanhã." data-en="It is not real time: data are collected once a day, in the morning. A figure released today shows up here tomorrow.">Não é tempo real: os dados são coletados uma vez por dia, de manhã. Um número divulgado hoje aparece aqui amanhã.</li>
+      <li data-pt="Não é comentário de conjuntura: o que muda a cada dia são números oficiais e cálculos com método publicado. Os textos explicativos são fixos e foram revisados." data-en="It is not market commentary: what changes every day are official figures and calculations with a published method. The explanatory texts are fixed and were reviewed.">Não é comentário de conjuntura: o que muda a cada dia são números oficiais e cálculos com método publicado. Os textos explicativos são fixos e foram revisados.</li>
       <li data-pt="Não é infalível: é um projeto novo, feito com IA. O que ainda não foi confirmado aparece marcado, e as limitações de cada método estão nas notas." data-en="It is not infallible: it is a new project, built with AI. Anything not yet confirmed is flagged, and each method's limitations are in the notes.">Não é infalível: é um projeto novo, feito com IA. O que ainda não foi confirmado aparece marcado, e as limitações de cada método estão nas notas.</li>
     </ul>
 
     <h2 data-pt="Quem faz" data-en="Who makes it">Quem faz</h2>
-    <p data-pt="A Rio Brembo é um projeto de vibecoding de Pedro Salviano. Na Leitura Econômica, ele define o que o painel deve mostrar, estabelece as regras (só fontes oficiais, tudo verificável) e revisa cada etapa; a IA escreve e testa. A inspiração de funcionamento é o Econvitals, painel da economia americana; a marca, os textos e os métodos daqui são próprios."
-       data-en="Rio Brembo is a vibecoding project by Pedro Salviano. For Leitura Econômica, he decides what the dashboard should show, sets the rules (official sources only, everything verifiable) and reviews each step; the AI writes and tests. The working model that inspired it is Econvitals, a dashboard of the US economy; the brand, texts and methods here are our own.">A Rio Brembo é um projeto de vibecoding de Pedro Salviano. Na Leitura Econômica, ele define o que o painel deve mostrar, estabelece as regras (só fontes oficiais, tudo verificável) e revisa cada etapa; a IA escreve e testa. A inspiração de funcionamento é o Econvitals, painel da economia americana; a marca, os textos e os métodos daqui são próprios.</p>
+    <p data-pt="A Leitura Econômica é feita pela Rio Brembo, um projeto de vibecoding de Pedro Salviano. Ele define o que o painel deve mostrar, estabelece as regras (só fontes oficiais, tudo verificável) e revisa cada etapa. A pesquisa das fontes, os coletores de dados, os modelos, os testes e estas páginas foram escritos por um modelo de inteligência artificial; a coleta diária e as conferências rodam sozinhas. A inspiração de funcionamento é o Econvitals, painel da economia americana; a marca, os textos e os métodos daqui são próprios."
+       data-en="Leitura Econômica is made by Rio Brembo, a vibecoding project by Pedro Salviano. He decides what the dashboard should show, sets the rules (official sources only, everything verifiable) and reviews each step. The source research, the data collectors, the models, the tests and these pages were written by an artificial intelligence model; the daily collection and the checks run on their own. The working model that inspired it is Econvitals, a dashboard of the US economy; the brand, texts and methods here are our own.">A Leitura Econômica é feita pela Rio Brembo, um projeto de vibecoding de Pedro Salviano. Ele define o que o painel deve mostrar, estabelece as regras (só fontes oficiais, tudo verificável) e revisa cada etapa. A pesquisa das fontes, os coletores de dados, os modelos, os testes e estas páginas foram escritos por um modelo de inteligência artificial; a coleta diária e as conferências rodam sozinhas. A inspiração de funcionamento é o Econvitals, painel da economia americana; a marca, os textos e os métodos daqui são próprios.</p>
     <p data-pt="Encontrou um número errado ou tem uma sugestão? Abra um aviso no repositório público do projeto."
        data-en="Found a wrong number or have a suggestion? Open an issue in the project's public repository.">Encontrou um número errado ou tem uma sugestão? Abra um aviso no repositório público do projeto.</p>
-    <p><a href="https://github.com/pedrogsalviano/rio-brembo/issues" rel="noopener" data-pt="Avisar de um erro →" data-en="Report an error →">Avisar de um erro →</a></p>
+    <p><a href="https://github.com/pedrogsalviano/leitura-economica/issues" rel="noopener" data-pt="Avisar de um erro →" data-en="Report an error →">Avisar de um erro →</a></p>
   </section>
 </main>
 <footer>
   <div class="dentro">
-    <strong>rio brembo</strong> ·
-    <span data-pt="Painel público e gratuito. Não é recomendação de investimento." data-en="A free public dashboard. Not investment advice.">Painel público e gratuito. Não é recomendação de investimento.</span>
-    <a href="./" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a>
-    <svg class="onda" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 150 -6, 300 34, 450 14 S 750 -6, 900 14 S 1100 34, 1200 14" fill="none" stroke="#B5D334" stroke-width="6" stroke-linecap="round"/></svg>
+    <svg class="traco saida" data-traco="saida" aria-hidden="true"></svg>
+    <strong>Leitura Econômica</strong> ·
+    <span data-pt="Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos proprietários identificados." data-en="A free public dashboard. Not investment advice. Data from official sources; proprietary estimates are labeled.">Painel público e gratuito. Não é recomendação de investimento. Dados de fontes oficiais; cálculos proprietários identificados.</span>
+    <a href="./" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a> · <a href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a> · <a href="status/" data-pt="Status dos dados" data-en="Data status">Status dos dados</a> · <a href="https://github.com/pedrogsalviano/leitura-economica" rel="noopener" data-pt="Código e dados no GitHub" data-en="Code and data on GitHub">Código e dados no GitHub</a>
   </div>
 </footer>
 </body>

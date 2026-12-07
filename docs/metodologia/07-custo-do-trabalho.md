@@ -8,7 +8,7 @@ Código: `analise/trabalho_fiscal.py` (`custo_do_trabalho`) · Saída: `data/ana
 | Custo unitário do trabalho (CUT) nominal, 12m | massa de rendimento nominal habitual / PIB real | IBGE: SIDRA 6392 (v6288), 1621 |
 | Produtividade do trabalho, 12m | PIB real / pessoas ocupadas | IBGE: SIDRA 1621, 6320 (v4090) |
 | Rendimento médio nominal e real, 12m | — | IBGE: SIDRA 6390 (v5929, v5933) |
-| **Inflação implícita pelos custos do trabalho** (Rio Brembo original) | rendimento nominal 12m − tendência da produtividade | idem |
+| **Inflação implícita pelos custos do trabalho** (cálculo proprietário) | rendimento nominal 12m − tendência da produtividade | idem |
 
 Tudo em variação interanual porque as séries da PNAD não são dessazonalizadas.
 

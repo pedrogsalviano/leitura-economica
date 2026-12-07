@@ -44,7 +44,7 @@ def sidra(id, nome, tabela, variavel, periodo, *, secao, unidade, classificacao=
 
 def derivada(id, nome, funcao, entradas, *, secao, unidade, freq, **kw):
     serie(id, nome, "derivada", {"funcao": funcao, "entradas": entradas}, secao=secao, unidade=unidade,
-          freq=freq, fonte="Calculo Rio Brembo sobre " + ", ".join(entradas), codigo=f"{funcao}({', '.join(entradas)})",
+          freq=freq, fonte="Calculo proprietario sobre " + ", ".join(entradas), codigo=f"{funcao}({', '.join(entradas)})",
           url=None, licenca="derivada das series de origem", verificacao=kw.pop("verificacao", "derivada"),
           derivada=True, **kw)
 

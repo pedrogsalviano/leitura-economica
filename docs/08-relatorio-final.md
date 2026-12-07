@@ -2,10 +2,16 @@
 
 Data: 06/12/2026.
 
-**URL pública:** https://pedrogsalviano.github.io/rio-brembo/
-· Sobre: https://pedrogsalviano.github.io/rio-brembo/sobre.html
-· Status: https://pedrogsalviano.github.io/rio-brembo/status/
-· Repositório: https://github.com/pedrogsalviano/rio-brembo
+**URL pública:** https://pedrogsalviano.github.io/leitura-economica/
+· Sobre: https://pedrogsalviano.github.io/leitura-economica/sobre.html
+· Status: https://pedrogsalviano.github.io/leitura-economica/status/
+· Repositório: https://github.com/pedrogsalviano/leitura-economica
+
+**Nota de 07/12/2026:** o site passou ao estilo visual Traço, o produto passou a se chamar só "Leitura
+Econômica" (o nome da empresa aparece uma vez, no fim da página Sobre), a etiqueta de estimativa própria
+virou "cálculo proprietário" e o repositório e o site foram renomeados para `leitura-economica`. Os
+endereços acima já são os novos; o endereço antigo não tem redirecionamento. Detalhes em
+`07-relatorio-fase4.md`.
 
 ## 1. O que foi entregue nesta fase
 

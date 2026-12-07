@@ -1,13 +1,13 @@
 # 09 — Guia de manutenção
 
-Para quem cuida do Rio Brembo no dia a dia. Não é preciso saber programar para a rotina; para
+Para quem cuida da Leitura Econômica no dia a dia. Não é preciso saber programar para a rotina; para
 adicionar uma série, é preciso editar dois arquivos.
 
 ## 1. Rotina
 
 | Quando | O que olhar | Onde |
 |---|---|---|
-| Todo dia (opcional) | Se a página de status diz "Tudo dentro do prazo". | https://pedrogsalviano.github.io/rio-brembo/status/ |
+| Todo dia (opcional) | Se a página de status diz "Tudo dentro do prazo". | https://pedrogsalviano.github.io/leitura-economica/status/ |
 | Quando chegar e-mail do GitHub | Um workflow falhou ou uma issue abriu. Veja a seção 2. | aba Issues e aba Actions do repositório |
 | Uma vez por ano (dezembro) | Preencher o calendário oficial do Copom do ano seguinte em `analise/config/copom_calendario.json`. Sem isso, as reuniões além da próxima aparecem como "data estimada". | site do Banco Central |
 | Uma vez por ano | Conferir se a meta de inflação mudou (o texto de abertura da seção Inflação cita 3%). | `site/index.html` |

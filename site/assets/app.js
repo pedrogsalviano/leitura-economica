@@ -4,6 +4,7 @@
 import { definirIdioma, descobrirBase, estado, idiomaInicial, ler, quando, tx } from "./nucleo.js";
 import { ligarGraficos } from "./graficos.js";
 import * as secoes from "./secoes.js";
+import { tracos } from "./traco.js";
 
 const ORDEM = ["indicadores", "perguntas", "compostos", "atividade", "trabalho", "renda", "inflacao", "juros", "copom",
   "fiscal", "credito", "externo", "expectativas", "eua", "calendario", "metodologia"];
@@ -83,6 +84,7 @@ window.rbAbrirTudo = () => Promise.all(ORDEM.filter((id) => !abertas.has(id)).ma
 (async function iniciar() {
   definirIdioma(idiomaInicial());
   ligarCabecalho();
+  tracos();
   try {
     await descobrirBase();
   } catch (e) {

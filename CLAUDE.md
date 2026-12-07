@@ -4,7 +4,7 @@
 Um site público e gratuito, bilíngue (pt-BR padrão, inglês por botão), chamado **Rio Brembo**,
 que dá uma leitura contínua da saúde da economia brasileira, com uma seção resumida dos EUA.
 Referência de funcionamento: https://econvitals.org/ (estudar a fundo o que mostra, como organiza
-e como atualiza; NÃO copiar marca, textos ou identidade visual, pois o Rio Brembo é um produto próprio).
+e como atualiza; NÃO copiar marca, textos ou identidade visual, pois a Leitura Econômica é um produto próprio).
 
 ## Público
 Público geral. Cada seção abre com perguntas em linguagem simples respondidas com 2–3 números

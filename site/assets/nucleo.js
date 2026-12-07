@@ -2,7 +2,7 @@
 // O site só lê os JSON de /data. Nunca chama uma API oficial.
 
 export const estado = { idioma: "pt", base: "data/", versao: "", catalogo: null };
-const REPO = "https://github.com/pedrogsalviano/rio-brembo/blob/main/";
+const REPO = "https://github.com/pedrogsalviano/leitura-economica/blob/main/";
 export const linkDoc = (caminho) => REPO + caminho;
 
 // ---------------------------------------------------------------- idioma
@@ -128,7 +128,7 @@ export function seloPendente(meta) {
     ? ` <span class="selo pendente" title="${esc(tx("O código desta série na fonte ainda não foi confirmado.", "The source code for this series has not been confirmed yet."))}">${tx("não confirmado", "unconfirmed")}</span>`
     : "";
 }
-export const seloOriginal = () => `<span class="original">${tx("cálculo Rio Brembo", "Rio Brembo estimate")}</span>`;
+export const seloOriginal = () => `<span class="original">${tx("cálculo proprietário", "proprietary estimate")}</span>`;
 
 // ---------------------------------------------------------------- valores rastreáveis
 /**
@@ -160,7 +160,9 @@ export function isoMenos(iso, { dias = 0, meses = 0, anos = 0 }) {
   return d.toISOString().slice(0, 10);
 }
 export const ultimo = (lista) => (lista && lista.length ? lista[lista.length - 1] : [null, null]);
+/** Nome da fonte como aparece na tela. Séries derivadas trazem "Calculo ... sobre <séries>" nos JSON. */
+export const nomeFonte = (fonte) => String(fonte ?? "").replace(/^Calculo .*?sobre /, tx("cálculo proprietário sobre ", "proprietary estimate on "));
 export function notaFonte(series, extra = "") {
-  const fontes = [...new Set(series.filter(Boolean).map((s) => `${s.fonte} (${s.codigo})`))];
+  const fontes = [...new Set(series.filter(Boolean).map((s) => `${nomeFonte(s.fonte)} (${s.codigo})`))];
   return fontes.join("; ") + (extra ? (fontes.length ? ". " : "") + extra : "");
 }

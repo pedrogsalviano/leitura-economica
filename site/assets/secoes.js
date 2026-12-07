@@ -48,7 +48,7 @@ export async function indicadores() {
     const meta = cat[c.serie] || c;
     const unidade = c.serie === "br.ibovespa" ? tx("pontos", "points") : c.serie === "br.fiscal.dbgg_pib" ? tx("% do PIB", "% of GDP") : un;
     return kpi(tx(pt, en), oficialCartao(c, casas, unidade),
-      `${ref(c.data_referencia, c.frequencia)} · ${String(c.fonte).startsWith("Calculo") ? tx("cálculo Rio Brembo sobre dados oficiais", "Rio Brembo estimate on official data") : esc(c.fonte)}${seloPendente(c)}${seloDefasado(meta)}`, i === 3 || i === 6);
+      `${ref(c.data_referencia, c.frequencia)} · ${String(c.fonte).startsWith("Calculo") ? tx("cálculo proprietário sobre dados oficiais", "proprietary estimate on official data") : esc(c.fonte)}${seloPendente(c)}${seloDefasado(meta)}`, i === 3 || i === 6);
   });
   return `<div class="faixa">${cartoes.join("")}</div>
     <p class="fonte">${tx("Cada cartão mostra o último dado oficial, o período a que ele se refere e quem publica. Os dados são coletados uma vez por dia, por volta das 6h30 de Brasília.",
@@ -82,15 +82,15 @@ export async function perguntas() {
     par(tx("PIB, último trimestre", "GDP, latest quarter") + ` <small>(${ref(s["br.pib.tt_dessaz"].data_referencia, "trimestral")})</small>`, oficial(s["br.pib.tt_dessaz"], { casas: 1, sufixo: "%" })),
     par(tx("PIB, quatro trimestres", "GDP, four quarters"), oficial(s["br.pib.4tri"], { casas: 1, sufixo: "%" })),
     par(tx("Nossa estimativa para o trimestre atual", "Our estimate for the current quarter"), `${sinal(nc.nowcast_tt, 1)}% <small>± ${num(nc.banda_pp, 1)}</small>`),
-  ], tx("O PIB sai com dois meses de atraso. A estimativa do trimestre atual usa os dados mensais já divulgados e é um cálculo do Rio Brembo, não um número oficial.",
-    "GDP comes out two months late. The current-quarter estimate uses monthly data already released and is a Rio Brembo estimate, not an official figure."), "atividade", tx("PIB e atividade", "GDP and activity"))}
+  ], tx("O PIB sai com dois meses de atraso. A estimativa do trimestre atual usa os dados mensais já divulgados e é um cálculo proprietário, não um número oficial.",
+    "GDP comes out two months late. The current-quarter estimate uses monthly data already released and is a proprietary estimate, not an official figure."), "atividade", tx("PIB e atividade", "GDP and activity"))}
   ${q(tx("Por que os juros longos se mexeram neste ano?", "Why have long-term rates moved this year?"), [
     par(tx("Juro prefixado de 10 anos, no ano", "10-year nominal yield, year to date"), pb(v.pre_10a)),
     par(tx("Parte da inflação esperada", "Expected-inflation part"), pb(v.implicita_10a)),
     par(tx("Parte do juro real", "Real-rate part"), pb(v.real_10a)),
   ], tx("O juro de 10 anos é, grosso modo, a inflação esperada mais um juro real. Saber qual parte mudou diz se o mercado vê mais inflação ou um custo real de crédito maior. As partes vêm de curvas ajustadas separadamente e não somam exatamente.",
     "The 10-year rate is roughly expected inflation plus a real rate. Which part moved tells whether markets see more inflation or a higher real cost of borrowing. The parts come from separately fitted curves and do not add up exactly."), "juros", tx("Juros e mercados", "Rates and markets"))}
-  </div><p class="fonte">${seloOriginal()} ${tx("Média dos núcleos, estimativa do PIB e decomposição dos juros são cálculos do Rio Brembo sobre dados do IBGE, BCB e Tesouro Nacional.", "The core average, the GDP estimate and the rate decomposition are Rio Brembo estimates built on IBGE, BCB and National Treasury data.")}</p>`;
+  </div><p class="fonte">${seloOriginal()} ${tx("Média dos núcleos, estimativa do PIB e decomposição dos juros são cálculos proprietários sobre dados do IBGE, BCB e Tesouro Nacional.", "The core average, the GDP estimate and the rate decomposition are proprietary estimates built on IBGE, BCB and National Treasury data.")}</p>`;
 }
 
 // ============================================================== compostos
@@ -104,8 +104,8 @@ export async function compostos() {
   const c = await analise("compostos");
   const bloco = (nome, x, tipo) => kpi(nome, `${sinal(x.ultimo, 1)} σ`, tipo === "nivel" ? rotuloZ(x.ultimo) : (Math.abs(x.ultimo) < 0.5 ? tx("como esperado", "as expected") : x.ultimo > 0 ? tx("acima do esperado", "above expectations") : tx("abaixo do esperado", "below expectations")), tipo === "nivel");
   const g = (id, titulo, sub, x) => grafico({ id, titulo, sub, original: true, casas: 2, freq: "diaria", data: c.data_referencia,
-    fonte: tx("cálculo Rio Brembo sobre IBGE, BCB e MTE", "Rio Brembo estimate on IBGE, BCB and MTE data"),
-    series: [{ nome: tx("Atividade", "Activity"), pontos: x.atividade.serie }, { nome: tx("Inflação", "Inflation"), pontos: x.inflacao.serie, cor: "#5E7C2A" }], linhaRef: { valor: 0, nome: tx("Usual / esperado", "Usual / expected") } });
+    fonte: tx("cálculo proprietário sobre IBGE, BCB e MTE", "proprietary estimate on IBGE, BCB and MTE data"),
+    series: [{ nome: tx("Atividade", "Activity"), pontos: x.atividade.serie }, { nome: tx("Inflação", "Inflation"), pontos: x.inflacao.serie }], linhaRef: { valor: 0, nome: tx("Usual / esperado", "Usual / expected") } });
   return `<div class="kpis">
     ${bloco(tx("Atividade vs. a própria história", "Activity vs. its own history"), c.nivel.atividade, "nivel")}
     ${bloco(tx("Inflação vs. a própria história", "Inflation vs. its own history"), c.nivel.inflacao, "nivel")}
@@ -193,9 +193,9 @@ export async function renda() {
     `The arithmetic: unit labor cost (${pct(u.cut_nominal_12m)}) minus trend productivity (${pct(u.produtividade_tendencia)}) = ${pct(u.inflacao_implicita_trabalho)}. The result is very sensitive to the productivity trend chosen.`)}</li></ul>
   <p class="fonte">${seloOriginal()} ${metodo("07-custo-do-trabalho.md")}</p></div>
   ${grafico({ id: "g-cut", titulo: tx("Salários, produtividade e custo do trabalho", "Wages, productivity and labor cost"), sub: tx("Variação em 12 meses, em %", "12-month change, percent"), original: true, casas: 1, freq: "trimestral", data: c.data_referencia, periodo: "tudo",
-    fonte: tx("cálculo Rio Brembo sobre IBGE (PNAD Contínua e Contas Nacionais)", "Rio Brembo estimate on IBGE data (PNAD Contínua and National Accounts)"),
+    fonte: tx("cálculo proprietário sobre IBGE (PNAD Contínua e Contas Nacionais)", "proprietary estimate on IBGE data (PNAD Contínua and National Accounts)"),
     series: [{ nome: tx("Custo unitário do trabalho", "Unit labor cost"), pontos: c.serie.cut_nominal_12m }, { nome: tx("Rendimento real", "Real earnings"), pontos: c.serie.rendimento_real_12m },
-      { nome: tx("Produtividade", "Productivity"), pontos: c.serie.produtividade_12m, cor: "#8B8C84" }], linhaRef: { valor: 0, nome: tx("Zero", "Zero") } })}
+      { nome: tx("Produtividade", "Productivity"), pontos: c.serie.produtividade_12m }], linhaRef: { valor: 0, nome: tx("Zero", "Zero") } })}
   </div>`;
 }
 
@@ -213,19 +213,19 @@ export async function inflacao() {
   return `<div class="grade g2">
   ${caixa(tx("Inflação em quatro horizontes", "Inflation at four horizons") + " " + seloOriginal(), tx(`Em % ao ano, com ajuste sazonal próprio nos horizontes de 1, 3 e 6 meses · até ${ref(dz.tabela[0].data_referencia, "mensal")}`, `Percent, annual rate, with our own seasonal adjustment at 1, 3 and 6 months · through ${ref(dz.tabela[0].data_referencia, "mensal")}`),
     [tx("Medida", "Measure"), { t: tx("1 mês", "1 mo"), estreito: true }, tx("3 meses", "3 mo"), tx("6 meses", "6 mo"), tx("12 meses", "12 mo")], linhas,
-    tx("IBGE (SIDRA 1737, 3065) e BCB (SGS); ajuste sazonal e anualização: cálculo Rio Brembo.", "IBGE (SIDRA 1737, 3065) and BCB (SGS); seasonal adjustment and annualization: Rio Brembo estimate."),
+    tx("IBGE (SIDRA 1737, 3065) e BCB (SGS); ajuste sazonal e anualização: cálculo proprietário.", "IBGE (SIDRA 1737, 3065) and BCB (SGS); seasonal adjustment and annualization: proprietary estimate."),
     `<p class="fonte">${tx("O IBGE não publica o IPCA com ajuste sazonal. Em tempo real, o ritmo de 3 meses costuma ser revisado em cerca de 0,6 ponto.", "IBGE does not publish a seasonally adjusted IPCA. In real time the 3-month pace is typically revised by about 0.6 point.")} ${tx("A média usa os núcleos EX0, EX2, MS, MA e DP. Não é o conjunto de cinco núcleos que o Banco Central costuma destacar (EX0, EX3, MS, DP e P55): os códigos de EX3 e P55 ainda não foram confirmados na fonte.", "The average uses the EX0, EX2, MS, MA and DP core measures. It is not the set of five the central bank usually highlights (EX0, EX3, MS, DP and P55): the source codes for EX3 and P55 have not been confirmed yet.")} ${metodo("01-dessazonalizacao.md")}</p>`)}
   <div class="bloco grade">
   ${grafico({ id: "g-ipca12", titulo: tx("Inflação em 12 meses e a meta", "12-month inflation and the target"), sub: tx("Em %", "Percent"), casas: 2, freq: "mensal", data: s["br.ipca.12m"].data_referencia,
-    fonte: notaFonte([s["br.ipca.12m"]], tx("média dos núcleos: cálculo Rio Brembo sobre BCB (SGS)", "core average: Rio Brembo estimate on BCB (SGS) data")),
+    fonte: notaFonte([s["br.ipca.12m"]], tx("média dos núcleos: cálculo proprietário sobre BCB (SGS)", "core average: proprietary estimate on BCB (SGS) data")),
     series: [{ nome: "IPCA", pontos: obsDe(s["br.ipca.12m"]) }, { nome: tx("Média dos núcleos", "Core average"), pontos: nuc.m12 }], linhaRef: { valor: meta, nome: tx("Meta", "Target") } })}
   <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))">
     ${kpi(tx("Inflação subjacente (mediana de 18 medidas)", "Underlying inflation (median of 18 measures)"), pct(dz.inflacao_ecumenica.ultimo), seloOriginal(), true)}
     ${kpi(tx("Difusão: itens que subiram no mês", "Diffusion: items that rose in the month"), oficial(s["br.ipca.difusao"], { casas: 1, sufixo: "%" }), `${ref(s["br.ipca.difusao"].data_referencia, "mensal")} · BCB${seloDefasado(s["br.ipca.difusao"])}`)}
   </div></div>
   ${grafico({ id: "g-ipca3m", titulo: tx("O ritmo recente da inflação", "The recent pace of inflation"), sub: tx("Três meses, anualizado e com ajuste sazonal, em %", "Three months, annualized and seasonally adjusted, percent"), original: true, casas: 1, freq: "mensal", data: ultimo(ip.m3_aa)[0],
-    fonte: tx("cálculo Rio Brembo sobre IBGE (SIDRA 1737) e BCB (SGS)", "Rio Brembo estimate on IBGE (SIDRA 1737) and BCB (SGS) data"),
-    series: [{ nome: "IPCA", pontos: ip.m3_aa }, { nome: tx("Média dos núcleos", "Core average"), pontos: nuc.m3_aa }, { nome: tx("Serviços", "Services"), pontos: dz.series["br.ipca.servicos.mensal"].m3_aa, cor: "#8B8C84" }], linhaRef: { valor: meta, nome: tx("Meta", "Target") } })}
+    fonte: tx("cálculo proprietário sobre IBGE (SIDRA 1737) e BCB (SGS)", "proprietary estimate on IBGE (SIDRA 1737) and BCB (SGS) data"),
+    series: [{ nome: "IPCA", pontos: ip.m3_aa }, { nome: tx("Média dos núcleos", "Core average"), pontos: nuc.m3_aa }, { nome: tx("Serviços", "Services"), pontos: dz.series["br.ipca.servicos.mensal"].m3_aa }], linhaRef: { valor: meta, nome: tx("Meta", "Target") } })}
   ${caixa(tx("Outros índices de preços", "Other price indices"), tx("Variação no mês, em %", "Monthly change, percent"), cabUA(),
     linhaUA(s["br.ipca.mensal"], "IPCA", 2) + linhaUA(s["br.inpc.mensal"], "INPC", 2) + linhaUA(s["br.igpm.mensal"], tx("IGP-M (FGV, via BCB)", "IGP-M (FGV, via BCB)"), 2),
     notaFonte([s["br.ipca.mensal"], s["br.inpc.mensal"], s["br.igpm.mensal"]]))}
@@ -270,11 +270,11 @@ export async function juros() {
   ${caixa(tx("A curva de juros hoje", "The yield curve today") + " " + seloOriginal(), tx(`Em % ao ano · ${ref(cv.data_referencia)}`, `Percent per year · ${ref(cv.data_referencia)}`),
     [tx("Prazo", "Maturity"), tx("Prefixado", "Nominal"), tx("Real", "Real"), tx("Inflação implícita", "Breakeven")],
     vert.map(([k, r]) => `<tr><th scope="row">${r}</th>${td(u["pre_" + k] ?? null, 2)}${td(u["real_" + k] ?? null, 2)}${td(u["implicita_" + k] ?? null, 2)}</tr>`).join(""),
-    tx("cálculo Rio Brembo (curva ajustada aos títulos do Tesouro Direto)", "Rio Brembo estimate (curve fitted to Tesouro Direto bonds)"),
+    tx("cálculo proprietário (curva ajustada aos títulos do Tesouro Direto)", "proprietary estimate (curve fitted to Tesouro Direto bonds)"),
     `<p class="fonte">${tx("Prazos sem título de referência ficam em branco: a curva não é extrapolada.", "Maturities without a reference bond are left blank: the curve is not extrapolated.")} ${metodo("04-curvas-e-decomposicao.md")}</p>`)}
   </div>
   ${grafico({ id: "g-decomposicao", titulo: tx("O juro de 10 anos em duas partes", "The 10-year rate in two parts"), sub: tx("Prefixado = juro real + inflação implícita, em % ao ano", "Nominal = real rate + breakeven inflation, percent per year"), original: true, casas: 2, freq: "diaria", data: cv.data_referencia,
-    fonte: tx("cálculo Rio Brembo sobre Tesouro Nacional (Tesouro Direto)", "Rio Brembo estimate on National Treasury (Tesouro Direto) data"),
+    fonte: tx("cálculo proprietário sobre Tesouro Nacional (Tesouro Direto)", "proprietary estimate on National Treasury (Tesouro Direto) data"),
     series: [{ nome: tx("Prefixado 10 anos", "10-year nominal"), pontos: cv.serie.pre_10a }, { nome: tx("Juro real 10 anos", "10-year real rate"), pontos: cv.serie.real_10a }, { nome: tx("Inflação implícita", "Breakeven inflation"), pontos: cv.serie.implicita_10a }] })}
   ${grafico({ id: "g-ntnb", titulo: tx("Juro real de um título longo", "Real rate on a long bond"), sub: tx("Tesouro IPCA+ 2035, taxa de compra, em % ao ano", "Tesouro IPCA+ 2035, bid rate, percent per year"), casas: 2, freq: "diaria", data: s["br.tesouro_direto.ntnb_2035"].data_referencia,
     fonte: notaFonte([s["br.tesouro_direto.ntnb_2035"]]), periodo: "tudo", series: [{ nome: "NTN-B 2035", pontos: obsDe(s["br.tesouro_direto.ntnb_2035"]) }] })}
@@ -310,7 +310,7 @@ export async function copom() {
     [tx("Reunião", "Meeting"), tx("Selic implícita", "Implied Selic"), tx("Variação", "Change"), { t: "Focus", estreito: true }], reunioes, esc(cp.fonte),
     `<p class="fonte">${tx("As datas das reuniões além da próxima são estimadas até a publicação do calendário oficial do Banco Central.", "Meeting dates beyond the next one are estimates until the central bank's official calendar is loaded.")}</p>`)}
   ${grafico({ id: "g-taylor", titulo: tx("A Selic e o que uma regra simples recomendaria", "The Selic and what a simple rule would recommend"), sub: tx("Regra de Taylor: mediana e faixa de 6 variantes, em % ao ano", "Taylor rule: median and range of 6 variants, percent per year"), original: true, casas: 2, freq: "mensal", data: b.data_referencia, periodo: "tudo",
-    fonte: tx("cálculo Rio Brembo sobre BCB (SGS 432, Focus) e IBGE", "Rio Brembo estimate on BCB (SGS 432, Focus) and IBGE data"),
+    fonte: tx("cálculo proprietário sobre BCB (SGS 432, Focus) e IBGE", "proprietary estimate on BCB (SGS 432, Focus) and IBGE data"),
     series: [{ nome: tx("Meta Selic", "Selic target"), pontos: b.serie.selic_meta, tipo: "degrau" }, { nome: tx("Regra (mediana)", "Rule (median)"), pontos: b.serie.regra_mediana }],
     faixa: { nome: tx("Faixa entre as variantes", "Range across variants"), min: b.serie.regra_minima, max: b.serie.regra_maxima } })}
   <div class="takeaway bloco"><span class="etq">${tx("Leitura", "Reading")}</span>
@@ -340,11 +340,11 @@ export async function fiscal() {
     `<tr><th scope="row">${tx("Juros", "Interest")}</th>${td(d.juros, 2)}</tr><tr><th scope="row">${tx("Déficit primário", "Primary deficit")}</th>${td(d.primario_deficit, 2)}</tr>
      <tr><th scope="row">${tx("Crescimento do PIB nominal", "Nominal GDP growth")}</th>${td(d.efeito_crescimento, 2)}</tr><tr><th scope="row">${tx("Outros fatores", "Other factors")}</th>${td(d.residuo, 2)}</tr>
      <tr class="destaque"><th scope="row">${tx("Variação da dívida", "Change in debt")}</th>${td(d.variacao_12m, 2)}</tr>`,
-    tx("cálculo Rio Brembo sobre BCB (SGS 13762, 5727, 5793, 4382)", "Rio Brembo estimate on BCB data (SGS 13762, 5727, 5793, 4382)"), `<p class="fonte">${metodo("08-fiscal.md")}</p>`)}
+    tx("cálculo proprietário sobre BCB (SGS 13762, 5727, 5793, 4382)", "proprietary estimate on BCB data (SGS 13762, 5727, 5793, 4382)"), `<p class="fonte">${metodo("08-fiscal.md")}</p>`)}
   ${caixa(tx("Para onde a dívida vai", "Where debt is heading") + " " + seloOriginal(), tx("Dívida bruta em % do PIB, com as medianas do Focus", "Gross debt, percent of GDP, using Focus medians"),
     [tx("Ano", "Year"), tx("Custo = Selic", "Cost = Selic"), tx("Custo médio atual", "Current average cost"), "Focus"],
     pj.trajetoria.map((t) => `<tr><th scope="row">${t.ano}</th>${td(t.dbgg_projetada, 1)}${td(t.dbgg_projetada_custo_implicito, 1)}${td(t.dbgg_focus, 1)}</tr>`).join(""),
-    tx("cálculo Rio Brembo sobre BCB (SGS e Focus)", "Rio Brembo estimate on BCB data (SGS and Focus)"),
+    tx("cálculo proprietário sobre BCB (SGS e Focus)", "proprietary estimate on BCB data (SGS and Focus)"),
     `<p class="fonte">${tx("Dois cenários porque o custo da dívida não é a Selic: há títulos antigos a taxas menores. O resultado estrutural (sem receitas extraordinárias) não é calculado: não há série oficial aberta.", "Two scenarios because the cost of debt is not the Selic: older bonds carry lower rates. The structural balance (excluding one-off revenue) is not computed: there is no open official series.")}</p>`)}
   </div>
   <p class="fonte">${tx("Convenção do Banco Central: nas séries de necessidade de financiamento, número positivo é déficit.", "Central bank convention: in borrowing-requirement series, a positive number is a deficit.")}</p>`;
@@ -425,10 +425,10 @@ export async function eua() {
   ${caixa(tx("Inflação nos EUA", "US inflation"), tx(`Em % ao ano, a partir de índices com ajuste sazonal · até ${ref(e.inflacao[0].data_referencia, "mensal")}`, `Percent, annual rate, from seasonally adjusted indices · through ${ref(e.inflacao[0].data_referencia, "mensal")}`),
     [tx("Medida", "Measure"), { t: tx("1 mês", "1 mo"), estreito: true }, tx("3 meses", "3 mo"), tx("6 meses", "6 mo"), tx("12 meses", "12 mo")],
     e.inflacao.map((r) => `<tr><th scope="row">${tx(r.nome, en[r.nome] || r.nome)}<small>${r.fonte}</small></th><td class="some-estreito">${num(r.m1_aa, 1)}</td>${td(r.m3_aa)}${td(r.m6_aa)}${td(r.m12)}</tr>`).join(""),
-    tx("BLS (CUSR0000SA0, CUSR0000SA0L1E) e BEA (DPCERG, DPCCRG); ritmos anualizados: cálculo Rio Brembo.", "BLS (CUSR0000SA0, CUSR0000SA0L1E) and BEA (DPCERG, DPCCRG); annualized rates: Rio Brembo estimate."),
+    tx("BLS (CUSR0000SA0, CUSR0000SA0L1E) e BEA (DPCERG, DPCCRG); ritmos anualizados: cálculo proprietário.", "BLS (CUSR0000SA0, CUSR0000SA0L1E) and BEA (DPCERG, DPCCRG); annualized rates: proprietary estimate."),
     `<p class="fonte">${tx("O mês de outubro de 2025 não foi coletado pelo governo americano; foi preenchido pela convenção do BLS.", "October 2025 was not collected by the US government; it is filled in using the BLS convention.")} ${metodo("09-eua.md")}</p>`)}
   ${grafico({ id: "g-eua10", titulo: tx("EUA: o juro de 10 anos em duas partes", "US: the 10-year yield in two parts"), sub: tx("Nominal = juro real (TIPS) + inflação implícita, em % ao ano", "Nominal = real rate (TIPS) + breakeven inflation, percent per year"), casas: 2, freq: "diaria", data: j.data_referencia, periodo: "tudo",
-    fonte: tx("U.S. Treasury (curvas par diárias, nominal e real); inflação implícita = diferença, cálculo Rio Brembo", "U.S. Treasury (daily par curves, nominal and real); breakeven = difference, Rio Brembo estimate"),
+    fonte: tx("U.S. Treasury (curvas par diárias, nominal e real); inflação implícita = diferença, cálculo proprietário", "U.S. Treasury (daily par curves, nominal and real); breakeven = difference, proprietary estimate"),
     series: [{ nome: tx("Nominal 10 anos", "10-year nominal"), pontos: j.serie.nominal }, { nome: tx("Real 10 anos", "10-year real"), pontos: j.serie.real }, { nome: tx("Inflação implícita", "Breakeven"), pontos: j.serie.implicita }] })}
   <div class="takeaway bloco"><span class="etq">${tx("Leitura", "Reading")}</span>
     <p>${tx(`No ano, o juro de 10 anos variou ${pb(j.variacao_no_ano_pb.nominal)}: ${pb(j.variacao_no_ano_pb.real)} de juro real e ${pb(j.variacao_no_ano_pb.implicita)} de inflação esperada.`, `Year to date the 10-year yield moved ${pb(j.variacao_no_ano_pb.nominal)}: ${pb(j.variacao_no_ano_pb.real)} from the real rate and ${pb(j.variacao_no_ano_pb.implicita)} from expected inflation.`)}</p>
@@ -477,7 +477,7 @@ export async function calendario() {
 export async function metodologia() {
   const [cat, st, ver] = await Promise.all([catalogo(), ler("status.json").catch(() => null), ler("verificacao.json").catch(() => null)]);
   const series = Object.values(cat), porFonte = {};
-  series.forEach((s) => { const f = s.derivada ? tx("Cálculo Rio Brembo (série derivada)", "Rio Brembo estimate (derived series)") : s.fonte; (porFonte[f] = porFonte[f] || []).push(s); });
+  series.forEach((s) => { const f = s.derivada ? tx("Cálculo proprietário (série derivada)", "Proprietary estimate (derived series)") : s.fonte; (porFonte[f] = porFonte[f] || []).push(s); });
   const linhas = Object.entries(porFonte).sort((a, b) => b[1].length - a[1].length).map(([f, lista]) => {
     const maisVelha = lista.reduce((a, b) => ((a.coletado_em || "") < (b.coletado_em || "") ? a : b));
     const defas = lista.filter((x) => seloDefasado(x)).length;
@@ -492,7 +492,7 @@ export async function metodologia() {
   <div class="bloco"><h3>${tx("Regras deste site", "Rules of this site")}</h3>
     <ul class="notas"><li>${tx("Só fontes oficiais. Onde não existe fonte oficial gratuita, o site diz isso em vez de usar terceiros.", "Official sources only. Where no free official source exists, the site says so instead of using third parties.")}</li>
     <li>${tx("Todo número mostra a fonte, o código da série e o período a que se refere.", "Every figure shows its source, series code and reference period.")}</li>
-    <li>${tx("O que é cálculo nosso leva a etiqueta \"cálculo Rio Brembo\" e tem nota metodológica pública.", "Anything we compute ourselves is tagged \"Rio Brembo estimate\" and has a public methodology note.")}</li>
+    <li>${tx("O que é cálculo nosso leva a etiqueta \"cálculo proprietário\" e tem nota metodológica pública.", "Anything we compute ourselves is tagged \"proprietary estimate\" and has a public methodology note.")}</li>
     <li>${tx("A cada coleta, 30 valores sorteados são conferidos de novo direto na fonte oficial.", "On every collection, 30 randomly drawn values are checked again directly against the official source.")}
       ${ver ? tx(`Última conferência: ${ver.conferem} de ${ver.total} conferem (${quando(ver.executado_em)}).`, `Latest check: ${ver.conferem} of ${ver.total} match (${quando(ver.executado_em)}).`) : ""}</li>
     ${pend.length ? `<li>${tx(`Séries com código ainda não confirmado na fonte: ${pend.join(", ")}.`, `Series whose source code is not yet confirmed: ${pend.join(", ")}.`)}</li>` : ""}

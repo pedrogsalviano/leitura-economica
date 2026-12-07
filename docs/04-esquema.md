@@ -53,7 +53,7 @@ horários em ISO 8601 com fuso. Números com ponto decimal.
 | `id` | Identificador estável: `<país>.<tema>.<variante>`. Nunca muda depois de publicado. |
 | `fonte`, `codigo`, `url`, `licenca` | Rastreabilidade: quem publica, o código da série lá, o endereço consultado e a licença. Nenhuma série é gravada sem esses quatro. Em séries derivadas `url` é nulo e `codigo` descreve a conta. |
 | `verificacao_nome` | Como o nome do código foi confirmado: `catalogo_bcb`, `sidra`, `arquivo_oficial`, `derivada` ou `pendente`. **`pendente` não deve aparecer no site sem aviso.** |
-| `derivada` | `true` quando é cálculo do Rio Brembo sobre séries oficiais (ex.: acumulado em 12 meses de um núcleo). |
+| `derivada` | `true` quando é cálculo proprietário sobre séries oficiais (ex.: acumulado em 12 meses de um núcleo). |
 | `frequencia` | `diaria`, `semanal`, `mensal` ou `trimestral`. |
 | `data_referencia` | Período a que o último valor se refere — **não** a data da coleta. Mensal: dia 1 do mês. Trimestral: dia 1 do primeiro mês do trimestre. Trimestre móvel da PNAD: dia 1 do mês final. Focus: data da pesquisa. |
 | `ultimo_valor`, `valor_anterior` | Os dois últimos valores, para o site não precisar percorrer a lista. |
@@ -156,7 +156,7 @@ workflow abre ou comenta uma issue com a etiqueta `alerta-dados`.
 
 ## 9. Análises (`data/analise/<nome>.json`, Fase 3)
 
-Cálculos próprios do Rio Brembo sobre séries oficiais. Todo arquivo traz: `esquema`, `id` (`analise.<nome>`),
+Cálculos proprietários sobre séries oficiais. Todo arquivo traz: `esquema`, `id` (`analise.<nome>`),
 `rio_brembo_original: true`, `gerado_em`, `nome`, `metodo` (uma frase), `nota` (caminho da nota metodológica),
 `data_referencia` e os resultados. Arquivos: `dessaz`, `compostos`, `nowcast`, `curvas`, `copom`, `taylor`,
 `trabalho_fiscal`, `eua`. Séries dentro deles seguem o formato `[[data, valor], ...]`.

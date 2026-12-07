@@ -1,14 +1,14 @@
-# Rio Brembo
+# Leitura Econômica
 
-Painel público e gratuito da economia brasileira, com um resumo dos Estados Unidos, feito só com
-dados de fontes oficiais. Bilíngue (português e inglês).
+A Leitura Econômica é um painel público e gratuito da economia brasileira, com um resumo dos
+Estados Unidos, feito só com dados de fontes oficiais. Bilíngue (português e inglês).
 
-**Site:** https://pedrogsalviano.github.io/rio-brembo/ ·
-[Sobre](https://pedrogsalviano.github.io/rio-brembo/sobre.html) ·
-[Status dos dados](https://pedrogsalviano.github.io/rio-brembo/status/)
+**Site:** https://pedrogsalviano.github.io/leitura-economica/ ·
+[Sobre](https://pedrogsalviano.github.io/leitura-economica/sobre.html) ·
+[Status dos dados](https://pedrogsalviano.github.io/leitura-economica/status/)
 
-É um projeto de vibecoding de Pedro Salviano: o código, os testes e os textos foram produzidos por
-IA, sob direção e revisão humanas. Não é recomendação de investimento.
+O código, os testes e os textos foram produzidos por IA, sob direção e revisão humanas. Não é
+recomendação de investimento.
 
 ## Como funciona
 
@@ -64,7 +64,7 @@ puladas sem erro. No GitHub, a chave fica em Settings → Secrets and variables 
 
 - Só fontes oficiais. Onde não há fonte oficial gratuita, o site declara a ausência.
 - Todo número mostra fonte, código da série e período de referência.
-- Cálculo próprio leva a etiqueta "cálculo Rio Brembo" e tem nota metodológica em `docs/metodologia/`.
+- Cálculo próprio leva a etiqueta "cálculo proprietário" e tem nota metodológica em `docs/metodologia/`.
 - Dado novo que falha na validação não é publicado: o último valor válido é mantido e um aviso é aberto.
 - Uma coleta por dia, uma chamada por dado.
 
@@ -81,3 +81,7 @@ puladas sem erro. No GitHub, a chave fica em Settings → Secrets and variables 
 Os dados pertencem às fontes citadas em cada série (campo `licenca` dos JSON). BCB e Tesouro
 Nacional publicam sob ODbL; os dados do governo dos EUA são de domínio público. Os termos de uso de
 Anbima e B3 ainda não foram revisados formalmente (ver o relatório final).
+
+## Quem faz
+
+A Leitura Econômica é feita pela Rio Brembo, um projeto de vibecoding de Pedro Salviano.

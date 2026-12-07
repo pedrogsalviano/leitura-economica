@@ -35,7 +35,7 @@ indireta; **[não verificado]** = conhecimento prévio, a confirmar.
 | Proveniência por valor | Cada item do JSON traz `provenance` ("hard" = número oficial), `source`, `as_of`, `basis` ("official close") e, nos juros, o valor-base do YTD. O cabeçalho traz `generated_at`, `builder_commit` e `schema_version`. |
 | Outros | Fonte tipográfica Literata (Google Fonts), analytics Plausible (sem cookies), busca própria, PWA manifest. |
 
-**Leitura para o Rio Brembo:** a arquitetura que já decidimos (coleta agendada → JSON versionado →
+**Leitura para a Leitura Econômica:** a arquitetura que já decidimos (coleta agendada → JSON versionado →
 site estático que só lê JSON) é a mesma. Três ideias valem ser aproveitadas: (a) fixar o SHA do commit
 para a página nunca misturar versões; (b) metadados de proveniência em cada valor; (c) registro único de
 metodologias (`methods.json`) que alimenta tanto a página de métodos quanto a etiqueta nos gráficos.
@@ -165,7 +165,7 @@ Reserve), with CME FedWatch, Atlanta Fed GDPNow, the New York Fed Staff Nowcast 
 | Calendário | Datas e consenso | agências; consenso do calendário da Nasdaq |
 | Internacional | Juros básicos; curvas | BIS e bancos centrais |
 
-**Ponto importante para nós:** o econvitals usa fontes que as regras do Rio Brembo proíbem (Yahoo
+**Ponto importante para nós:** o econvitals usa fontes que as regras da Leitura Econômica proíbem (Yahoo
 Finance, calendário da Nasdaq para consenso, Kalshi/Polymarket, CME FedWatch, relatórios de bancos).
 Onde ele depende delas, precisamos de substituto oficial ou declarar a lacuna (ver `03-horarios.md`, §4).
 
@@ -241,7 +241,7 @@ secundário da Anbima (taxa indicativa por título); CSV completo do Tesouro Dir
 
 ### B.1 Faixa de indicadores (12 cartões)
 
-| econvitals | Rio Brembo (Brasil) | Fonte / código |
+| econvitals | Leitura Econômica (Brasil) | Fonte / código |
 |---|---|---|
 | Real GDP t/t anualizado | PIB t/t com ajuste sazonal (e anualizado) | IBGE, SIDRA 5932 (v6564) e 1621 |
 | Payrolls m/m | Saldo do Novo CAGED no mês | MTE (PDET); espelho SGS 28763 (estoque → saldo pela diferença) |
@@ -271,7 +271,7 @@ secundário da Anbima (taxa indicativa por título); CSV completo do Tesouro Dir
 | Elemento do econvitals | Equivalente brasileiro mais fiel | Fonte oficial / código | Observação |
 |---|---|---|---|
 | **PIB por componente da despesa** | PIB: consumo das famílias, governo, FBCF, exportações, importações; e ótica da oferta (agro, indústria, serviços) | IBGE, SIDRA 5932 (taxas), 1621 (índice dessaz.), 1846 (valores correntes) | Brasil publica também pela oferta; mostrar as duas. |
-| GDI, vendas finais privadas | Demanda doméstica privada (consumo + FBCF) calculada | IBGE, SIDRA 1621 | "Rio Brembo original" (agregação Törnqvist). |
+| GDI, vendas finais privadas | Demanda doméstica privada (consumo + FBCF) calculada | IBGE, SIDRA 1621 | "cálculo proprietário" (agregação Törnqvist). |
 | Produtividade e custos | Produtividade por pessoa ocupada (PIB ÷ ocupados PNAD) | IBGE | Não há série oficial trimestral de produtividade; cálculo próprio marcado como tal. |
 | GDPNow / Staff Nowcast | IBC-Br (proxy mensal oficial) + nowcast próprio por equações-ponte + mediana Focus do PIB trimestral | BCB SGS 24363/24364; IBGE PIM/PMC/PMS; Olinda Focus (trimestrais) | Não existe nowcast oficial do BCB publicado em série. |
 | Bancos e Kalshi nos nowcasts | Focus: mediana, mínimo, máximo, Top 5 | Olinda Focus | Substitui "Street" por fonte oficial. |
@@ -285,7 +285,7 @@ secundário da Anbima (taxa indicativa por título); CSV completo do Tesouro Dir
 | Alimentos, energia | Grupos do IPCA (9 grupos, com pesos) | IBGE SIDRA 7060 | — |
 | (não existe nos EUA) | **Administrados vs. livres; comercializáveis vs. não comercializáveis; duráveis/semi/não duráveis** | BCB SGS 4449, 11428, 4447, 4448, 10843, 10842, 10841 | Exigência brasileira. |
 | Dispersão da inflação | **Índice de difusão** do IPCA | BCB SGS 21379 | Série oficial; opcionalmente recalcular por subitem. |
-| Inflação "ecumênica" | Mediana de {5 núcleos + serviços subjacentes} × {3, 6, 12 meses} | cálculo próprio sobre SGS | "Rio Brembo original"; depende da dessazonalização. |
+| Inflação "ecumênica" | Mediana de {5 núcleos + serviços subjacentes} × {3, 6, 12 meses} | cálculo próprio sobre SGS | "cálculo proprietário"; depende da dessazonalização. |
 | **Fed funds / FOMC** | Meta Selic, Selic efetiva, CDI; calendário e comunicados do Copom | BCB SGS 432, 11, 1178, 12; API de comunicados do Copom | — |
 | FedWatch | **Copom implícito na curva de DI**: taxa a termo entre reuniões a partir do ajuste diário do DI1 | B3, boletim diário (arquivo de preços BVBG.086) | Cálculo próprio, D-1; mostrar a aritmética. |
 | Dot Plot | Não existe. Substituto: projeções do Relatório de Política Monetária + distribuição Focus da Selic por reunião | BCB; Olinda Focus (ExpectativasMercadoSelic) | — |

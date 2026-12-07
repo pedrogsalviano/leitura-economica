@@ -2,9 +2,39 @@
 // dica ao passar o dedo/mouse; download em PNG com título, fonte e data; link direto.
 import { estado, num, ref, tx, esc } from "./nucleo.js";
 
-export const CORES = ["#1C3A27", "#5E7C2A", "#B5D334", "#8B8C84", "#D9CBA6", "#D8572A"];
-const GRADE = "#DAD9D1", ROTULO = "#6B6D66", TOMATE = "#D8572A";
+// As cores vêm das variáveis do CSS (estilo.css), para o gráfico acompanhar o tema claro ou escuro.
+// Ordem das séries: tinta, ocre, petróleo, grafite. O lápis vermelho não é série: marca o que pede atenção.
+const NOMES = ["paper", "wash", "ink", "thin", "faint", "grid", "grid2", "pencil", "petrol", "ochre", "graphite"];
+let memoCores = {};
+function cores(claro = false) {
+  const chave = claro ? "claro" : "tema";
+  if (!memoCores[chave]) {
+    const caixa = document.createElement("span"), prova = document.createElement("span");
+    if (claro) caixa.className = "tema-claro"; // o PNG baixado sai sempre no papel branco
+    caixa.style.cssText = "position:absolute;visibility:hidden";
+    caixa.appendChild(prova); document.body.appendChild(caixa);
+    const c = {};
+    NOMES.forEach((n) => { prova.style.color = `var(--${n})`; c[n] = getComputedStyle(prova).color; });
+    caixa.remove();
+    c.series = [c.ink, c.ochre, c.petrol, c.graphite];
+    memoCores[chave] = c;
+  }
+  return memoCores[chave];
+}
+const FONTE = `"Figtree", "Helvetica Neue", Arial, sans-serif`, SERIFA = `"Newsreader", "Iowan Old Style", Georgia, serif`;
 const registro = new Map(); // id -> configuração (para redesenhar ao trocar idioma, período ou tamanho)
+const vivos = new Set();    // funções de redesenho dos gráficos que estão na página
+const jaDesenhados = new Set(); // gráficos cuja linha já foi desenhada pela caneta (não repete)
+const DURACAO = 1600;
+const semMovimento = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { memoCores = {}; vivos.forEach((f) => f()); });
+/** Quanto da linha a caneta já desenhou (0 a 1). */
+function progresso(cfg) {
+  if (cfg.inicio === undefined) return 0;
+  if (cfg.inicio === null) return 1;
+  const p = Math.min(1, (performance.now() - cfg.inicio) / DURACAO);
+  return p < 0.5 ? 2 * p * p : 1 - 2 * (1 - p) * (1 - p);
+}
 
 /**
  * Monta o HTML de um gráfico. cfg:
@@ -18,7 +48,7 @@ export function grafico(cfg) {
   const botoes = [["1a", tx("1 ano", "1y")], ["5a", tx("5 anos", "5y")], ["tudo", tx("Tudo", "All")]]
     .map(([p, r]) => `<button type="button" class="mini" data-periodo="${p}" aria-pressed="${cfg.periodo === p}">${r}</button>`).join("");
   return `<figure class="grafico" id="${cfg.id}">
-    <div class="cab"><h3>${esc(cfg.titulo)} ${cfg.original ? `<span class="original">${tx("cálculo Rio Brembo", "Rio Brembo estimate")}</span>` : ""}</h3>
+    <div class="cab"><h3>${esc(cfg.titulo)} ${cfg.original ? `<span class="original">${tx("cálculo proprietário", "proprietary estimate")}</span>` : ""}</h3>
       <div class="periodos" role="group" aria-label="${tx("Período do gráfico", "Chart period")}">${botoes}</div></div>
     <p class="sub">${esc(cfg.sub || "")}</p>
     <div class="tela"><canvas role="img" aria-label=""></canvas></div>
@@ -39,8 +69,26 @@ export function ligarGraficos(raiz) {
     if (!cfg || fig.dataset.ligado) return;
     fig.dataset.ligado = "1";
     const canvas = fig.querySelector("canvas");
-    const redesenhar = () => { desenhar(canvas, cfg); legenda(fig, cfg); tabela(fig, cfg); };
+    const redesenhar = () => {
+      if (!fig.isConnected) { vivos.delete(redesenhar); return; }
+      desenhar(canvas, cfg); legenda(fig, cfg); tabela(fig, cfg);
+    };
+    vivos.add(redesenhar);
     new ResizeObserver(redesenhar).observe(canvas);
+    // a linha se desenha uma vez, quando o gráfico entra na tela
+    if (jaDesenhados.has(cfg.id) || semMovimento()) cfg.inicio = null;
+    else {
+      const fim = () => { if (cfg.inicio !== null) { cfg.inicio = null; jaDesenhados.add(cfg.id); desenhar(canvas, cfg); } };
+      const ver = new IntersectionObserver((entradas) => {
+        if (!entradas.some((e) => e.isIntersecting)) return;
+        ver.disconnect();
+        cfg.inicio = performance.now();
+        const quadro = () => { if (cfg.inicio === null) return; desenhar(canvas, cfg); if (progresso(cfg) < 1) requestAnimationFrame(quadro); else fim(); };
+        requestAnimationFrame(quadro);
+        setTimeout(fim, DURACAO + 400); // garante o gráfico completo mesmo com a aba em segundo plano
+      }, { threshold: 0.2 });
+      ver.observe(canvas);
+    }
     fig.querySelectorAll("[data-periodo]").forEach((b) => b.addEventListener("click", () => {
       cfg.periodo = b.dataset.periodo;
       fig.querySelectorAll("[data-periodo]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -75,7 +123,7 @@ function visiveis(cfg) {
   const c = corte(cfg);
   const filtra = (pts) => pts.filter((p) => p[0] >= c && p[1] !== null);
   return {
-    series: cfg.series.map((s, i) => ({ ...s, cor: s.cor || CORES[i % CORES.length], pontos: filtra(s.pontos) })),
+    series: cfg.series.map((s, i) => ({ ...s, indice: i, pontos: filtra(s.pontos) })),
     faixa: cfg.faixa ? { ...cfg.faixa, min: filtra(cfg.faixa.min), max: filtra(cfg.faixa.max) } : null,
   };
 }
@@ -92,35 +140,33 @@ function desenhar(canvas, cfg, opc = {}) {
   if (!larg || !alt) return null;
   if (!opc.ctx) { canvas.width = Math.round(larg * dpr); canvas.height = Math.round(alt * dpr); }
   const ctx = opc.ctx || canvas.getContext("2d");
+  const c = opc.cores || cores(), p = opc.ctx ? 1 : progresso(cfg);
   ctx.save();
   if (!opc.ctx) ctx.scale(dpr, dpr);
   ctx.translate(opc.x || 0, opc.y || 0);
   if (!opc.ctx) ctx.clearRect(0, 0, larg, alt);
-  const { series, faixa } = visiveis(cfg);
+  const vis = visiveis(cfg), faixa = vis.faixa;
+  const series = vis.series.map((s) => ({ ...s, cor: s.cor || c.series[s.indice % c.series.length] }));
   const pontos = series.flatMap((s) => s.pontos).concat(faixa ? faixa.min.concat(faixa.max) : []);
-  const m = { e: 44, d: 12, c: 8, b: 22 };
-  ctx.font = `12px "Hanken Grotesk", system-ui, sans-serif`;
-  if (!pontos.length) { ctx.fillStyle = ROTULO; ctx.fillText(tx("Sem dados no período", "No data in this period"), m.e, alt / 2); ctx.restore(); return null; }
-  let lo = Math.min(...pontos.map((p) => p[1])), hi = Math.max(...pontos.map((p) => p[1]));
+  const m = { e: 44, d: 22, c: 20, b: 22 };
+  ctx.font = `12px ${FONTE}`;
+  if (!pontos.length) { ctx.fillStyle = c.thin; ctx.fillText(tx("Sem dados no período", "No data in this period"), m.e, alt / 2); ctx.restore(); return null; }
+  let lo = Math.min(...pontos.map((q) => q[1])), hi = Math.max(...pontos.map((q) => q[1]));
   if (cfg.linhaRef) { lo = Math.min(lo, cfg.linhaRef.valor); hi = Math.max(hi, cfg.linhaRef.valor); }
   if (series.some((s) => s.tipo === "barra")) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
   if (hi === lo) { hi += 1; lo -= 1; }
   const passo = passoBonito(hi - lo, 4);
   lo = Math.floor(lo / passo) * passo; hi = Math.ceil(hi / passo) * passo;
-  const t0 = Math.min(...pontos.map((p) => tempo(p[0]))), t1 = Math.max(...pontos.map((p) => tempo(p[0])));
-  const X = (iso) => m.e + ((tempo(iso) - t0) / Math.max(1, t1 - t0)) * (larg - m.e - m.d);
-  const Y = (v) => m.c + (1 - (v - lo) / (hi - lo)) * (alt - m.c - m.b);
+  const t0 = Math.min(...pontos.map((q) => tempo(q[0]))), t1 = Math.max(...pontos.map((q) => tempo(q[0])));
+  const x0 = m.e, x1 = larg - m.d, yTopo = m.c, yBase = alt - m.b;
+  const XT = (t) => x0 + ((t - t0) / Math.max(1, t1 - t0)) * (x1 - x0);
+  const X = (iso) => XT(tempo(iso));
+  const Y = (v) => yTopo + (1 - (v - lo) / (hi - lo)) * (yBase - yTopo);
   const casasEixo = passo < 1 ? (passo < 0.1 ? 2 : 1) : 0;
+  const reta = (xa, ya, xb, yb) => { ctx.moveTo(xa, ya); ctx.lineTo(xb, yb); };
+  const fino = (n) => Math.round(n) + 0.5;
 
-  // grade e eixo Y
-  ctx.lineWidth = 1; ctx.textBaseline = "middle"; ctx.textAlign = "right";
-  for (let v = lo; v <= hi + passo / 2; v += passo) {
-    ctx.strokeStyle = Math.abs(v) < passo / 1e6 ? "#8B8C84" : GRADE;
-    ctx.beginPath(); ctx.moveTo(m.e, Y(v)); ctx.lineTo(larg - m.d, Y(v)); ctx.stroke();
-    ctx.fillStyle = ROTULO; ctx.fillText(num(v, casasEixo), m.e - 6, Y(v));
-  }
-  // eixo X: anos (ou meses, quando o período é curto)
-  ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillStyle = ROTULO;
+  // marcas do eixo X: anos (ou meses, quando o período é curto)
   const anos = (t1 - t0) / (365.25 * 864e5);
   const d0 = new Date(t0), marcas = [];
   if (anos > 1.6) {
@@ -133,58 +179,100 @@ function desenhar(canvas, cfg, opc = {}) {
       if (d.getTime() <= t1) marcas.push([d.getTime(), ref(d.toISOString().slice(0, 10), "mensal")]);
     }
   }
-  marcas.forEach(([t, r]) => {
-    const x = m.e + ((t - t0) / Math.max(1, t1 - t0)) * (larg - m.e - m.d);
-    ctx.fillText(r, Math.min(larg - m.d - 14, Math.max(m.e + 14, x)), alt - m.b + 6);
-  });
+
+  // papel quadriculado só atrás dos dados, alinhado a eles: linhas grossas nas marcas dos eixos,
+  // finas nas subdivisões (meio passo no eixo Y; meses, trimestres ou anos no eixo X)
+  ctx.fillStyle = c.paper; ctx.fillRect(x0, yTopo, x1 - x0, yBase - yTopo);
+  ctx.lineWidth = 1; ctx.setLineDash([]);
+  ctx.strokeStyle = c.grid; ctx.beginPath();
+  for (let v = lo + passo / 2; v < hi; v += passo) reta(x0, fino(Y(v)), x1, fino(Y(v)));
+  const pxMes = (x1 - x0) / Math.max(1, anos * 12), unidade = [1, 3, 6, 12, 24, 60, 120].find((u) => u * pxMes >= 16) || 120;
+  for (let k = d0.getUTCFullYear() * 12 + d0.getUTCMonth() + 1; ; k++) {
+    const t = Date.UTC(Math.floor(k / 12), k % 12, 1);
+    if (t >= t1) break;
+    if (k % unidade === 0) reta(fino(XT(t)), yTopo, fino(XT(t)), yBase);
+  }
+  ctx.stroke();
+  ctx.strokeStyle = c.grid2; ctx.beginPath();
+  for (let v = lo; v <= hi + passo / 2; v += passo) reta(x0, fino(Y(v)), x1, fino(Y(v)));
+  marcas.forEach(([t]) => reta(fino(XT(t)), yTopo, fino(XT(t)), yBase));
+  ctx.rect(fino(x0), fino(yTopo), Math.round(x1 - x0), Math.round(yBase - yTopo));
+  ctx.stroke();
+  if (lo < 0 && hi > 0) { ctx.strokeStyle = c.thin; ctx.beginPath(); reta(x0, fino(Y(0)), x1, fino(Y(0))); ctx.stroke(); }
+  // rótulos dos eixos
+  ctx.fillStyle = c.thin; ctx.textBaseline = "middle"; ctx.textAlign = "right";
+  for (let v = lo; v <= hi + passo / 2; v += passo) ctx.fillText(num(v, casasEixo), x0 - 6, Y(v));
+  ctx.textAlign = "center"; ctx.textBaseline = "top";
+  marcas.forEach(([t, r]) => ctx.fillText(r, Math.min(x1 - 14, Math.max(x0 + 14, XT(t))), yBase + 6));
+
   // faixa (mínimo–máximo)
   if (faixa && faixa.min.length) {
-    ctx.fillStyle = "rgba(239,232,214,.9)"; ctx.beginPath();
-    faixa.max.forEach((p, i) => (i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1]))));
-    [...faixa.min].reverse().forEach((p) => ctx.lineTo(X(p[0]), Y(p[1])));
+    ctx.fillStyle = c.faint; ctx.beginPath();
+    faixa.max.forEach((q, i) => (i ? ctx.lineTo(X(q[0]), Y(q[1])) : ctx.moveTo(X(q[0]), Y(q[1]))));
+    [...faixa.min].reverse().forEach((q) => ctx.lineTo(X(q[0]), Y(q[1])));
     ctx.closePath(); ctx.fill();
   }
-  // linha de referência
+  // linha de referência (meta, zero): pontilhada, em tinta fina
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
   if (cfg.linhaRef) {
-    ctx.strokeStyle = TOMATE; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.moveTo(m.e, Y(cfg.linhaRef.valor)); ctx.lineTo(larg - m.d, Y(cfg.linhaRef.valor)); ctx.stroke();
+    ctx.strokeStyle = c.thin; ctx.setLineDash([2, 6]); ctx.lineWidth = 1.5;
+    ctx.beginPath(); reta(x0, Y(cfg.linhaRef.valor), x1, Y(cfg.linhaRef.valor)); ctx.stroke();
     ctx.setLineDash([]);
   }
-  // séries
+  // séries: a caneta desenha da esquerda para a direita
+  ctx.save();
+  if (p < 1) { ctx.beginPath(); ctx.rect(0, 0, x0 + (x1 - x0) * p, alt); ctx.clip(); }
   series.forEach((s, i) => {
     if (!s.pontos.length) return;
     if (s.tipo === "barra") {
-      const w = Math.max(1.5, Math.min(18, ((larg - m.e - m.d) / s.pontos.length) * 0.7));
-      s.pontos.forEach((p) => {
-        ctx.fillStyle = p[1] < 0 ? TOMATE : s.cor;
-        ctx.fillRect(X(p[0]) - w / 2, Math.min(Y(0), Y(p[1])), w, Math.abs(Y(p[1]) - Y(0)) || 1);
+      // barras: contorno com hachura de caneta, nunca preenchimento chapado; negativas em lápis vermelho
+      const w = Math.max(1.5, Math.min(18, ((x1 - x0) / s.pontos.length) * 0.7));
+      s.pontos.forEach((q) => {
+        const bx = X(q[0]) - w / 2, by = Math.min(Y(0), Y(q[1])), bh = Math.abs(Y(q[1]) - Y(0)) || 1;
+        ctx.strokeStyle = ctx.fillStyle = q[1] < 0 ? c.pencil : s.cor;
+        if (w < 5) { ctx.fillRect(bx, by, w, bh); return; }
+        ctx.save(); ctx.beginPath(); ctx.rect(bx, by, w, bh); ctx.clip();
+        ctx.lineWidth = 1; ctx.beginPath();
+        for (let k = -bh; k < w + 4; k += 4) reta(bx + k, by + bh, bx + k + bh, by);
+        ctx.stroke(); ctx.restore();
+        ctx.lineWidth = 1.5; ctx.strokeRect(bx, by, w, bh);
       });
       return;
     }
-    ctx.strokeStyle = s.cor; ctx.lineWidth = i === 0 ? 2.5 : 1.8; ctx.lineJoin = "round";
+    ctx.strokeStyle = s.cor; ctx.lineWidth = i === 0 ? 2.5 : 1.8;
     ctx.setLineDash(s.tracejado ? [5, 4] : []);
     ctx.beginPath();
-    s.pontos.forEach((p, k) => {
-      const x = X(p[0]), y = Y(p[1]);
+    s.pontos.forEach((q, k) => {
+      const x = X(q[0]), y = Y(q[1]);
       if (!k) ctx.moveTo(x, y);
       else { if (s.tipo === "degrau") ctx.lineTo(x, Y(s.pontos[k - 1][1])); ctx.lineTo(x, y); }
     });
-    ctx.stroke(); ctx.setLineDash([]);
-    const u = s.pontos.at(-1);
-    ctx.fillStyle = s.cor; ctx.beginPath(); ctx.arc(X(u[0]), Y(u[1]), i === 0 ? 3.5 : 2.5, 0, 6.3); ctx.fill();
+    const u = s.pontos.at(-1), ux = X(u[0]), uy = Y(u[1]);
+    if (i === 0 && !s.tracejado) {
+      // a linha principal termina num laço, sem tirar a caneta do papel
+      const r = 4.5, cx = ux + r;
+      ctx.bezierCurveTo(cx + 1.6 * r, uy, cx + 1.3 * r, uy - 2.4 * r, cx, uy - 2.4 * r);
+      ctx.bezierCurveTo(cx - 1.3 * r, uy - 2.4 * r, cx - 1.6 * r, uy, cx + r, uy);
+      ctx.stroke();
+    } else {
+      ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = c.paper; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(ux, uy, 3, 0, 6.3); ctx.fill(); ctx.stroke();
+    }
+    ctx.setLineDash([]);
   });
+  ctx.restore();
   ctx.restore();
   const descricao = series.filter((s) => s.pontos.length).map((s) => `${s.nome}: ${num(s.pontos.at(-1)[1], cfg.casas ?? 1)} (${ref(s.pontos.at(-1)[0], cfg.freq)})`).join("; ");
   if (!opc.ctx) canvas.setAttribute("aria-label", `${cfg.titulo}. ${cfg.sub || ""}. ${descricao}.`);
-  return { X, Y, t0, t1, m, larg, alt, series };
+  return { X, Y, t0, t1, m, larg, alt, series, cores: c };
 }
 
 function legenda(fig, cfg) {
-  const { series, faixa } = visiveis(cfg);
+  const { series, faixa } = visiveis(cfg), c = cores();
   const itens = series.filter((s) => s.pontos.length).map((s) =>
-    `<li><i style="background:${s.cor}"></i>${esc(s.nome)}: <b>${num(s.pontos.at(-1)[1], cfg.casas ?? 1)}</b></li>`);
-  if (faixa && faixa.min.length) itens.push(`<li><i style="background:#EFE8D6;height:.7rem"></i>${esc(faixa.nome)}</li>`);
-  if (cfg.linhaRef) itens.push(`<li><i style="background:${TOMATE}"></i>${esc(cfg.linhaRef.nome)}: <b>${num(cfg.linhaRef.valor, cfg.casas ?? 1)}</b></li>`);
+    `<li><i style="background:${s.cor || c.series[s.indice % c.series.length]}"></i>${esc(s.nome)}: <b>${num(s.pontos.at(-1)[1], cfg.casas ?? 1)}</b></li>`);
+  if (faixa && faixa.min.length) itens.push(`<li><i style="background:${c.faint};height:.7rem"></i>${esc(faixa.nome)}</li>`);
+  if (cfg.linhaRef) itens.push(`<li><i style="background:repeating-linear-gradient(90deg, ${c.thin} 0 2px, transparent 2px 5px)"></i>${esc(cfg.linhaRef.nome)}: <b>${num(cfg.linhaRef.valor, cfg.casas ?? 1)}</b></li>`);
   fig.querySelector(".legenda").innerHTML = itens.join("");
 }
 
@@ -217,7 +305,7 @@ function dica(fig, canvas, cfg) {
     });
     if (!dataPerto) return;
     const ctx = canvas.getContext("2d"), dpr = window.devicePixelRatio || 1;
-    ctx.save(); ctx.scale(dpr, dpr); ctx.strokeStyle = "#8B8C84"; ctx.lineWidth = 1;
+    ctx.save(); ctx.scale(dpr, dpr); ctx.strokeStyle = g.cores.thin; ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(g.X(dataPerto), g.m.c); ctx.lineTo(g.X(dataPerto), g.alt - g.m.b); ctx.stroke(); ctx.restore();
     caixa.innerHTML = linhas.join("<br>"); caixa.hidden = false;
     const meio = caixa.offsetWidth / 2;
@@ -230,37 +318,40 @@ function dica(fig, canvas, cfg) {
 
 // ---------------------------------------------------------------- PNG
 function baixarPng(cfg) {
-  const L = 1200, A = 675, c = document.createElement("canvas");
-  c.width = L * 2; c.height = A * 2;
-  const ctx = c.getContext("2d");
-  ctx.scale(2, 2); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, L, A);
-  ctx.fillStyle = "#1C3A27"; ctx.font = `600 30px "Red Hat Display", system-ui, sans-serif`; ctx.textBaseline = "top";
-  ctx.fillText(cfg.titulo, 40, 32, L - 80);
-  ctx.fillStyle = "#4A4F48"; ctx.font = `18px "Hanken Grotesk", system-ui, sans-serif`;
-  ctx.fillText(cfg.sub || "", 40, 74, L - 80);
-  desenhar(null, cfg, { ctx, x: 40, y: 112, largura: L - 80, altura: A - 250, dpr: 2 });
+  const L = 1200, A = 675, tela = document.createElement("canvas"), c = cores(true);
+  tela.width = L * 2; tela.height = A * 2;
+  const ctx = tela.getContext("2d");
+  ctx.scale(2, 2); ctx.fillStyle = c.paper; ctx.fillRect(0, 0, L, A);
+  ctx.fillStyle = c.ink; ctx.font = `300 34px ${SERIFA}`; ctx.textBaseline = "top";
+  ctx.fillText(cfg.titulo, 40, 30, L - 80);
+  ctx.fillStyle = c.thin; ctx.font = `18px ${FONTE}`;
+  ctx.fillText(cfg.sub || "", 40, 76, L - 80);
+  desenhar(null, cfg, { ctx, x: 40, y: 112, largura: L - 80, altura: A - 250, dpr: 2, cores: c });
   // legenda
   const { series } = visiveis(cfg);
   let x = 40; const y = A - 122;
-  ctx.font = `17px "Hanken Grotesk", system-ui, sans-serif`; ctx.textBaseline = "middle"; ctx.textAlign = "left";
+  ctx.font = `17px ${FONTE}`; ctx.textBaseline = "middle"; ctx.textAlign = "left";
   series.filter((s) => s.pontos.length).forEach((s) => {
     const texto = `${s.nome}: ${num(s.pontos.at(-1)[1], cfg.casas ?? 1)}`;
-    ctx.fillStyle = s.cor; ctx.fillRect(x, y - 3, 22, 6);
-    ctx.fillStyle = "#1B211C"; ctx.fillText(texto, x + 30, y);
+    ctx.fillStyle = s.cor || c.series[s.indice % c.series.length]; ctx.fillRect(x, y - 2, 22, 4);
+    ctx.fillStyle = c.ink; ctx.fillText(texto, x + 30, y);
     x += 30 + ctx.measureText(texto).width + 28;
   });
-  ctx.fillStyle = "#6B6D66"; ctx.font = `15px "Hanken Grotesk", system-ui, sans-serif`; ctx.textBaseline = "top";
+  ctx.fillStyle = c.thin; ctx.font = `15px ${FONTE}`; ctx.textBaseline = "top";
   const rodape = `${tx("Fonte", "Source")}: ${cfg.fonte}. ${tx("Dado de referência", "Reference date")}: ${ref(cfg.data, cfg.freq)}.` +
-    (cfg.original ? ` ${tx("Cálculo Rio Brembo.", "Rio Brembo estimate.")}` : "");
-  quebrar(ctx, rodape, L - 300).slice(0, 3).forEach((linha, i) => ctx.fillText(linha, 40, A - 86 + i * 20));
-  // marca
-  ctx.strokeStyle = "#1C3A27"; ctx.lineWidth = 3; ctx.fillStyle = "#1C3A27";
-  ctx.font = `700 18px "Hanken Grotesk", system-ui, sans-serif`; ctx.textBaseline = "middle"; ctx.textAlign = "center";
-  const lw = 128, lx = L - 40 - lw, ly = A - 70;
-  ctx.beginPath(); ctx.roundRect(lx, ly, lw, 34, 17); ctx.stroke();
-  ctx.fillText("rio brembo", lx + lw / 2, ly + 17);
+    (cfg.original ? ` ${tx("Cálculo proprietário.", "Proprietary estimate.")}` : "");
+  quebrar(ctx, rodape, L - 320).slice(0, 3).forEach((linha, i) => ctx.fillText(linha, 40, A - 86 + i * 20));
+  // marca: o nome e a linha de caneta, que dá um laço e sai pela direita
+  ctx.fillStyle = c.ink; ctx.font = `400 24px ${SERIFA}`; ctx.textBaseline = "alphabetic"; ctx.textAlign = "right";
+  ctx.fillText("Leitura Econômica", L - 40, A - 52);
+  const lw = ctx.measureText("Leitura Econômica").width, ly = A - 36, r = 6, cx = L - 76;
+  ctx.strokeStyle = c.ink; ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.lineJoin = "round";
+  ctx.beginPath(); ctx.moveTo(L - 40 - lw, ly); ctx.lineTo(cx - r, ly);
+  ctx.bezierCurveTo(cx + 1.6 * r, ly, cx + 1.3 * r, ly - 2.4 * r, cx, ly - 2.4 * r);
+  ctx.bezierCurveTo(cx - 1.3 * r, ly - 2.4 * r, cx - 1.6 * r, ly, cx + r, ly);
+  ctx.lineTo(L, ly); ctx.stroke();
   const a = document.createElement("a");
-  a.download = `rio-brembo-${cfg.id}-${estado.idioma}.png`; a.href = c.toDataURL("image/png"); a.click();
+  a.download = `leitura-economica-${cfg.id}-${estado.idioma}.png`; a.href = tela.toDataURL("image/png"); a.click();
 }
 function quebrar(ctx, texto, largura) {
   const linhas = []; let atual = "";

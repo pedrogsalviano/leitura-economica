@@ -9,7 +9,7 @@ GitHub aguardam revisão.
 | Arquivo | Conteúdo |
 |---|---|
 | `site/index.html` | Estrutura da página: cabeçalho, menu, 16 seções, rodapé. Todo texto fixo tem as duas línguas. |
-| `site/assets/estilo.css` | Visual Rio Brembo (Grove, Zest, Oat/Paper, Red Hat Display + Hanken Grotesk), mobile-first. |
+| `site/assets/estilo.css` | Visual da Fase 4 (verde Grove, lima Zest, Oat/Paper, Red Hat Display + Hanken Grotesk), mobile-first. Substituído pelo estilo Traço em 07/12/2026 (ver a nota abaixo). |
 | `site/assets/nucleo.js` | Idioma, leitura dos JSON, formatação de números e datas por idioma, selo de dado defasado. |
 | `site/assets/graficos.js` | Gráficos em canvas, sem biblioteca externa: linha, degrau, barras, faixa, dica ao tocar, PNG, link. |
 | `site/assets/secoes.js` | As 16 seções. Cada uma busca só os arquivos de que precisa. |
@@ -36,6 +36,17 @@ Ajustes pedidos na revisão (06/12/2026):
   nome sugeria uma busca nas fontes. Recarregar a página faz o mesmo. As linhas abaixo que citam o botão
   descrevem a versão anterior.
 
+Mudança de estilo, marca e endereço (07/12/2026, decisão do Pedro):
+- **Estilo Traço** no lugar do visual da Fase 4: tinta azul e lápis vermelho sobre papel, Newsreader + Figtree,
+  uma linha de caneta que vira um desenho em cada seção (`site/assets/traco.js`), gráficos sobre papel
+  quadriculado com a linha terminando num laço, barras hachuradas, tema claro e escuro. As cores dos gráficos
+  passaram a ser lidas das variáveis de `estilo.css`. Estrutura, seções e dados não mudaram.
+- **Marca**: o produto se chama só "Leitura Econômica". O nome da empresa aparece uma única vez, na seção
+  "Quem faz" da página Sobre. A etiqueta de estimativa própria virou "cálculo proprietário" / "proprietary estimate".
+  O PNG baixado leva "Leitura Econômica" e se chama `leitura-economica-<id>-<idioma>.png`.
+- **Endereço**: repositório `pedrogsalviano/leitura-economica`, site em https://pedrogsalviano.github.io/leitura-economica/.
+- O arquivo `docs/verificacao-tela-fase4.json` é o registro da conferência de 06/12/2026 e ficou como estava.
+
 ## 2. Como cada requisito foi atendido
 
 | Requisito | Como |
@@ -51,7 +62,7 @@ Ajustes pedidos na revisão (06/12/2026):
 | Só `latest.json` primeiro | A faixa de indicadores usa `latest.json` (5 KB) e `catalogo.json`. As outras seções só buscam dados quando se aproximam da tela. |
 | Mobile-first, sem rolagem horizontal | Em 375 px nenhum elemento ultrapassa a largura da tela, em português e em inglês (medido elemento a elemento). Tabelas largas escondem a coluna menos importante em vez de rolar. |
 | Acessibilidade | Link "pular para o conteúdo", foco visível, um `h1`, cabeçalhos de tabela com escopo, cada gráfico com descrição em texto e tabela dos últimos valores, botões com nome. Auditoria de contraste: nenhum texto abaixo de 4,5:1 depois de um ajuste (ver §4). |
-| Marcas de procedência | "cálculo Rio Brembo" em tudo o que é estimativa própria; "não confirmado" nas séries pendentes; "data estimada" nas reuniões futuras do Copom. |
+| Marcas de procedência | "cálculo proprietário" (na Fase 4 a etiqueta levava o nome da empresa) em tudo o que é estimativa própria; "não confirmado" nas séries pendentes; "data estimada" nas reuniões futuras do Copom. |
 
 ## 3. Verificação
 
@@ -77,7 +88,7 @@ arredondado; o valor é o do JSON publicado; e o valor é o que a fonte oficial 
 3. **Meu próprio verificador errava o arredondamento**: acusou 4 falhas porque arredondava 22,15
    para 22,1, enquanto a tela mostra 22,2. A tela estava certa; corrigi o critério do verificador.
 4. **Cartões de séries derivadas mostravam o identificador interno** como fonte. Agora dizem
-   "cálculo Rio Brembo sobre dados oficiais".
+   "cálculo proprietário sobre dados oficiais" (texto atual da etiqueta).
 
 ## 5. O que ficou de fora
 
