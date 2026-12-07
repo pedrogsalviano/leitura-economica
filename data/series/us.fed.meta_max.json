@@ -12,13 +12,13 @@
  "licenca": "NY Fed: termos de uso",
  "verificacao_nome": "arquivo_oficial",
  "derivada": false,
- "data_referencia": "2026-12-03",
+ "data_referencia": "2026-12-04",
  "ultimo_valor": 4.0,
  "valor_anterior": 4.0,
- "coletado_em": "2026-12-07T12:50:24+00:00",
- "atualizado_em": "2026-12-05T21:08:17+00:00",
+ "coletado_em": "2026-12-07T23:04:18+00:00",
+ "atualizado_em": "2026-12-07T23:04:18+00:00",
  "proxima_divulgacao": "2026-12-09T16:00:00-03:00",
- "n_observacoes": 3496,
+ "n_observacoes": 3497,
  "observacoes": [
   ["2013-01-02", 0.25],
   ["2013-01-03", 0.25],
@@ -3515,6 +3515,7 @@
   ["2026-11-30", 4.0],
   ["2026-12-01", 4.0],
   ["2026-12-02", 4.0],
-  ["2026-12-03", 4.0]
+  ["2026-12-03", 4.0],
+  ["2026-12-04", 4.0]
  ]
 }

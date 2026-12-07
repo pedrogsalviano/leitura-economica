@@ -1,9 +1,9 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-07T12:50:24+00:00",
+ "gerado_em": "2026-12-07T23:04:18+00:00",
  "resumo": {
-  "atualizada": 12,
-  "sem_novidade": 125
+  "atualizada": 30,
+  "sem_novidade": 107
  },
  "n_alertas": 0,
  "series": {
@@ -29,27 +29,27 @@
   },
   "br.cambio.ptax_compra": {
    "conector": "bcb_ptax",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 5.6928,
-   "n_observacoes": 3497,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 5.67,
+   "n_observacoes": 3498,
+   "idade_dias": 0
   },
   "br.cambio.ptax_venda": {
    "conector": "bcb_ptax",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 5.6934,
-   "n_observacoes": 3497,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 5.6706,
+   "n_observacoes": 3498,
+   "idade_dias": 0
   },
   "br.cdi.anualizado": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -169,133 +169,133 @@
   },
   "br.ettj.implicita.10a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 6.7749,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 6.7676,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.implicita.1a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 7.3945,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 7.3724,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.implicita.2a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 6.2765,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 6.272,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.implicita.5a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 6.5197,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 6.4564,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.inclinacao_10a_2a": {
    "conector": "derivada",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 0.7838,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 0.7892,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.ipca.10a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 7.4108,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 7.4153,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.ipca.1a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 5.8419,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 5.8723,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.ipca.2a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 7.177,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 7.1736,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.ipca.5a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 7.5436,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 7.5468,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.pre.10a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 14.6878,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 14.6848,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.pre.1a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 13.6684,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 13.6777,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.pre.2a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 13.904,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 13.8956,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.ettj.pre.5a": {
    "conector": "anbima",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 14.5552,
-   "n_observacoes": 6,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 14.4905,
+   "n_observacoes": 7,
+   "idade_dias": 0
   },
   "br.externo.idp_mensal": {
    "conector": "bcb_sgs",
@@ -309,7 +309,7 @@
   },
   "br.externo.reservas": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -409,7 +409,7 @@
   },
   "br.focus.cambio.ano0": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -419,7 +419,7 @@
   },
   "br.focus.cambio.ano1": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -429,7 +429,7 @@
   },
   "br.focus.ipca.12m_suavizada": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -439,7 +439,7 @@
   },
   "br.focus.ipca.ano0": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -449,7 +449,7 @@
   },
   "br.focus.ipca.ano1": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -459,7 +459,7 @@
   },
   "br.focus.pib.ano0": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -469,7 +469,7 @@
   },
   "br.focus.pib.ano1": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -479,7 +479,7 @@
   },
   "br.focus.selic.ano0": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -489,7 +489,7 @@
   },
   "br.focus.selic.ano1": {
    "conector": "bcb_focus",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-04",
@@ -519,13 +519,13 @@
   },
   "br.ibovespa": {
    "conector": "b3",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
-   "ultimo_valor": 170284.48,
-   "n_observacoes": 31,
-   "idade_dias": 3
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 168866.78,
+   "n_observacoes": 32,
+   "idade_dias": 0
   },
   "br.igpm.mensal": {
    "conector": "bcb_sgs",
@@ -1009,27 +1009,27 @@
   },
   "br.selic.anualizada": {
    "conector": "bcb_sgs",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
+   "data_referencia": "2026-12-07",
    "ultimo_valor": 13.65,
-   "n_observacoes": 3497,
-   "idade_dias": 3
+   "n_observacoes": 3498,
+   "idade_dias": 0
   },
   "br.selic.diaria": {
    "conector": "bcb_sgs",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-04",
+   "data_referencia": "2026-12-07",
    "ultimo_valor": 0.050788,
-   "n_observacoes": 3497,
-   "idade_dias": 3
+   "n_observacoes": 3498,
+   "idade_dias": 0
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-07",
@@ -1079,8 +1079,8 @@
   },
   "curva.br_di_b3": {
    "conector": "b3",
-   "situacao": "sem_novidade",
-   "data_referencia": "2026-12-04",
+   "situacao": "atualizada",
+   "data_referencia": "2026-12-07",
    "n_contratos": 42
   },
   "us.cpi.12m": {
@@ -1165,33 +1165,33 @@
   },
   "us.fed.effr": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
+   "data_referencia": "2026-12-04",
    "ultimo_valor": 3.89,
-   "n_observacoes": 3496,
-   "idade_dias": 4
+   "n_observacoes": 3497,
+   "idade_dias": 3
   },
   "us.fed.meta_max": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
+   "data_referencia": "2026-12-04",
    "ultimo_valor": 4.0,
-   "n_observacoes": 3496,
-   "idade_dias": 4
+   "n_observacoes": 3497,
+   "idade_dias": 3
   },
   "us.fed.meta_min": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
+   "data_referencia": "2026-12-04",
    "ultimo_valor": 3.75,
-   "n_observacoes": 3496,
-   "idade_dias": 4
+   "n_observacoes": 3497,
+   "idade_dias": 3
   },
   "us.ganho_hora": {
    "conector": "bls",
@@ -1295,83 +1295,83 @@
   },
   "us.treasury.10a": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 5.08,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 5.01,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.2a": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 4.86,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 4.79,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.30a": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 5.42,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 5.37,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.3m": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 4.34,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 4.37,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.5a": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 4.92,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 4.84,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.implicita_10a": {
    "conector": "derivada",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 2.13,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 2.12,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.inclinacao_10a_2a": {
    "conector": "derivada",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
+   "data_referencia": "2026-12-07",
    "ultimo_valor": 0.22,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "n_observacoes": 3483,
+   "idade_dias": 0
   },
   "us.treasury.real_10a": {
    "conector": "treasury",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-03",
-   "ultimo_valor": 2.95,
-   "n_observacoes": 3481,
-   "idade_dias": 4
+   "data_referencia": "2026-12-07",
+   "ultimo_valor": 2.89,
+   "n_observacoes": 3483,
+   "idade_dias": 0
   }
  }
 }
