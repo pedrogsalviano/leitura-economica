@@ -27,7 +27,9 @@ const vivos = new Set();    // funções de redesenho dos gráficos que estão n
 const jaDesenhados = new Set(); // gráficos cuja linha já foi desenhada pela caneta (não repete)
 const DURACAO = 1600;
 const semMovimento = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { memoCores = {}; vivos.forEach((f) => f()); });
+const trocouTema = () => { memoCores = {}; vivos.forEach((f) => f()); };
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", trocouTema);
+document.addEventListener("temamudou", trocouTema);
 /** Quanto da linha a caneta já desenhou (0 a 1). */
 function progresso(cfg) {
   if (cfg.inicio === undefined) return 0;

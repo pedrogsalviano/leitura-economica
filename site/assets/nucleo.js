@@ -26,6 +26,32 @@ export function definirIdioma(idioma) {
 export const tx = (pt, en) => (estado.idioma === "pt" ? pt : en);
 const loc = () => (estado.idioma === "pt" ? "pt-BR" : "en-US");
 
+// ---------------------------------------------------------------- tema claro / escuro
+// Sem escolha do visitante, o site segue o aparelho. O botão grava a escolha (o <head> a aplica antes do CSS).
+export const temaAtual = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+export function ligarTema() {
+  const b = document.getElementById("b-tema");
+  if (!b) return;
+  const pintar = () => {
+    const escuro = temaAtual() === "dark";
+    Object.assign(b.dataset, { pt: escuro ? "Claro" : "Escuro", en: escuro ? "Light" : "Dark",
+      ariaPt: escuro ? "Mudar para o tema claro" : "Mudar para o tema escuro", ariaEn: escuro ? "Switch to light theme" : "Switch to dark theme" });
+    b.textContent = tx(b.dataset.pt, b.dataset.en);
+    b.setAttribute("aria-label", tx(b.dataset.ariaPt, b.dataset.ariaEn));
+    const forcado = document.documentElement.dataset.theme;
+    if (forcado) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.content = forcado === "dark" ? "#0d1645" : "#ffffff"; });
+  };
+  b.addEventListener("click", () => {
+    const novo = temaAtual() === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = novo;
+    try { localStorage.setItem("le-tema", novo); } catch (e) { /* sem armazenamento */ }
+    pintar();
+    document.dispatchEvent(new Event("temamudou")); // os gráficos releem as cores
+  });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", pintar);
+  pintar();
+}
+
 // ---------------------------------------------------------------- formatação
 export function num(v, casas = 1) {
   if (v === null || v === undefined || Number.isNaN(v)) return "–";

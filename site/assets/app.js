@@ -1,7 +1,7 @@
 // Partida do site: carrega latest.json primeiro, desenha a faixa e só busca o resto quando a
 // seção se aproxima da tela. A troca de idioma redesenha o que já foi aberto. Não há botão de atualizar:
 // os dados mudam uma vez por dia, e recarregar a página já busca os arquivos mais recentes.
-import { definirIdioma, descobrirBase, estado, idiomaInicial, ler, quando, tx } from "./nucleo.js";
+import { definirIdioma, descobrirBase, estado, idiomaInicial, ler, ligarTema, quando, tx } from "./nucleo.js";
 import { ligarGraficos } from "./graficos.js";
 import * as secoes from "./secoes.js";
 import { tracos } from "./traco.js";
@@ -84,6 +84,7 @@ window.rbAbrirTudo = () => Promise.all(ORDEM.filter((id) => !abertas.has(id)).ma
 (async function iniciar() {
   definirIdioma(idiomaInicial());
   ligarCabecalho();
+  ligarTema();
   tracos();
   try {
     await descobrirBase();
