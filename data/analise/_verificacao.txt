@@ -6,7 +6,7 @@ OK    pre_10a x Anbima (2026-12-07) | nosso 14.726 x Anbima 14.685
 OK    real_10a x Anbima (2026-12-07) | nosso 7.457 x Anbima 7.415
 OK    implicita_10a x Anbima (2026-12-07) | nosso 6.765 x Anbima 6.768
 OK    pre_5a x Anbima (2026-12-07) | nosso 14.563 x Anbima 14.491
-OK    Copom R8/2026: método de um contrato (DI1F27) | simples 1.3 p.b. x publicado 0.8 p.b.
+OK    Copom R8/2026: método de um contrato (DI1F27) | simples 1.4 p.b. x publicado 1.5 p.b.
 OK    Taylor BR (média histórica, hiato HP) refeita | refeita 11.204 x publicada 11.2038
 OK    decomposição da dívida fecha | soma 5.410 x variação 5.410
 OK    DBGG da análise = SGS 13762 | último valor da série oficial
