@@ -74,28 +74,29 @@ economista de banco central.
 - Relatório e pendências: docs/07-relatorio-fase4.md.
 
 ## Operação (Fase 5)
-- Site: https://pedrogsalviano.github.io/leitura-economica/ (painel, sobre.html, status/). Repositório público
+- Site: https://leituraeconomica.com/ (domínio próprio no GitHub Pages; painel, gente.html, sobre.html, status/). Repositório público
   pedrogsalviano/leitura-economica. GitHub CLI em "C:\Program Files\GitHub CLI\gh.exe" (fora do PATH).
 - Workflows: coleta.yml (diária, também publica), monitor.yml (prazos, sem coletar; falha e abre issue),
   publicar.yml (republica o site quando site/ muda, sem coletar), testes.yml.
 - Ações do Pages fixadas em upload-pages-artifact@v3 e deploy-pages@v4: as v5 falharam no deploy.
+  Em 08/12/2026 o deploy falhou uma vez com "No artifacts named github-pages" e passou ao rodar de novo
+  (`gh run rerun <id>`): é falha passageira, não mexer no workflow por causa dela.
 - Não enviar ao GitHub um data/ gerado localmente (falta a chave do FRED); deixar a coleta do GitHub gravar.
 - A regra de "dado defasado" existe em site/assets/nucleo.js e em pipeline/monitor.py: mudar as duas juntas.
 - Manutenção e "série nova em 5 passos": docs/09-manutencao.md. Pendências e riscos: docs/08-relatorio-final.md.
 
 
-## Página Gente (em construção; decisões do Pedro, 08/12/2026)
+## Página Gente (no ar desde 08/12/2026; decisões do Pedro)
 - Página separada (`site/gente.html`, botão "Gente" no topo, também no celular): sociodemografia do Brasil em
   narrativa por rolagem sobre um globo. Plano, pesquisa e decisões: docs/10-fase0-sociodemografia.md.
-  Dados (Fase 1, pronta só localmente): docs/11-gente-fase1-dados.md. Nada publicado ainda.
+  Dados: docs/11-gente-fase1-dados.md. Publicada em https://leituraeconomica.com/gente.html.
 - 12 seções: população, sexo, idade, cor ou raça, urbano x rural, trabalho, setor, renda, escolaridade,
   internet, religião, cidades. Sem união conjugal. "Onde você está" fica para depois.
 - Desenho na escala do Censo 2022; 200 mil habitantes por pessoa desenhada (definitivo; constante `UNIDADE` em
   pipeline/gente.py). Cidades menores que a unidade entram somadas por região intermediária, como boneco
   menor e em tinta fina. Nas cidades a vista é aérea e as torres sobem na vertical da tela (altura comparável).
 - Página completa local (Fases 3 e 4): site/gente.html + assets/gente.js e gente.css, 12 seções. Relatórios:
-  docs/12 a docs/14. Conferida (627 de 627, com a tela). Falta só publicar (Fase 5; pendências em
-  docs/14-gente-fase4-conferencia.md §5).
+  docs/12 a docs/14. Conferida (627 de 627, com a tela) e publicada. Falta ver num celular de verdade.
 - Conferir a tela: servidor local no ar, abrir gente.html?lang=pt, no console
   `await fetch("/__tela", {method: "POST", body: JSON.stringify([rbTelaGente()])})` e rodar
   `.venv\Scripts\python tests\verify_gente.py --tela .cache\tela.json`.
