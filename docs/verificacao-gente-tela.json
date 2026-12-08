@@ -1,0 +1,729 @@
+[
+{
+"idioma": "pt",
+"itens": [
+{
+"id": "populacao.base",
+"valor": "203080756",
+"texto": "203,1"
+},
+{
+"id": "populacao.base",
+"valor": "203080756",
+"texto": "203.080.756"
+},
+{
+"id": "populacao.estimativa",
+"valor": "214211951",
+"texto": "214,2"
+},
+{
+"id": "sexo.mulheres",
+"valor": "104548325",
+"texto": "104,5"
+},
+{
+"id": "sexo.homens",
+"valor": "98532431",
+"texto": "98,5"
+},
+{
+"id": "idade.0_14",
+"valor": "40129261",
+"texto": "40,1"
+},
+{
+"id": "idade.15_64",
+"valor": "140782394",
+"texto": "140,8"
+},
+{
+"id": "idade.65_mais",
+"valor": "22169101",
+"texto": "22,2"
+},
+{
+"id": "cor.parda",
+"valor": "92083286",
+"texto": "92,1"
+},
+{
+"id": "cor.branca",
+"valor": "88252121",
+"texto": "88,3"
+},
+{
+"id": "cor.preta",
+"valor": "20656458",
+"texto": "20,7"
+},
+{
+"id": "cor.indigena",
+"valor": "1227642",
+"texto": "1,2"
+},
+{
+"id": "cor.amarela",
+"valor": "850130",
+"texto": "0,9"
+},
+{
+"id": "cor.sem_declaracao",
+"valor": "11119",
+"texto": "11"
+},
+{
+"id": "situacao.urbana",
+"valor": "177508417",
+"texto": "177,5"
+},
+{
+"id": "situacao.rural",
+"valor": "25572339",
+"texto": "25,6"
+},
+{
+"id": "trabalho.ocupados",
+"valor": "103638",
+"texto": "103,6"
+},
+{
+"id": "trabalho.desocupados",
+"valor": "5628",
+"texto": "5,6"
+},
+{
+"id": "trabalho.fora_forca",
+"valor": "66463",
+"texto": "66,5"
+},
+{
+"id": "trabalho.menores_14",
+"valor": "37977",
+"texto": "38,0"
+},
+{
+"id": "trabalho.base",
+"valor": "213706",
+"texto": "213,7"
+},
+{
+"id": "setor.base",
+"valor": "103638",
+"texto": "103,6"
+},
+{
+"id": "setor.informalidade",
+"valor": "37.5",
+"texto": "37,5"
+},
+{
+"id": "setor.servicos",
+"valor": "74811",
+"texto": "74,8"
+},
+{
+"id": "setor.industria",
+"valor": "20822",
+"texto": "20,8"
+},
+{
+"id": "setor.agro",
+"valor": "7964",
+"texto": "8,0"
+},
+{
+"id": "setor.mal_definidas",
+"valor": "40",
+"texto": "40"
+},
+{
+"id": "setor.desocupados",
+"valor": "5628",
+"texto": "5,6"
+},
+{
+"id": "setor.fora_forca",
+"valor": "66463",
+"texto": "66,5"
+},
+{
+"id": "setor.menores_14",
+"valor": "37977",
+"texto": "38,0"
+},
+{
+"id": "renda.P10",
+"valor": "451",
+"texto": "R$ 451"
+},
+{
+"id": "renda.P10",
+"valor": "451",
+"texto": "R$ 451"
+},
+{
+"id": "renda.P50",
+"valor": "1490",
+"texto": "R$ 1.490"
+},
+{
+"id": "renda.P50",
+"valor": "1490",
+"texto": "R$ 1.490"
+},
+{
+"id": "renda.P90",
+"valor": "4609",
+"texto": "R$ 4.609"
+},
+{
+"id": "renda.P90",
+"valor": "4609",
+"texto": "R$ 4.609"
+},
+{
+"id": "renda.P99",
+"valor": "15214",
+"texto": "R$ 15.214"
+},
+{
+"id": "renda.P99",
+"valor": "15214",
+"texto": "R$ 15.214"
+},
+{
+"id": "escolaridade.base",
+"valor": "133108020",
+"texto": "133,1"
+},
+{
+"id": "escolaridade.sem_fundamental",
+"valor": "46912823",
+"texto": "46,9"
+},
+{
+"id": "escolaridade.fundamental",
+"valor": "18666167",
+"texto": "18,7"
+},
+{
+"id": "escolaridade.medio",
+"valor": "43044784",
+"texto": "43,0"
+},
+{
+"id": "escolaridade.superior",
+"valor": "24484247",
+"texto": "24,5"
+},
+{
+"id": "escolaridade.menores_25",
+"valor": "69972736",
+"texto": "70,0"
+},
+{
+"id": "internet.base",
+"valor": "186432",
+"texto": "186,4"
+},
+{
+"id": "internet.usaram",
+"valor": "168736",
+"texto": "168,7"
+},
+{
+"id": "internet.nao_usaram",
+"valor": "17697",
+"texto": "17,7"
+},
+{
+"id": "internet.menores_10",
+"valor": "26885",
+"texto": "26,9"
+},
+{
+"id": "religiao.catolica",
+"valor": "100216153",
+"texto": "100,2"
+},
+{
+"id": "religiao.evangelicas",
+"valor": "47418024",
+"texto": "47,4"
+},
+{
+"id": "religiao.sem_religiao",
+"valor": "16385342",
+"texto": "16,4"
+},
+{
+"id": "religiao.outras",
+"valor": "7079101",
+"texto": "7,1"
+},
+{
+"id": "religiao.espirita",
+"valor": "3257455",
+"texto": "3,3"
+},
+{
+"id": "religiao.umbanda_candomble",
+"valor": "1849824",
+"texto": "1,8"
+},
+{
+"id": "religiao.demais",
+"valor": "394252",
+"texto": "0,4"
+},
+{
+"id": "religiao.menores_10",
+"valor": "26480606",
+"texto": "26,5"
+},
+{
+"id": "cidades.São Paulo",
+"valor": "11451999",
+"texto": "11.451.999"
+},
+{
+"id": "cidades.Rio de Janeiro",
+"valor": "6211223",
+"texto": "6.211.223"
+},
+{
+"id": "cidades.Brasília",
+"valor": "2817381",
+"texto": "2.817.381"
+},
+{
+"id": "cidades.Fortaleza",
+"valor": "2428708",
+"texto": "2.428.708"
+},
+{
+"id": "cidades.Salvador",
+"valor": "2417678",
+"texto": "2.417.678"
+},
+{
+"id": "cidades.Belo Horizonte",
+"valor": "2315560",
+"texto": "2.315.560"
+},
+{
+"id": "sexo.mulheres",
+"valor": "104548325",
+"texto": "104,5"
+},
+{
+"id": "sexo.homens",
+"valor": "98532431",
+"texto": "98,5"
+},
+{
+"id": "idade.0_14",
+"valor": "40129261",
+"texto": "40,1"
+},
+{
+"id": "idade.15_64",
+"valor": "140782394",
+"texto": "140,8"
+},
+{
+"id": "idade.65_mais",
+"valor": "22169101",
+"texto": "22,2"
+},
+{
+"id": "cor.parda",
+"valor": "92083286",
+"texto": "92,1"
+},
+{
+"id": "cor.branca",
+"valor": "88252121",
+"texto": "88,3"
+},
+{
+"id": "cor.preta",
+"valor": "20656458",
+"texto": "20,7"
+},
+{
+"id": "cor.indigena",
+"valor": "1227642",
+"texto": "1,2"
+},
+{
+"id": "cor.amarela",
+"valor": "850130",
+"texto": "0,9"
+},
+{
+"id": "cor.sem_declaracao",
+"valor": "11119",
+"texto": "11"
+},
+{
+"id": "situacao.urbana",
+"valor": "177508417",
+"texto": "177,5"
+},
+{
+"id": "situacao.rural",
+"valor": "25572339",
+"texto": "25,6"
+},
+{
+"id": "trabalho.ocupados",
+"valor": "103638",
+"texto": "103,6"
+},
+{
+"id": "trabalho.desocupados",
+"valor": "5628",
+"texto": "5,6"
+},
+{
+"id": "trabalho.fora_forca",
+"valor": "66463",
+"texto": "66,5"
+},
+{
+"id": "trabalho.menores_14",
+"valor": "37977",
+"texto": "38,0"
+},
+{
+"id": "setor.servicos",
+"valor": "74811",
+"texto": "74,8"
+},
+{
+"id": "setor.industria",
+"valor": "20822",
+"texto": "20,8"
+},
+{
+"id": "setor.agro",
+"valor": "7964",
+"texto": "8,0"
+},
+{
+"id": "setor.mal_definidas",
+"valor": "40",
+"texto": "40"
+},
+{
+"id": "setor.desocupados",
+"valor": "5628",
+"texto": "5,6"
+},
+{
+"id": "setor.fora_forca",
+"valor": "66463",
+"texto": "66,5"
+},
+{
+"id": "setor.menores_14",
+"valor": "37977",
+"texto": "38,0"
+},
+{
+"id": "renda.P10",
+"valor": "451",
+"texto": "R$ 451"
+},
+{
+"id": "renda.P10",
+"valor": "451",
+"texto": "R$ 451"
+},
+{
+"id": "renda.P50",
+"valor": "1490",
+"texto": "R$ 1.490"
+},
+{
+"id": "renda.P50",
+"valor": "1490",
+"texto": "R$ 1.490"
+},
+{
+"id": "renda.P90",
+"valor": "4609",
+"texto": "R$ 4.609"
+},
+{
+"id": "renda.P90",
+"valor": "4609",
+"texto": "R$ 4.609"
+},
+{
+"id": "renda.P99",
+"valor": "15214",
+"texto": "R$ 15.214"
+},
+{
+"id": "renda.P99",
+"valor": "15214",
+"texto": "R$ 15.214"
+},
+{
+"id": "escolaridade.sem_fundamental",
+"valor": "46912823",
+"texto": "46,9"
+},
+{
+"id": "escolaridade.fundamental",
+"valor": "18666167",
+"texto": "18,7"
+},
+{
+"id": "escolaridade.medio",
+"valor": "43044784",
+"texto": "43,0"
+},
+{
+"id": "escolaridade.superior",
+"valor": "24484247",
+"texto": "24,5"
+},
+{
+"id": "escolaridade.menores_25",
+"valor": "69972736",
+"texto": "70,0"
+},
+{
+"id": "internet.usaram",
+"valor": "168736",
+"texto": "168,7"
+},
+{
+"id": "internet.nao_usaram",
+"valor": "17697",
+"texto": "17,7"
+},
+{
+"id": "internet.menores_10",
+"valor": "26885",
+"texto": "26,9"
+},
+{
+"id": "religiao.catolica",
+"valor": "100216153",
+"texto": "100,2"
+},
+{
+"id": "religiao.evangelicas",
+"valor": "47418024",
+"texto": "47,4"
+},
+{
+"id": "religiao.sem_religiao",
+"valor": "16385342",
+"texto": "16,4"
+},
+{
+"id": "religiao.outras",
+"valor": "7079101",
+"texto": "7,1"
+},
+{
+"id": "religiao.espirita",
+"valor": "3257455",
+"texto": "3,3"
+},
+{
+"id": "religiao.umbanda_candomble",
+"valor": "1849824",
+"texto": "1,8"
+},
+{
+"id": "religiao.demais",
+"valor": "394252",
+"texto": "0,4"
+},
+{
+"id": "religiao.menores_10",
+"valor": "26480606",
+"texto": "26,5"
+},
+{
+"id": "cidades.São Paulo",
+"valor": "11451999",
+"texto": "11.451.999"
+},
+{
+"id": "cidades.Rio de Janeiro",
+"valor": "6211223",
+"texto": "6.211.223"
+},
+{
+"id": "cidades.Brasília",
+"valor": "2817381",
+"texto": "2.817.381"
+},
+{
+"id": "cidades.Fortaleza",
+"valor": "2428708",
+"texto": "2.428.708"
+},
+{
+"id": "cidades.Salvador",
+"valor": "2417678",
+"texto": "2.417.678"
+},
+{
+"id": "cidades.Belo Horizonte",
+"valor": "2315560",
+"texto": "2.315.560"
+},
+{
+"id": "cidades.Manaus",
+"valor": "2063689",
+"texto": "2.063.689"
+},
+{
+"id": "cidades.Curitiba",
+"valor": "1773718",
+"texto": "1.773.718"
+},
+{
+"id": "cidades.Recife",
+"valor": "1488920",
+"texto": "1.488.920"
+},
+{
+"id": "cidades.Goiânia",
+"valor": "1437366",
+"texto": "1.437.366"
+},
+{
+"id": "cidades.Porto Alegre",
+"valor": "1332845",
+"texto": "1.332.845"
+},
+{
+"id": "cidades.Belém",
+"valor": "1303403",
+"texto": "1.303.403"
+},
+{
+"id": "cidades.Guarulhos",
+"valor": "1291771",
+"texto": "1.291.771"
+},
+{
+"id": "cidades.Campinas",
+"valor": "1139047",
+"texto": "1.139.047"
+},
+{
+"id": "cidades.São Luís",
+"valor": "1037775",
+"texto": "1.037.775"
+},
+{
+"id": "cidades.Maceió",
+"valor": "957916",
+"texto": "957.916"
+},
+{
+"id": "cidades.Campo Grande",
+"valor": "898100",
+"texto": "898.100"
+},
+{
+"id": "cidades.São Gonçalo",
+"valor": "896744",
+"texto": "896.744"
+},
+{
+"id": "cidades.Teresina",
+"valor": "866300",
+"texto": "866.300"
+},
+{
+"id": "cidades.João Pessoa",
+"valor": "833932",
+"texto": "833.932"
+},
+{
+"id": "cidades.São Bernardo do Campo",
+"valor": "810729",
+"texto": "810.729"
+},
+{
+"id": "cidades.Duque de Caxias",
+"valor": "808161",
+"texto": "808.161"
+}
+],
+"titulos": [
+{
+"passo": "populacao",
+"h2": "Somos 203,1 milhões. Aqui, cada pessoa desenhada vale 200 mil",
+"texto": "O Censo de 2022 contou 203.080.756 moradores. No desenho são 1.015 pessoas. A estimativa do IBGE para 2026 é de 214,2 milhões, mas esta página usa a contagem do Censo."
+},
+{
+"passo": "sexo",
+"h2": "Há 6,0 milhões de mulheres a mais que homens",
+"texto": "A posição no mapa aqui é só arrumação: não diz onde as pessoas moram. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "idade",
+"h2": "Para cada 100 pessoas em idade de trabalhar há 44 crianças e idosos",
+"texto": "Em 2022, 19,8% tinham até 14 anos e 10,9% tinham 65 ou mais. É essa proporção que pesa na previdência e nas contas públicas. As crianças aparecem desenhadas menores. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "cor",
+"h2": "Pardos e pretos somam 55,5% da população",
+"texto": "A cor ou raça é a que cada pessoa declara ao Censo. Os nomes dos grupos são os do IBGE. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "situacao",
+"h2": "87,4% vivem em área urbana",
+"texto": "No campo vivem 25,6 milhões de pessoas. Área urbana é a classificação do IBGE para o lugar do domicílio, e inclui cidades pequenas. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "trabalho",
+"h2": "48,5% da população está trabalhando",
+"texto": "Ter idade para trabalhar não é o mesmo que trabalhar. Além dos ocupados há quem procura trabalho, quem está fora da força de trabalho (estudantes, aposentados, quem cuida da casa) e as crianças com menos de 14 anos. Clique num grupo para destacá-lo no mapa. A pesquisa estima 213,7 milhões de pessoas. O desenho mantém as 1.015 pessoas do Censo e as reparte na proporção da pesquisa."
+},
+{
+"passo": "setor",
+"h2": "72,2% de quem trabalha está no comércio e nos serviços",
+"texto": "Esta conta é só sobre quem trabalha: 103,6 milhões. Os demais saem do mapa e ficam ao lado, apagados. Entre os ocupados, 37,5% estão na informalidade. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "renda",
+"h2": "Metade dos brasileiros vive com até R$ 1.490 por mês por pessoa",
+"texto": "A renda aqui é a de todos os moradores da casa somada e dividida pelo número de moradores. As pessoas estão em fila, da menor para a maior renda: quanto mais escuro, maior a renda. O risco vermelho marca a metade. Os 10% de cima começam em R$ 4.609, e o 1% do topo, em R$ 15.214. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "escolaridade",
+"h2": "35,2% dos adultos não completaram o ensino fundamental",
+"texto": "A conta é sobre quem tem 25 anos ou mais (133,1 milhões), idade em que a maioria já terminou de estudar. 18,4% têm curso superior completo. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "internet",
+"h2": "90,5% usaram a internet nos últimos três meses",
+"texto": "A pesquisa pergunta a quem tem 10 anos ou mais (186,4 milhões). Ficaram de fora da rede 17,7 milhões de pessoas. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "religiao",
+"h2": "Católicos e evangélicos somam 83,6% de quem tem 10 anos ou mais",
+"texto": "A religião é a que cada pessoa declara ao Censo, e a pergunta vale para quem tem 10 anos ou mais. 9,3% disseram não ter religião. Clique num grupo para destacá-lo no mapa."
+},
+{
+"passo": "cidades",
+"h2": "54,1% dos brasileiros moram em municípios com menos de 200 mil habitantes",
+"texto": "Cada torre é um dos 152 municípios com 200 mil habitantes ou mais, e a altura é a população. As pessoas menores, em tinta fina, são as cidades pequenas de cada região, somadas. Arraste para girar em volta do país e aproxime para ver o nome dos 22 municípios com mais de 800 mil habitantes."
+}
+]
+}
+]

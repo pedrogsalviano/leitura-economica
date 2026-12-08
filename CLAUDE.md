@@ -60,7 +60,7 @@ economista de banco central.
 - Pacote /analise: um módulo por método, saídas em data/analise/<nome>.json (todas com "rio_brembo_original").
   Notas metodológicas em docs/metodologia/01..09; relatório em docs/06-relatorio-fase3.md.
 - Rodar: `.venv\Scripts\python -m analise.executar` (`--backtest` refaz nowcast e Copom); verificação
-  independente: `.venv\Scripts\python testserify_analise.py` (não pode importar /analise nem /pipeline).
+  independente: `.venv\Scripts\python tests\verify_analise.py` (não pode importar /analise nem /pipeline).
 - Calendário oficial do Copom: preencher analise/config/copom_calendario.json (senão as reuniões além da
   próxima são estimadas e marcadas assim).
 
@@ -84,10 +84,45 @@ economista de banco central.
 - Manutenção e "série nova em 5 passos": docs/09-manutencao.md. Pendências e riscos: docs/08-relatorio-final.md.
 
 
+## Página Gente (em construção; decisões do Pedro, 08/12/2026)
+- Página separada (`site/gente.html`, botão "Gente" no topo, também no celular): sociodemografia do Brasil em
+  narrativa por rolagem sobre um globo. Plano, pesquisa e decisões: docs/10-fase0-sociodemografia.md.
+  Dados (Fase 1, pronta só localmente): docs/11-gente-fase1-dados.md. Nada publicado ainda.
+- 12 seções: população, sexo, idade, cor ou raça, urbano x rural, trabalho, setor, renda, escolaridade,
+  internet, religião, cidades. Sem união conjugal. "Onde você está" fica para depois.
+- Desenho na escala do Censo 2022; 200 mil habitantes por pessoa desenhada (definitivo; constante `UNIDADE` em
+  pipeline/gente.py). Cidades menores que a unidade entram somadas por região intermediária, como boneco
+  menor e em tinta fina. Nas cidades a vista é aérea e as torres sobem na vertical da tela (altura comparável).
+- Página completa local (Fases 3 e 4): site/gente.html + assets/gente.js e gente.css, 12 seções. Relatórios:
+  docs/12 a docs/14. Conferida (627 de 627, com a tela). Falta só publicar (Fase 5; pendências em
+  docs/14-gente-fase4-conferencia.md §5).
+- Conferir a tela: servidor local no ar, abrir gente.html?lang=pt, no console
+  `await fetch("/__tela", {method: "POST", body: JSON.stringify([rbTelaGente()])})` e rodar
+  `.venv\Scripts\python tests\verify_gente.py --tela .cache\tela.json`.
+- O arrasto gira só na abertura (globo) e nas cidades (órbita). Zoom no ponto: duplo clique, Ctrl + roda, pinça.
+- Mais de 4 grupos: tinta e tinta fina alternadas e rótulo; clicar na legenda destaca o grupo. Renda: cinco
+  faixas do claro ao escuro, com régua de valores nas divisas.
+- **Áreas do site (Pedro, 08/12/2026):** o topo de todas as páginas tem `<nav class="areas">` com Painel e
+  Gente em destaque; novas áreas (ex.: fiscal didático) entram ali. Gente tem menu próprio de temas.
+- **Todo PNG baixado leva "leituraeconomica.com"** (mapa da Gente e gráficos do painel, em graficos.js).
+- Todo percentual é sobre a base declarada do recorte; quem está fora da base continua no desenho, apagado.
+- Exceção à regra de fontes oficiais: o contorno dos continentes vem do Natural Earth (domínio público),
+  só como desenho de fundo. Nenhum número sai de lá. Canvas 2D, sem biblioteca externa.
+- **Coleta única (Pedro, 08/12/2026):** os dados da Gente foram coletados uma vez (08/12/2026) e ficam
+  congelados. Sem coleta diária, sem entrar no `coleta.yml` nem no monitor, sem download recorrente de nada.
+  A página mostra a data de cada dado. Atualizar só quando o Pedro pedir, rodando o comando abaixo à mão.
+- Rodar: `.venv\Scripts\python -m pipeline.gente`; aceite: `.venv\Scripts\python tests\verify_gente.py`
+  (não pode importar /connectors nem /pipeline; confere todos os valores na API servicodados do IBGE).
+
 ## Marca (decisões do Pedro, 07/12/2026)
 - Produto = **Leitura Econômica**. A Rio Brembo é só a empresa e aparece UMA vez no site: no fim do
   sobre.html (seção "Quem faz"), junto com o nome do Pedro. No README, só como autora, no fim.
 - Etiqueta de cálculo próprio: "cálculo proprietário" / "proprietary estimate".
+- **Logo oficial (Pedro, 08/12/2026):** o nome em Newsreader e, abaixo, a linha de caneta com o laço perto do
+  fim, saindo pela direita. A linha fica afastada do nome para o laço não tocar no "m" (21 px abaixo da base
+  com letra de 24 px). Nos PNG, "leituraeconomica.com" centrado sob o nome. No topo do site, nome e linha,
+  sem o endereço (`.marca` + `svg.marca-linha`). Ícone da aba: só o laço, sem circunflexo. Não redesenhar o
+  laço como letra: as tentativas estão em docs/esbocos/14-logo.html e foram descartadas.
 - Repositório e site renomeados para `leitura-economica`. Sem redirecionamento do endereço antigo.
 - Nomes internos que NÃO mudam (quebrariam verificação ou histórico): campo `rio_brembo_original` dos JSON
   de análise, `window.rbTela` / `rbAbrirTudo`, chave `rb-idioma`, User-Agent dos conectores e do

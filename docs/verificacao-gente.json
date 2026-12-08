@@ -1,0 +1,4891 @@
+{
+ "verificado_em": "2026-12-08T10:55:30+00:00",
+ "fonte_da_conferencia": "https://servicodados.ibge.gov.br/api/v3/agregados",
+ "conferencias": 627,
+ "falhas": 0,
+ "avisos": [],
+ "itens": [
+  {
+   "onde": "recortes",
+   "o_que": "populacao_desenho",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "recortes",
+   "o_que": "n_pessoas",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "base",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "todos / parte 1",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "todos / soma das partes",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "grupos somam a base",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "todos / percentual sobre a base",
+   "publicado": 100.0,
+   "esperado": 100.0,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "todos / pessoas desenhadas",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "populacao",
+   "o_que": "apoio estimativa",
+   "publicado": 214211951,
+   "esperado": 214211951.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "base",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "mulheres / parte 1",
+   "publicado": 104548325,
+   "esperado": 104548325.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "mulheres / soma das partes",
+   "publicado": 104548325,
+   "esperado": 104548325.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "homens / parte 1",
+   "publicado": 98532431,
+   "esperado": 98532431.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "homens / soma das partes",
+   "publicado": 98532431,
+   "esperado": 98532431.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "grupos somam a base",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "mulheres / percentual sobre a base",
+   "publicado": 51.48,
+   "esperado": 51.48,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "homens / percentual sobre a base",
+   "publicado": 48.52,
+   "esperado": 48.52,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "mulheres / pessoas desenhadas",
+   "publicado": 523,
+   "esperado": 523,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "homens / pessoas desenhadas",
+   "publicado": 492,
+   "esperado": 492,
+   "ok": true
+  },
+  {
+   "onde": "sexo",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "base",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / parte 1",
+   "publicado": 12704860,
+   "esperado": 12704860.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / parte 2",
+   "publicado": 13749440,
+   "esperado": 13749440.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / parte 3",
+   "publicado": 13674961,
+   "esperado": 13674961.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / soma das partes",
+   "publicado": 40129261,
+   "esperado": 40129261.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 1",
+   "publicado": 14375942,
+   "esperado": 14375942.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 2",
+   "publicado": 15466463,
+   "esperado": 15466463.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 3",
+   "publicado": 15469723,
+   "esperado": 15469723.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 4",
+   "publicado": 15473117,
+   "esperado": 15473117.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 5",
+   "publicado": 16172791,
+   "esperado": 16172791.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 6",
+   "publicado": 16072170,
+   "esperado": 16072170.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 7",
+   "publicado": 13640112,
+   "esperado": 13640112.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 8",
+   "publicado": 12598581,
+   "esperado": 12598581.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 9",
+   "publicado": 11569106,
+   "esperado": 11569106.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / parte 10",
+   "publicado": 9944389,
+   "esperado": 9944389.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / soma das partes",
+   "publicado": 140782394,
+   "esperado": 140782394.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 1",
+   "publicado": 7876232,
+   "esperado": 7876232.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 2",
+   "publicado": 5858536,
+   "esperado": 5858536.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 3",
+   "publicado": 3847379,
+   "esperado": 3847379.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 4",
+   "publicado": 2475030,
+   "esperado": 2475030.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 5",
+   "publicado": 1329203,
+   "esperado": 1329203.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 6",
+   "publicado": 579729,
+   "esperado": 579729.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 7",
+   "publicado": 165178,
+   "esperado": 165178.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / parte 8",
+   "publicado": 37814,
+   "esperado": 37814.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / soma das partes",
+   "publicado": 22169101,
+   "esperado": 22169101.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "grupos somam a base",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / percentual sobre a base",
+   "publicado": 19.76,
+   "esperado": 19.76,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / percentual sobre a base",
+   "publicado": 69.32,
+   "esperado": 69.32,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / percentual sobre a base",
+   "publicado": 10.92,
+   "esperado": 10.92,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "0_14 / pessoas desenhadas",
+   "publicado": 200,
+   "esperado": 200,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "15_64 / pessoas desenhadas",
+   "publicado": 704,
+   "esperado": 704,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "65_mais / pessoas desenhadas",
+   "publicado": 111,
+   "esperado": 111,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "apoio razao_dependencia",
+   "publicado": 44.3,
+   "esperado": 44.3,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 0+",
+   "publicado": 12704860,
+   "esperado": 12704860.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 5+",
+   "publicado": 13749440,
+   "esperado": 13749440.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 10+",
+   "publicado": 13674961,
+   "esperado": 13674961.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 15+",
+   "publicado": 14375942,
+   "esperado": 14375942.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 20+",
+   "publicado": 15466463,
+   "esperado": 15466463.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 25+",
+   "publicado": 15469723,
+   "esperado": 15469723.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 30+",
+   "publicado": 15473117,
+   "esperado": 15473117.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 35+",
+   "publicado": 16172791,
+   "esperado": 16172791.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 40+",
+   "publicado": 16072170,
+   "esperado": 16072170.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 45+",
+   "publicado": 13640112,
+   "esperado": 13640112.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 50+",
+   "publicado": 12598581,
+   "esperado": 12598581.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 55+",
+   "publicado": 11569106,
+   "esperado": 11569106.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 60+",
+   "publicado": 9944389,
+   "esperado": 9944389.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 65+",
+   "publicado": 7876232,
+   "esperado": 7876232.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 70+",
+   "publicado": 5858536,
+   "esperado": 5858536.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 75+",
+   "publicado": 3847379,
+   "esperado": 3847379.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 80+",
+   "publicado": 2475030,
+   "esperado": 2475030.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 85+",
+   "publicado": 1329203,
+   "esperado": 1329203.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 90+",
+   "publicado": 579729,
+   "esperado": 579729.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 95+",
+   "publicado": 165178,
+   "esperado": 165178.0,
+   "ok": true
+  },
+  {
+   "onde": "idade",
+   "o_que": "faixa de idade 100+",
+   "publicado": 37814,
+   "esperado": 37814.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "base",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "parda / parte 1",
+   "publicado": 92083286,
+   "esperado": 92083286.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "parda / soma das partes",
+   "publicado": 92083286,
+   "esperado": 92083286.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "branca / parte 1",
+   "publicado": 88252121,
+   "esperado": 88252121.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "branca / soma das partes",
+   "publicado": 88252121,
+   "esperado": 88252121.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "preta / parte 1",
+   "publicado": 20656458,
+   "esperado": 20656458.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "preta / soma das partes",
+   "publicado": 20656458,
+   "esperado": 20656458.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "indigena / parte 1",
+   "publicado": 1227642,
+   "esperado": 1227642.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "indigena / soma das partes",
+   "publicado": 1227642,
+   "esperado": 1227642.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "amarela / parte 1",
+   "publicado": 850130,
+   "esperado": 850130.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "amarela / soma das partes",
+   "publicado": 850130,
+   "esperado": 850130.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "sem_declaracao / base menos a soma dos grupos",
+   "publicado": 11119,
+   "esperado": 11119.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "grupos somam a base",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "parda / percentual sobre a base",
+   "publicado": 45.34,
+   "esperado": 45.34,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "branca / percentual sobre a base",
+   "publicado": 43.46,
+   "esperado": 43.46,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "preta / percentual sobre a base",
+   "publicado": 10.17,
+   "esperado": 10.17,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "indigena / percentual sobre a base",
+   "publicado": 0.6,
+   "esperado": 0.6,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "amarela / percentual sobre a base",
+   "publicado": 0.42,
+   "esperado": 0.42,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "sem_declaracao / percentual sobre a base",
+   "publicado": 0.01,
+   "esperado": 0.01,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "parda / pessoas desenhadas",
+   "publicado": 460,
+   "esperado": 460,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "branca / pessoas desenhadas",
+   "publicado": 441,
+   "esperado": 441,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "preta / pessoas desenhadas",
+   "publicado": 103,
+   "esperado": 103,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "indigena / pessoas desenhadas",
+   "publicado": 6,
+   "esperado": 6,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "amarela / pessoas desenhadas",
+   "publicado": 5,
+   "esperado": 5,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "sem_declaracao / pessoas desenhadas",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cor",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "base",
+   "publicado": 203080756,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "urbana / parte 1",
+   "publicado": 177508417,
+   "esperado": 177508417.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "urbana / soma das partes",
+   "publicado": 177508417,
+   "esperado": 177508417.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "rural / parte 1",
+   "publicado": 25572339,
+   "esperado": 25572339.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "rural / soma das partes",
+   "publicado": 25572339,
+   "esperado": 25572339.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "grupos somam a base",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "urbana / percentual sobre a base",
+   "publicado": 87.41,
+   "esperado": 87.41,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "rural / percentual sobre a base",
+   "publicado": 12.59,
+   "esperado": 12.59,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "urbana / pessoas desenhadas",
+   "publicado": 887,
+   "esperado": 887,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "rural / pessoas desenhadas",
+   "publicado": 128,
+   "esperado": 128,
+   "ok": true
+  },
+  {
+   "onde": "situacao",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "base",
+   "publicado": 213706,
+   "esperado": 213706.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "ocupados / parte 1",
+   "publicado": 103638,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "ocupados / soma das partes",
+   "publicado": 103638,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "desocupados / parte 1",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "desocupados / soma das partes",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "fora_forca / parte 1",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "fora_forca / soma das partes",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "menores_14 / parte 1",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "menores_14 / soma das partes",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "grupos somam a base",
+   "publicado": 213706.0,
+   "esperado": 213706.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 0,
+   "esperado": 0.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "ocupados / percentual sobre a base",
+   "publicado": 48.5,
+   "esperado": 48.5,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "desocupados / percentual sobre a base",
+   "publicado": 2.63,
+   "esperado": 2.63,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "fora_forca / percentual sobre a base",
+   "publicado": 31.1,
+   "esperado": 31.1,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "menores_14 / percentual sobre a base",
+   "publicado": 17.77,
+   "esperado": 17.77,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "ocupados / pessoas desenhadas",
+   "publicado": 492,
+   "esperado": 492,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "desocupados / pessoas desenhadas",
+   "publicado": 27,
+   "esperado": 27,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "fora_forca / pessoas desenhadas",
+   "publicado": 316,
+   "esperado": 316,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "menores_14 / pessoas desenhadas",
+   "publicado": 180,
+   "esperado": 180,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "apoio pop_14_mais",
+   "publicado": 175729,
+   "esperado": 175729.0,
+   "ok": true
+  },
+  {
+   "onde": "trabalho",
+   "o_que": "apoio participacao",
+   "publicado": 62.2,
+   "esperado": 62.2,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "base",
+   "publicado": 103638,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 1",
+   "publicado": 19274,
+   "esperado": 19274.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 2",
+   "publicado": 6362,
+   "esperado": 6362.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 3",
+   "publicado": 5516,
+   "esperado": 5516.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 4",
+   "publicado": 13254,
+   "esperado": 13254.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 5",
+   "publicado": 19480,
+   "esperado": 19480.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 6",
+   "publicado": 5467,
+   "esperado": 5467.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / parte 7",
+   "publicado": 5458,
+   "esperado": 5458.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / soma das partes",
+   "publicado": 74811,
+   "esperado": 74811.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "industria / parte 1",
+   "publicado": 13149,
+   "esperado": 13149.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "industria / parte 2",
+   "publicado": 7673,
+   "esperado": 7673.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "industria / soma das partes",
+   "publicado": 20822,
+   "esperado": 20822.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "agro / parte 1",
+   "publicado": 7964,
+   "esperado": 7964.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "agro / soma das partes",
+   "publicado": 7964,
+   "esperado": 7964.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "mal_definidas / parte 1",
+   "publicado": 40,
+   "esperado": 40.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "mal_definidas / soma das partes",
+   "publicado": 40,
+   "esperado": 40.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "desocupados / parte 1",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "desocupados / soma das partes",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "fora_forca / parte 1",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "fora_forca / soma das partes",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "menores_14 / parte 1",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "menores_14 / soma das partes",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "grupos somam a base",
+   "publicado": 103637.0,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "diferenca_arredondamento",
+   "publicado": 1,
+   "esperado": 1.0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / percentual sobre a base",
+   "publicado": 72.18,
+   "esperado": 72.18,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "industria / percentual sobre a base",
+   "publicado": 20.09,
+   "esperado": 20.09,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "agro / percentual sobre a base",
+   "publicado": 7.68,
+   "esperado": 7.68,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "mal_definidas / percentual sobre a base",
+   "publicado": 0.04,
+   "esperado": 0.04,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "servicos / pessoas desenhadas",
+   "publicado": 355,
+   "esperado": 355,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "industria / pessoas desenhadas",
+   "publicado": 99,
+   "esperado": 99,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "agro / pessoas desenhadas",
+   "publicado": 38,
+   "esperado": 38,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "mal_definidas / pessoas desenhadas",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "desocupados / pessoas desenhadas",
+   "publicado": 27,
+   "esperado": 27,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "fora_forca / pessoas desenhadas",
+   "publicado": 316,
+   "esperado": 316,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "menores_14 / pessoas desenhadas",
+   "publicado": 180,
+   "esperado": 180,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "setor",
+   "o_que": "apoio informalidade",
+   "publicado": 37.5,
+   "esperado": 37.5,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "base",
+   "publicado": 103638,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_com_carteira / parte 1",
+   "publicado": 39413,
+   "esperado": 39413.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_com_carteira / soma das partes",
+   "publicado": 39413,
+   "esperado": 39413.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "conta_propria / parte 1",
+   "publicado": 26122,
+   "esperado": 26122.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "conta_propria / soma das partes",
+   "publicado": 26122,
+   "esperado": 26122.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_sem_carteira / parte 1",
+   "publicado": 13737,
+   "esperado": 13737.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_sem_carteira / soma das partes",
+   "publicado": 13737,
+   "esperado": 13737.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "setor_publico / parte 1",
+   "publicado": 13162,
+   "esperado": 13162.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "setor_publico / soma das partes",
+   "publicado": 13162,
+   "esperado": 13162.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "domestico / parte 1",
+   "publicado": 5411,
+   "esperado": 5411.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "domestico / soma das partes",
+   "publicado": 5411,
+   "esperado": 5411.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "empregador / parte 1",
+   "publicado": 4493,
+   "esperado": 4493.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "empregador / soma das partes",
+   "publicado": 4493,
+   "esperado": 4493.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "familiar / parte 1",
+   "publicado": 1301,
+   "esperado": 1301.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "familiar / soma das partes",
+   "publicado": 1301,
+   "esperado": 1301.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "desocupados / parte 1",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "desocupados / soma das partes",
+   "publicado": 5628,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "fora_forca / parte 1",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "fora_forca / soma das partes",
+   "publicado": 66463,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "menores_14 / parte 1",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "menores_14 / soma das partes",
+   "publicado": 37977,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "grupos somam a base",
+   "publicado": 103639.0,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "diferenca_arredondamento",
+   "publicado": -1,
+   "esperado": -1.0,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_com_carteira / percentual sobre a base",
+   "publicado": 38.03,
+   "esperado": 38.03,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "conta_propria / percentual sobre a base",
+   "publicado": 25.21,
+   "esperado": 25.21,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_sem_carteira / percentual sobre a base",
+   "publicado": 13.25,
+   "esperado": 13.25,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "setor_publico / percentual sobre a base",
+   "publicado": 12.7,
+   "esperado": 12.7,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "domestico / percentual sobre a base",
+   "publicado": 5.22,
+   "esperado": 5.22,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "empregador / percentual sobre a base",
+   "publicado": 4.34,
+   "esperado": 4.34,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "familiar / percentual sobre a base",
+   "publicado": 1.26,
+   "esperado": 1.26,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_com_carteira / pessoas desenhadas",
+   "publicado": 187,
+   "esperado": 187,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "conta_propria / pessoas desenhadas",
+   "publicado": 124,
+   "esperado": 124,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "privado_sem_carteira / pessoas desenhadas",
+   "publicado": 65,
+   "esperado": 65,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "setor_publico / pessoas desenhadas",
+   "publicado": 63,
+   "esperado": 63,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "domestico / pessoas desenhadas",
+   "publicado": 26,
+   "esperado": 26,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "empregador / pessoas desenhadas",
+   "publicado": 21,
+   "esperado": 21,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "familiar / pessoas desenhadas",
+   "publicado": 6,
+   "esperado": 6,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "desocupados / pessoas desenhadas",
+   "publicado": 27,
+   "esperado": 27,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "fora_forca / pessoas desenhadas",
+   "publicado": 316,
+   "esperado": 316,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "menores_14 / pessoas desenhadas",
+   "publicado": 180,
+   "esperado": 180,
+   "ok": true
+  },
+  {
+   "onde": "vinculo",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P5",
+   "publicado": 299,
+   "esperado": 299.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P10",
+   "publicado": 451,
+   "esperado": 451.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P20",
+   "publicado": 694,
+   "esperado": 694.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P30",
+   "publicado": 906,
+   "esperado": 906.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P40",
+   "publicado": 1154,
+   "esperado": 1154.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P50",
+   "publicado": 1490,
+   "esperado": 1490.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P60",
+   "publicado": 1697,
+   "esperado": 1697.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P70",
+   "publicado": 2158,
+   "esperado": 2158.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P80",
+   "publicado": 2958,
+   "esperado": 2958.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P90",
+   "publicado": 4609,
+   "esperado": 4609.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P95",
+   "publicado": 6900,
+   "esperado": 6900.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "P99",
+   "publicado": 15214,
+   "esperado": 15214.0,
+   "ok": true
+  },
+  {
+   "onde": "renda",
+   "o_que": "limites em ordem crescente",
+   "publicado": 1,
+   "esperado": 1,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "base",
+   "publicado": 133108020,
+   "esperado": 133108020.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "sem_fundamental / parte 1",
+   "publicado": 46912823,
+   "esperado": 46912823.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "sem_fundamental / soma das partes",
+   "publicado": 46912823,
+   "esperado": 46912823.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "fundamental / parte 1",
+   "publicado": 18666167,
+   "esperado": 18666167.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "fundamental / soma das partes",
+   "publicado": 18666167,
+   "esperado": 18666167.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "medio / parte 1",
+   "publicado": 43044784,
+   "esperado": 43044784.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "medio / soma das partes",
+   "publicado": 43044784,
+   "esperado": 43044784.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "superior / parte 1",
+   "publicado": 24484247,
+   "esperado": 24484247.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "superior / soma das partes",
+   "publicado": 24484247,
+   "esperado": 24484247.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "menores_25 / populacao menos a base",
+   "publicado": 69972736,
+   "esperado": 69972736.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "grupos somam a base",
+   "publicado": 133108021.0,
+   "esperado": 133108020.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "diferenca_arredondamento",
+   "publicado": -1,
+   "esperado": -1.0,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "sem_fundamental / percentual sobre a base",
+   "publicado": 35.24,
+   "esperado": 35.24,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "fundamental / percentual sobre a base",
+   "publicado": 14.02,
+   "esperado": 14.02,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "medio / percentual sobre a base",
+   "publicado": 32.34,
+   "esperado": 32.34,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "superior / percentual sobre a base",
+   "publicado": 18.39,
+   "esperado": 18.39,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "sem_fundamental / pessoas desenhadas",
+   "publicado": 235,
+   "esperado": 235,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "fundamental / pessoas desenhadas",
+   "publicado": 93,
+   "esperado": 93,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "medio / pessoas desenhadas",
+   "publicado": 215,
+   "esperado": 215,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "superior / pessoas desenhadas",
+   "publicado": 122,
+   "esperado": 122,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "menores_25 / pessoas desenhadas",
+   "publicado": 350,
+   "esperado": 350,
+   "ok": true
+  },
+  {
+   "onde": "escolaridade",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "base",
+   "publicado": 186432,
+   "esperado": 186432.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "usaram / parte 1",
+   "publicado": 168736,
+   "esperado": 168736.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "usaram / soma das partes",
+   "publicado": 168736,
+   "esperado": 168736.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "nao_usaram / parte 1",
+   "publicado": 17697,
+   "esperado": 17697.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "nao_usaram / soma das partes",
+   "publicado": 17697,
+   "esperado": 17697.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "menores_10 / parte 1",
+   "publicado": 12631,
+   "esperado": 12631.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "menores_10 / parte 2",
+   "publicado": 14254,
+   "esperado": 14254.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "menores_10 / soma das partes",
+   "publicado": 26885,
+   "esperado": 26885.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "grupos somam a base",
+   "publicado": 186433.0,
+   "esperado": 186432.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "diferenca_arredondamento",
+   "publicado": -1,
+   "esperado": -1.0,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "usaram / percentual sobre a base",
+   "publicado": 90.51,
+   "esperado": 90.51,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "nao_usaram / percentual sobre a base",
+   "publicado": 9.49,
+   "esperado": 9.49,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "usaram / pessoas desenhadas",
+   "publicado": 803,
+   "esperado": 803,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "nao_usaram / pessoas desenhadas",
+   "publicado": 84,
+   "esperado": 84,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "menores_10 / pessoas desenhadas",
+   "publicado": 128,
+   "esperado": 128,
+   "ok": true
+  },
+  {
+   "onde": "internet",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "base",
+   "publicado": 176600150,
+   "esperado": 176600150.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "catolica / parte 1",
+   "publicado": 100216153,
+   "esperado": 100216153.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "catolica / soma das partes",
+   "publicado": 100216153,
+   "esperado": 100216153.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "evangelicas / parte 1",
+   "publicado": 47418024,
+   "esperado": 47418024.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "evangelicas / soma das partes",
+   "publicado": 47418024,
+   "esperado": 47418024.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "sem_religiao / parte 1",
+   "publicado": 16385342,
+   "esperado": 16385342.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "sem_religiao / soma das partes",
+   "publicado": 16385342,
+   "esperado": 16385342.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "outras / parte 1",
+   "publicado": 7079101,
+   "esperado": 7079101.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "outras / soma das partes",
+   "publicado": 7079101,
+   "esperado": 7079101.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "espirita / parte 1",
+   "publicado": 3257455,
+   "esperado": 3257455.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "espirita / soma das partes",
+   "publicado": 3257455,
+   "esperado": 3257455.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "umbanda_candomble / parte 1",
+   "publicado": 1849824,
+   "esperado": 1849824.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "umbanda_candomble / soma das partes",
+   "publicado": 1849824,
+   "esperado": 1849824.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / parte 1",
+   "publicado": 99425,
+   "esperado": 99425.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / parte 2",
+   "publicado": 95355,
+   "esperado": 95355.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / parte 3",
+   "publicado": 199472,
+   "esperado": 199472.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / soma das partes",
+   "publicado": 394252,
+   "esperado": 394252.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "menores_10 / populacao menos a base",
+   "publicado": 26480606,
+   "esperado": 26480606.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "grupos somam a base",
+   "publicado": 176600151.0,
+   "esperado": 176600150.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "diferenca_arredondamento",
+   "publicado": -1,
+   "esperado": -1.0,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "catolica / percentual sobre a base",
+   "publicado": 56.75,
+   "esperado": 56.75,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "evangelicas / percentual sobre a base",
+   "publicado": 26.85,
+   "esperado": 26.85,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "sem_religiao / percentual sobre a base",
+   "publicado": 9.28,
+   "esperado": 9.28,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "outras / percentual sobre a base",
+   "publicado": 4.01,
+   "esperado": 4.01,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "espirita / percentual sobre a base",
+   "publicado": 1.84,
+   "esperado": 1.84,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "umbanda_candomble / percentual sobre a base",
+   "publicado": 1.05,
+   "esperado": 1.05,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / percentual sobre a base",
+   "publicado": 0.22,
+   "esperado": 0.22,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "catolica / pessoas desenhadas",
+   "publicado": 501,
+   "esperado": 501,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "evangelicas / pessoas desenhadas",
+   "publicado": 237,
+   "esperado": 237,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "sem_religiao / pessoas desenhadas",
+   "publicado": 82,
+   "esperado": 82,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "outras / pessoas desenhadas",
+   "publicado": 36,
+   "esperado": 36,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "espirita / pessoas desenhadas",
+   "publicado": 16,
+   "esperado": 16,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "umbanda_candomble / pessoas desenhadas",
+   "publicado": 9,
+   "esperado": 9,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "demais / pessoas desenhadas",
+   "publicado": 2,
+   "esperado": 2,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "menores_10 / pessoas desenhadas",
+   "publicado": 132,
+   "esperado": 132,
+   "ok": true
+  },
+  {
+   "onde": "religiao",
+   "o_que": "pessoas desenhadas somam o total",
+   "publicado": 1015,
+   "esperado": 1015,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "numero de municipios",
+   "publicado": 5570,
+   "esperado": 5570,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "populacao_total",
+   "publicado": 203080756,
+   "esperado": 203080756,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "municipios com 50000 ou mais listados",
+   "publicado": 657,
+   "esperado": 657,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "nenhum municipio listado a mais",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "populacao de cada municipio listado",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "regiao intermediaria de cada municipio listado",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "numero de regioes intermediarias",
+   "publicado": 133,
+   "esperado": 133,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "somas de cada regiao",
+   "publicado": 0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "cidades listadas + interior = pais",
+   "publicado": 203080756,
+   "esperado": 203080756,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de São Paulo (SP), diferenca em graus",
+   "publicado": 0.003,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Rio de Janeiro (RJ), diferenca em graus",
+   "publicado": 0.0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Brasília (DF), diferenca em graus",
+   "publicado": 0.0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Fortaleza (CE), diferenca em graus",
+   "publicado": 0.0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Salvador (BA), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Cosmópolis (SP), diferenca em graus",
+   "publicado": 0.003,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Coronel Fabriciano (MG), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Araranguá (SC), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Alta Floresta (MT), diferenca em graus",
+   "publicado": 0.0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Abreu e Lima (PE), diferenca em graus",
+   "publicado": 0.008,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Taquara (RS), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Vitória da Conquista (BA), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Tauá (CE), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Três Corações (MG), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Boa Viagem (CE), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Iguatu (CE), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de São Gonçalo (RJ), diferenca em graus",
+   "publicado": 0.003,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Castro (PR), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Caldas Novas (GO), diferenca em graus",
+   "publicado": 0.0,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Brejo Santo (CE), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Itupeva (SP), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Trairi (CE), diferenca em graus",
+   "publicado": 0.001,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Iranduba (AM), diferenca em graus",
+   "publicado": 0.003,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Pirapora (MG), diferenca em graus",
+   "publicado": 0.002,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "cidades",
+   "o_que": "posicao de Niterói (RJ), diferenca em graus",
+   "publicado": 0.007,
+   "esperado": 0,
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.base",
+   "o_que": "valor marcado",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.base",
+   "o_que": "texto exibido",
+   "publicado": "203,1",
+   "esperado": [
+    203.1,
+    203081,
+    203080756
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.base",
+   "o_que": "valor marcado",
+   "publicado": 203080756.0,
+   "esperado": 203080756.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.base",
+   "o_que": "texto exibido",
+   "publicado": "203.080.756",
+   "esperado": [
+    203.1,
+    203081,
+    203080756
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.estimativa",
+   "o_que": "valor marcado",
+   "publicado": 214211951.0,
+   "esperado": 214211951.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / populacao.estimativa",
+   "o_que": "texto exibido",
+   "publicado": "214,2",
+   "esperado": [
+    214.2,
+    214212,
+    214211951
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.mulheres",
+   "o_que": "valor marcado",
+   "publicado": 104548325.0,
+   "esperado": 104548325.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.mulheres",
+   "o_que": "texto exibido",
+   "publicado": "104,5",
+   "esperado": [
+    104.5,
+    104548,
+    104548325
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.homens",
+   "o_que": "valor marcado",
+   "publicado": 98532431.0,
+   "esperado": 98532431.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.homens",
+   "o_que": "texto exibido",
+   "publicado": "98,5",
+   "esperado": [
+    98.5,
+    98532,
+    98532431
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.0_14",
+   "o_que": "valor marcado",
+   "publicado": 40129261.0,
+   "esperado": 40129261.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.0_14",
+   "o_que": "texto exibido",
+   "publicado": "40,1",
+   "esperado": [
+    40.1,
+    40129,
+    40129261
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.15_64",
+   "o_que": "valor marcado",
+   "publicado": 140782394.0,
+   "esperado": 140782394.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.15_64",
+   "o_que": "texto exibido",
+   "publicado": "140,8",
+   "esperado": [
+    140.8,
+    140782,
+    140782394
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.65_mais",
+   "o_que": "valor marcado",
+   "publicado": 22169101.0,
+   "esperado": 22169101.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.65_mais",
+   "o_que": "texto exibido",
+   "publicado": "22,2",
+   "esperado": [
+    22.2,
+    22169,
+    22169101
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.parda",
+   "o_que": "valor marcado",
+   "publicado": 92083286.0,
+   "esperado": 92083286.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.parda",
+   "o_que": "texto exibido",
+   "publicado": "92,1",
+   "esperado": [
+    92.1,
+    92083,
+    92083286
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.branca",
+   "o_que": "valor marcado",
+   "publicado": 88252121.0,
+   "esperado": 88252121.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.branca",
+   "o_que": "texto exibido",
+   "publicado": "88,3",
+   "esperado": [
+    88.3,
+    88252,
+    88252121
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.preta",
+   "o_que": "valor marcado",
+   "publicado": 20656458.0,
+   "esperado": 20656458.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.preta",
+   "o_que": "texto exibido",
+   "publicado": "20,7",
+   "esperado": [
+    20.7,
+    20656,
+    20656458
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.indigena",
+   "o_que": "valor marcado",
+   "publicado": 1227642.0,
+   "esperado": 1227642.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.indigena",
+   "o_que": "texto exibido",
+   "publicado": "1,2",
+   "esperado": [
+    1.2,
+    1228,
+    1227642
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.amarela",
+   "o_que": "valor marcado",
+   "publicado": 850130.0,
+   "esperado": 850130.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.amarela",
+   "o_que": "texto exibido",
+   "publicado": "0,9",
+   "esperado": [
+    0.9,
+    850,
+    850130
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.sem_declaracao",
+   "o_que": "valor marcado",
+   "publicado": 11119.0,
+   "esperado": 11119.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.sem_declaracao",
+   "o_que": "texto exibido",
+   "publicado": "11",
+   "esperado": [
+    0.0,
+    11,
+    11119
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.urbana",
+   "o_que": "valor marcado",
+   "publicado": 177508417.0,
+   "esperado": 177508417.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.urbana",
+   "o_que": "texto exibido",
+   "publicado": "177,5",
+   "esperado": [
+    177.5,
+    177508,
+    177508417
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.rural",
+   "o_que": "valor marcado",
+   "publicado": 25572339.0,
+   "esperado": 25572339.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.rural",
+   "o_que": "texto exibido",
+   "publicado": "25,6",
+   "esperado": [
+    25.6,
+    25572,
+    25572339
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.ocupados",
+   "o_que": "valor marcado",
+   "publicado": 103638.0,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.ocupados",
+   "o_que": "texto exibido",
+   "publicado": "103,6",
+   "esperado": [
+    103.6,
+    103638
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.desocupados",
+   "o_que": "valor marcado",
+   "publicado": 5628.0,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.desocupados",
+   "o_que": "texto exibido",
+   "publicado": "5,6",
+   "esperado": [
+    5.6,
+    5628
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.fora_forca",
+   "o_que": "valor marcado",
+   "publicado": 66463.0,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.fora_forca",
+   "o_que": "texto exibido",
+   "publicado": "66,5",
+   "esperado": [
+    66.5,
+    66463
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.menores_14",
+   "o_que": "valor marcado",
+   "publicado": 37977.0,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.menores_14",
+   "o_que": "texto exibido",
+   "publicado": "38,0",
+   "esperado": [
+    38.0,
+    37977
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.base",
+   "o_que": "valor marcado",
+   "publicado": 213706.0,
+   "esperado": 213706.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.base",
+   "o_que": "texto exibido",
+   "publicado": "213,7",
+   "esperado": [
+    213.7,
+    213706
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.base",
+   "o_que": "valor marcado",
+   "publicado": 103638.0,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.base",
+   "o_que": "texto exibido",
+   "publicado": "103,6",
+   "esperado": [
+    103.6,
+    103638
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.informalidade",
+   "o_que": "valor marcado",
+   "publicado": 37.5,
+   "esperado": 37.5,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.informalidade",
+   "o_que": "texto exibido",
+   "publicado": "37,5",
+   "esperado": [
+    0.0,
+    37.5,
+    38
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.servicos",
+   "o_que": "valor marcado",
+   "publicado": 74811.0,
+   "esperado": 74811.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.servicos",
+   "o_que": "texto exibido",
+   "publicado": "74,8",
+   "esperado": [
+    74.8,
+    74811
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.industria",
+   "o_que": "valor marcado",
+   "publicado": 20822.0,
+   "esperado": 20822.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.industria",
+   "o_que": "texto exibido",
+   "publicado": "20,8",
+   "esperado": [
+    20.8,
+    20822
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.agro",
+   "o_que": "valor marcado",
+   "publicado": 7964.0,
+   "esperado": 7964.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.agro",
+   "o_que": "texto exibido",
+   "publicado": "8,0",
+   "esperado": [
+    8.0,
+    7964
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.mal_definidas",
+   "o_que": "valor marcado",
+   "publicado": 40.0,
+   "esperado": 40.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.mal_definidas",
+   "o_que": "texto exibido",
+   "publicado": "40",
+   "esperado": [
+    0.0,
+    40
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.desocupados",
+   "o_que": "valor marcado",
+   "publicado": 5628.0,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.desocupados",
+   "o_que": "texto exibido",
+   "publicado": "5,6",
+   "esperado": [
+    5.6,
+    5628
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.fora_forca",
+   "o_que": "valor marcado",
+   "publicado": 66463.0,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.fora_forca",
+   "o_que": "texto exibido",
+   "publicado": "66,5",
+   "esperado": [
+    66.5,
+    66463
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.menores_14",
+   "o_que": "valor marcado",
+   "publicado": 37977.0,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.menores_14",
+   "o_que": "texto exibido",
+   "publicado": "38,0",
+   "esperado": [
+    38.0,
+    37977
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "valor marcado",
+   "publicado": 451.0,
+   "esperado": 451.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "texto exibido",
+   "publicado": "R$ 451",
+   "esperado": [
+    0.0,
+    451
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "valor marcado",
+   "publicado": 451.0,
+   "esperado": 451.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "texto exibido",
+   "publicado": "R$ 451",
+   "esperado": [
+    0.0,
+    451
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "valor marcado",
+   "publicado": 1490.0,
+   "esperado": 1490.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "texto exibido",
+   "publicado": "R$ 1.490",
+   "esperado": [
+    0.0,
+    1,
+    1490
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "valor marcado",
+   "publicado": 1490.0,
+   "esperado": 1490.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "texto exibido",
+   "publicado": "R$ 1.490",
+   "esperado": [
+    0.0,
+    1,
+    1490
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "valor marcado",
+   "publicado": 4609.0,
+   "esperado": 4609.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "texto exibido",
+   "publicado": "R$ 4.609",
+   "esperado": [
+    0.0,
+    5,
+    4609
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "valor marcado",
+   "publicado": 4609.0,
+   "esperado": 4609.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "texto exibido",
+   "publicado": "R$ 4.609",
+   "esperado": [
+    0.0,
+    5,
+    4609
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "valor marcado",
+   "publicado": 15214.0,
+   "esperado": 15214.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "texto exibido",
+   "publicado": "R$ 15.214",
+   "esperado": [
+    0.0,
+    15,
+    15214
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "valor marcado",
+   "publicado": 15214.0,
+   "esperado": 15214.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "texto exibido",
+   "publicado": "R$ 15.214",
+   "esperado": [
+    0.0,
+    15,
+    15214
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.base",
+   "o_que": "valor marcado",
+   "publicado": 133108020.0,
+   "esperado": 133108020.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.base",
+   "o_que": "texto exibido",
+   "publicado": "133,1",
+   "esperado": [
+    133.1,
+    133108,
+    133108020
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.sem_fundamental",
+   "o_que": "valor marcado",
+   "publicado": 46912823.0,
+   "esperado": 46912823.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.sem_fundamental",
+   "o_que": "texto exibido",
+   "publicado": "46,9",
+   "esperado": [
+    46.9,
+    46913,
+    46912823
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.fundamental",
+   "o_que": "valor marcado",
+   "publicado": 18666167.0,
+   "esperado": 18666167.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.fundamental",
+   "o_que": "texto exibido",
+   "publicado": "18,7",
+   "esperado": [
+    18.7,
+    18666,
+    18666167
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.medio",
+   "o_que": "valor marcado",
+   "publicado": 43044784.0,
+   "esperado": 43044784.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.medio",
+   "o_que": "texto exibido",
+   "publicado": "43,0",
+   "esperado": [
+    43.0,
+    43045,
+    43044784
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.superior",
+   "o_que": "valor marcado",
+   "publicado": 24484247.0,
+   "esperado": 24484247.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.superior",
+   "o_que": "texto exibido",
+   "publicado": "24,5",
+   "esperado": [
+    24.5,
+    24484,
+    24484247
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.menores_25",
+   "o_que": "valor marcado",
+   "publicado": 69972736.0,
+   "esperado": 69972736.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.menores_25",
+   "o_que": "texto exibido",
+   "publicado": "70,0",
+   "esperado": [
+    70.0,
+    69973,
+    69972736
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.base",
+   "o_que": "valor marcado",
+   "publicado": 186432.0,
+   "esperado": 186432.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.base",
+   "o_que": "texto exibido",
+   "publicado": "186,4",
+   "esperado": [
+    186.4,
+    186432
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.usaram",
+   "o_que": "valor marcado",
+   "publicado": 168736.0,
+   "esperado": 168736.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.usaram",
+   "o_que": "texto exibido",
+   "publicado": "168,7",
+   "esperado": [
+    168.7,
+    168736
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.nao_usaram",
+   "o_que": "valor marcado",
+   "publicado": 17697.0,
+   "esperado": 17697.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.nao_usaram",
+   "o_que": "texto exibido",
+   "publicado": "17,7",
+   "esperado": [
+    17.7,
+    17697
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.menores_10",
+   "o_que": "valor marcado",
+   "publicado": 26885.0,
+   "esperado": 26885.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.menores_10",
+   "o_que": "texto exibido",
+   "publicado": "26,9",
+   "esperado": [
+    26.9,
+    26885
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.catolica",
+   "o_que": "valor marcado",
+   "publicado": 100216153.0,
+   "esperado": 100216153.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.catolica",
+   "o_que": "texto exibido",
+   "publicado": "100,2",
+   "esperado": [
+    100.2,
+    100216,
+    100216153
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.evangelicas",
+   "o_que": "valor marcado",
+   "publicado": 47418024.0,
+   "esperado": 47418024.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.evangelicas",
+   "o_que": "texto exibido",
+   "publicado": "47,4",
+   "esperado": [
+    47.4,
+    47418,
+    47418024
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.sem_religiao",
+   "o_que": "valor marcado",
+   "publicado": 16385342.0,
+   "esperado": 16385342.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.sem_religiao",
+   "o_que": "texto exibido",
+   "publicado": "16,4",
+   "esperado": [
+    16.4,
+    16385,
+    16385342
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.outras",
+   "o_que": "valor marcado",
+   "publicado": 7079101.0,
+   "esperado": 7079101.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.outras",
+   "o_que": "texto exibido",
+   "publicado": "7,1",
+   "esperado": [
+    7.1,
+    7079,
+    7079101
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.espirita",
+   "o_que": "valor marcado",
+   "publicado": 3257455.0,
+   "esperado": 3257455.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.espirita",
+   "o_que": "texto exibido",
+   "publicado": "3,3",
+   "esperado": [
+    3.3,
+    3257,
+    3257455
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.umbanda_candomble",
+   "o_que": "valor marcado",
+   "publicado": 1849824.0,
+   "esperado": 1849824.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.umbanda_candomble",
+   "o_que": "texto exibido",
+   "publicado": "1,8",
+   "esperado": [
+    1.8,
+    1850,
+    1849824
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.demais",
+   "o_que": "valor marcado",
+   "publicado": 394252.0,
+   "esperado": 394252.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.demais",
+   "o_que": "texto exibido",
+   "publicado": "0,4",
+   "esperado": [
+    0.4,
+    394,
+    394252
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.menores_10",
+   "o_que": "valor marcado",
+   "publicado": 26480606.0,
+   "esperado": 26480606.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.menores_10",
+   "o_que": "texto exibido",
+   "publicado": "26,5",
+   "esperado": [
+    26.5,
+    26481,
+    26480606
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Paulo",
+   "o_que": "valor marcado",
+   "publicado": 11451999.0,
+   "esperado": 11451999,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Paulo",
+   "o_que": "texto exibido",
+   "publicado": "11.451.999",
+   "esperado": [
+    11.5,
+    11452,
+    11451999
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Rio de Janeiro",
+   "o_que": "valor marcado",
+   "publicado": 6211223.0,
+   "esperado": 6211223,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Rio de Janeiro",
+   "o_que": "texto exibido",
+   "publicado": "6.211.223",
+   "esperado": [
+    6.2,
+    6211,
+    6211223
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Brasília",
+   "o_que": "valor marcado",
+   "publicado": 2817381.0,
+   "esperado": 2817381,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Brasília",
+   "o_que": "texto exibido",
+   "publicado": "2.817.381",
+   "esperado": [
+    2.8,
+    2817,
+    2817381
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Fortaleza",
+   "o_que": "valor marcado",
+   "publicado": 2428708.0,
+   "esperado": 2428708,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Fortaleza",
+   "o_que": "texto exibido",
+   "publicado": "2.428.708",
+   "esperado": [
+    2.4,
+    2429,
+    2428708
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Salvador",
+   "o_que": "valor marcado",
+   "publicado": 2417678.0,
+   "esperado": 2417678,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Salvador",
+   "o_que": "texto exibido",
+   "publicado": "2.417.678",
+   "esperado": [
+    2.4,
+    2418,
+    2417678
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belo Horizonte",
+   "o_que": "valor marcado",
+   "publicado": 2315560.0,
+   "esperado": 2315560,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belo Horizonte",
+   "o_que": "texto exibido",
+   "publicado": "2.315.560",
+   "esperado": [
+    2.3,
+    2316,
+    2315560
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.mulheres",
+   "o_que": "valor marcado",
+   "publicado": 104548325.0,
+   "esperado": 104548325.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.mulheres",
+   "o_que": "texto exibido",
+   "publicado": "104,5",
+   "esperado": [
+    104.5,
+    104548,
+    104548325
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.homens",
+   "o_que": "valor marcado",
+   "publicado": 98532431.0,
+   "esperado": 98532431.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / sexo.homens",
+   "o_que": "texto exibido",
+   "publicado": "98,5",
+   "esperado": [
+    98.5,
+    98532,
+    98532431
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.0_14",
+   "o_que": "valor marcado",
+   "publicado": 40129261.0,
+   "esperado": 40129261.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.0_14",
+   "o_que": "texto exibido",
+   "publicado": "40,1",
+   "esperado": [
+    40.1,
+    40129,
+    40129261
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.15_64",
+   "o_que": "valor marcado",
+   "publicado": 140782394.0,
+   "esperado": 140782394.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.15_64",
+   "o_que": "texto exibido",
+   "publicado": "140,8",
+   "esperado": [
+    140.8,
+    140782,
+    140782394
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.65_mais",
+   "o_que": "valor marcado",
+   "publicado": 22169101.0,
+   "esperado": 22169101.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / idade.65_mais",
+   "o_que": "texto exibido",
+   "publicado": "22,2",
+   "esperado": [
+    22.2,
+    22169,
+    22169101
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.parda",
+   "o_que": "valor marcado",
+   "publicado": 92083286.0,
+   "esperado": 92083286.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.parda",
+   "o_que": "texto exibido",
+   "publicado": "92,1",
+   "esperado": [
+    92.1,
+    92083,
+    92083286
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.branca",
+   "o_que": "valor marcado",
+   "publicado": 88252121.0,
+   "esperado": 88252121.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.branca",
+   "o_que": "texto exibido",
+   "publicado": "88,3",
+   "esperado": [
+    88.3,
+    88252,
+    88252121
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.preta",
+   "o_que": "valor marcado",
+   "publicado": 20656458.0,
+   "esperado": 20656458.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.preta",
+   "o_que": "texto exibido",
+   "publicado": "20,7",
+   "esperado": [
+    20.7,
+    20656,
+    20656458
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.indigena",
+   "o_que": "valor marcado",
+   "publicado": 1227642.0,
+   "esperado": 1227642.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.indigena",
+   "o_que": "texto exibido",
+   "publicado": "1,2",
+   "esperado": [
+    1.2,
+    1228,
+    1227642
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.amarela",
+   "o_que": "valor marcado",
+   "publicado": 850130.0,
+   "esperado": 850130.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.amarela",
+   "o_que": "texto exibido",
+   "publicado": "0,9",
+   "esperado": [
+    0.9,
+    850,
+    850130
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.sem_declaracao",
+   "o_que": "valor marcado",
+   "publicado": 11119.0,
+   "esperado": 11119.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / cor.sem_declaracao",
+   "o_que": "texto exibido",
+   "publicado": "11",
+   "esperado": [
+    0.0,
+    11,
+    11119
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.urbana",
+   "o_que": "valor marcado",
+   "publicado": 177508417.0,
+   "esperado": 177508417.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.urbana",
+   "o_que": "texto exibido",
+   "publicado": "177,5",
+   "esperado": [
+    177.5,
+    177508,
+    177508417
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.rural",
+   "o_que": "valor marcado",
+   "publicado": 25572339.0,
+   "esperado": 25572339.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / situacao.rural",
+   "o_que": "texto exibido",
+   "publicado": "25,6",
+   "esperado": [
+    25.6,
+    25572,
+    25572339
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.ocupados",
+   "o_que": "valor marcado",
+   "publicado": 103638.0,
+   "esperado": 103638.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.ocupados",
+   "o_que": "texto exibido",
+   "publicado": "103,6",
+   "esperado": [
+    103.6,
+    103638
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.desocupados",
+   "o_que": "valor marcado",
+   "publicado": 5628.0,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.desocupados",
+   "o_que": "texto exibido",
+   "publicado": "5,6",
+   "esperado": [
+    5.6,
+    5628
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.fora_forca",
+   "o_que": "valor marcado",
+   "publicado": 66463.0,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.fora_forca",
+   "o_que": "texto exibido",
+   "publicado": "66,5",
+   "esperado": [
+    66.5,
+    66463
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.menores_14",
+   "o_que": "valor marcado",
+   "publicado": 37977.0,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / trabalho.menores_14",
+   "o_que": "texto exibido",
+   "publicado": "38,0",
+   "esperado": [
+    38.0,
+    37977
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.servicos",
+   "o_que": "valor marcado",
+   "publicado": 74811.0,
+   "esperado": 74811.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.servicos",
+   "o_que": "texto exibido",
+   "publicado": "74,8",
+   "esperado": [
+    74.8,
+    74811
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.industria",
+   "o_que": "valor marcado",
+   "publicado": 20822.0,
+   "esperado": 20822.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.industria",
+   "o_que": "texto exibido",
+   "publicado": "20,8",
+   "esperado": [
+    20.8,
+    20822
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.agro",
+   "o_que": "valor marcado",
+   "publicado": 7964.0,
+   "esperado": 7964.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.agro",
+   "o_que": "texto exibido",
+   "publicado": "8,0",
+   "esperado": [
+    8.0,
+    7964
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.mal_definidas",
+   "o_que": "valor marcado",
+   "publicado": 40.0,
+   "esperado": 40.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.mal_definidas",
+   "o_que": "texto exibido",
+   "publicado": "40",
+   "esperado": [
+    0.0,
+    40
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.desocupados",
+   "o_que": "valor marcado",
+   "publicado": 5628.0,
+   "esperado": 5628.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.desocupados",
+   "o_que": "texto exibido",
+   "publicado": "5,6",
+   "esperado": [
+    5.6,
+    5628
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.fora_forca",
+   "o_que": "valor marcado",
+   "publicado": 66463.0,
+   "esperado": 66463.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.fora_forca",
+   "o_que": "texto exibido",
+   "publicado": "66,5",
+   "esperado": [
+    66.5,
+    66463
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.menores_14",
+   "o_que": "valor marcado",
+   "publicado": 37977.0,
+   "esperado": 37977.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / setor.menores_14",
+   "o_que": "texto exibido",
+   "publicado": "38,0",
+   "esperado": [
+    38.0,
+    37977
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "valor marcado",
+   "publicado": 451.0,
+   "esperado": 451.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "texto exibido",
+   "publicado": "R$ 451",
+   "esperado": [
+    0.0,
+    451
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "valor marcado",
+   "publicado": 451.0,
+   "esperado": 451.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P10",
+   "o_que": "texto exibido",
+   "publicado": "R$ 451",
+   "esperado": [
+    0.0,
+    451
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "valor marcado",
+   "publicado": 1490.0,
+   "esperado": 1490.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "texto exibido",
+   "publicado": "R$ 1.490",
+   "esperado": [
+    0.0,
+    1,
+    1490
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "valor marcado",
+   "publicado": 1490.0,
+   "esperado": 1490.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P50",
+   "o_que": "texto exibido",
+   "publicado": "R$ 1.490",
+   "esperado": [
+    0.0,
+    1,
+    1490
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "valor marcado",
+   "publicado": 4609.0,
+   "esperado": 4609.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "texto exibido",
+   "publicado": "R$ 4.609",
+   "esperado": [
+    0.0,
+    5,
+    4609
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "valor marcado",
+   "publicado": 4609.0,
+   "esperado": 4609.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P90",
+   "o_que": "texto exibido",
+   "publicado": "R$ 4.609",
+   "esperado": [
+    0.0,
+    5,
+    4609
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "valor marcado",
+   "publicado": 15214.0,
+   "esperado": 15214.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "texto exibido",
+   "publicado": "R$ 15.214",
+   "esperado": [
+    0.0,
+    15,
+    15214
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "valor marcado",
+   "publicado": 15214.0,
+   "esperado": 15214.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / renda.P99",
+   "o_que": "texto exibido",
+   "publicado": "R$ 15.214",
+   "esperado": [
+    0.0,
+    15,
+    15214
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.sem_fundamental",
+   "o_que": "valor marcado",
+   "publicado": 46912823.0,
+   "esperado": 46912823.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.sem_fundamental",
+   "o_que": "texto exibido",
+   "publicado": "46,9",
+   "esperado": [
+    46.9,
+    46913,
+    46912823
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.fundamental",
+   "o_que": "valor marcado",
+   "publicado": 18666167.0,
+   "esperado": 18666167.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.fundamental",
+   "o_que": "texto exibido",
+   "publicado": "18,7",
+   "esperado": [
+    18.7,
+    18666,
+    18666167
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.medio",
+   "o_que": "valor marcado",
+   "publicado": 43044784.0,
+   "esperado": 43044784.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.medio",
+   "o_que": "texto exibido",
+   "publicado": "43,0",
+   "esperado": [
+    43.0,
+    43045,
+    43044784
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.superior",
+   "o_que": "valor marcado",
+   "publicado": 24484247.0,
+   "esperado": 24484247.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.superior",
+   "o_que": "texto exibido",
+   "publicado": "24,5",
+   "esperado": [
+    24.5,
+    24484,
+    24484247
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.menores_25",
+   "o_que": "valor marcado",
+   "publicado": 69972736.0,
+   "esperado": 69972736.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / escolaridade.menores_25",
+   "o_que": "texto exibido",
+   "publicado": "70,0",
+   "esperado": [
+    70.0,
+    69973,
+    69972736
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.usaram",
+   "o_que": "valor marcado",
+   "publicado": 168736.0,
+   "esperado": 168736.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.usaram",
+   "o_que": "texto exibido",
+   "publicado": "168,7",
+   "esperado": [
+    168.7,
+    168736
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.nao_usaram",
+   "o_que": "valor marcado",
+   "publicado": 17697.0,
+   "esperado": 17697.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.nao_usaram",
+   "o_que": "texto exibido",
+   "publicado": "17,7",
+   "esperado": [
+    17.7,
+    17697
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.menores_10",
+   "o_que": "valor marcado",
+   "publicado": 26885.0,
+   "esperado": 26885.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / internet.menores_10",
+   "o_que": "texto exibido",
+   "publicado": "26,9",
+   "esperado": [
+    26.9,
+    26885
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.catolica",
+   "o_que": "valor marcado",
+   "publicado": 100216153.0,
+   "esperado": 100216153.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.catolica",
+   "o_que": "texto exibido",
+   "publicado": "100,2",
+   "esperado": [
+    100.2,
+    100216,
+    100216153
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.evangelicas",
+   "o_que": "valor marcado",
+   "publicado": 47418024.0,
+   "esperado": 47418024.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.evangelicas",
+   "o_que": "texto exibido",
+   "publicado": "47,4",
+   "esperado": [
+    47.4,
+    47418,
+    47418024
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.sem_religiao",
+   "o_que": "valor marcado",
+   "publicado": 16385342.0,
+   "esperado": 16385342.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.sem_religiao",
+   "o_que": "texto exibido",
+   "publicado": "16,4",
+   "esperado": [
+    16.4,
+    16385,
+    16385342
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.outras",
+   "o_que": "valor marcado",
+   "publicado": 7079101.0,
+   "esperado": 7079101.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.outras",
+   "o_que": "texto exibido",
+   "publicado": "7,1",
+   "esperado": [
+    7.1,
+    7079,
+    7079101
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.espirita",
+   "o_que": "valor marcado",
+   "publicado": 3257455.0,
+   "esperado": 3257455.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.espirita",
+   "o_que": "texto exibido",
+   "publicado": "3,3",
+   "esperado": [
+    3.3,
+    3257,
+    3257455
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.umbanda_candomble",
+   "o_que": "valor marcado",
+   "publicado": 1849824.0,
+   "esperado": 1849824.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.umbanda_candomble",
+   "o_que": "texto exibido",
+   "publicado": "1,8",
+   "esperado": [
+    1.8,
+    1850,
+    1849824
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.demais",
+   "o_que": "valor marcado",
+   "publicado": 394252.0,
+   "esperado": 394252.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.demais",
+   "o_que": "texto exibido",
+   "publicado": "0,4",
+   "esperado": [
+    0.4,
+    394,
+    394252
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.menores_10",
+   "o_que": "valor marcado",
+   "publicado": 26480606.0,
+   "esperado": 26480606.0,
+   "ok": true
+  },
+  {
+   "onde": "tela / religiao.menores_10",
+   "o_que": "texto exibido",
+   "publicado": "26,5",
+   "esperado": [
+    26.5,
+    26481,
+    26480606
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Paulo",
+   "o_que": "valor marcado",
+   "publicado": 11451999.0,
+   "esperado": 11451999,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Paulo",
+   "o_que": "texto exibido",
+   "publicado": "11.451.999",
+   "esperado": [
+    11.5,
+    11452,
+    11451999
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Rio de Janeiro",
+   "o_que": "valor marcado",
+   "publicado": 6211223.0,
+   "esperado": 6211223,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Rio de Janeiro",
+   "o_que": "texto exibido",
+   "publicado": "6.211.223",
+   "esperado": [
+    6.2,
+    6211,
+    6211223
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Brasília",
+   "o_que": "valor marcado",
+   "publicado": 2817381.0,
+   "esperado": 2817381,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Brasília",
+   "o_que": "texto exibido",
+   "publicado": "2.817.381",
+   "esperado": [
+    2.8,
+    2817,
+    2817381
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Fortaleza",
+   "o_que": "valor marcado",
+   "publicado": 2428708.0,
+   "esperado": 2428708,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Fortaleza",
+   "o_que": "texto exibido",
+   "publicado": "2.428.708",
+   "esperado": [
+    2.4,
+    2429,
+    2428708
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Salvador",
+   "o_que": "valor marcado",
+   "publicado": 2417678.0,
+   "esperado": 2417678,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Salvador",
+   "o_que": "texto exibido",
+   "publicado": "2.417.678",
+   "esperado": [
+    2.4,
+    2418,
+    2417678
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belo Horizonte",
+   "o_que": "valor marcado",
+   "publicado": 2315560.0,
+   "esperado": 2315560,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belo Horizonte",
+   "o_que": "texto exibido",
+   "publicado": "2.315.560",
+   "esperado": [
+    2.3,
+    2316,
+    2315560
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Manaus",
+   "o_que": "valor marcado",
+   "publicado": 2063689.0,
+   "esperado": 2063689,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Manaus",
+   "o_que": "texto exibido",
+   "publicado": "2.063.689",
+   "esperado": [
+    2.1,
+    2064,
+    2063689
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Curitiba",
+   "o_que": "valor marcado",
+   "publicado": 1773718.0,
+   "esperado": 1773718,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Curitiba",
+   "o_que": "texto exibido",
+   "publicado": "1.773.718",
+   "esperado": [
+    1.8,
+    1774,
+    1773718
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Recife",
+   "o_que": "valor marcado",
+   "publicado": 1488920.0,
+   "esperado": 1488920,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Recife",
+   "o_que": "texto exibido",
+   "publicado": "1.488.920",
+   "esperado": [
+    1.5,
+    1489,
+    1488920
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Goiânia",
+   "o_que": "valor marcado",
+   "publicado": 1437366.0,
+   "esperado": 1437366,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Goiânia",
+   "o_que": "texto exibido",
+   "publicado": "1.437.366",
+   "esperado": [
+    1.4,
+    1437,
+    1437366
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Porto Alegre",
+   "o_que": "valor marcado",
+   "publicado": 1332845.0,
+   "esperado": 1332845,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Porto Alegre",
+   "o_que": "texto exibido",
+   "publicado": "1.332.845",
+   "esperado": [
+    1.3,
+    1333,
+    1332845
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belém",
+   "o_que": "valor marcado",
+   "publicado": 1303403.0,
+   "esperado": 1303403,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Belém",
+   "o_que": "texto exibido",
+   "publicado": "1.303.403",
+   "esperado": [
+    1.3,
+    1303,
+    1303403
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Guarulhos",
+   "o_que": "valor marcado",
+   "publicado": 1291771.0,
+   "esperado": 1291771,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Guarulhos",
+   "o_que": "texto exibido",
+   "publicado": "1.291.771",
+   "esperado": [
+    1.3,
+    1292,
+    1291771
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Campinas",
+   "o_que": "valor marcado",
+   "publicado": 1139047.0,
+   "esperado": 1139047,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Campinas",
+   "o_que": "texto exibido",
+   "publicado": "1.139.047",
+   "esperado": [
+    1.1,
+    1139,
+    1139047
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Luís",
+   "o_que": "valor marcado",
+   "publicado": 1037775.0,
+   "esperado": 1037775,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Luís",
+   "o_que": "texto exibido",
+   "publicado": "1.037.775",
+   "esperado": [
+    1.0,
+    1038,
+    1037775
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Maceió",
+   "o_que": "valor marcado",
+   "publicado": 957916.0,
+   "esperado": 957916,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Maceió",
+   "o_que": "texto exibido",
+   "publicado": "957.916",
+   "esperado": [
+    1.0,
+    958,
+    957916
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Campo Grande",
+   "o_que": "valor marcado",
+   "publicado": 898100.0,
+   "esperado": 898100,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Campo Grande",
+   "o_que": "texto exibido",
+   "publicado": "898.100",
+   "esperado": [
+    0.9,
+    898,
+    898100
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Gonçalo",
+   "o_que": "valor marcado",
+   "publicado": 896744.0,
+   "esperado": 896744,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Gonçalo",
+   "o_que": "texto exibido",
+   "publicado": "896.744",
+   "esperado": [
+    0.9,
+    897,
+    896744
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Teresina",
+   "o_que": "valor marcado",
+   "publicado": 866300.0,
+   "esperado": 866300,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Teresina",
+   "o_que": "texto exibido",
+   "publicado": "866.300",
+   "esperado": [
+    0.9,
+    866,
+    866300
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.João Pessoa",
+   "o_que": "valor marcado",
+   "publicado": 833932.0,
+   "esperado": 833932,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.João Pessoa",
+   "o_que": "texto exibido",
+   "publicado": "833.932",
+   "esperado": [
+    0.8,
+    834,
+    833932
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Bernardo do Campo",
+   "o_que": "valor marcado",
+   "publicado": 810729.0,
+   "esperado": 810729,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.São Bernardo do Campo",
+   "o_que": "texto exibido",
+   "publicado": "810.729",
+   "esperado": [
+    0.8,
+    811,
+    810729
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Duque de Caxias",
+   "o_que": "valor marcado",
+   "publicado": 808161.0,
+   "esperado": 808161,
+   "ok": true
+  },
+  {
+   "onde": "tela / cidades.Duque de Caxias",
+   "o_que": "texto exibido",
+   "publicado": "808.161",
+   "esperado": [
+    0.8,
+    808,
+    808161
+   ],
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de populacao",
+   "o_que": "numero calculado no texto",
+   "publicado": "O Censo de 2022 contou 203.080.756 moradores. No desenho são 1.015 pessoas. A estimativa do IBGE para 2026 é de 214,2 milhões, mas esta página usa a contagem do",
+   "esperado": "1.015",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de populacao",
+   "o_que": "numero calculado no texto",
+   "publicado": "O Censo de 2022 contou 203.080.756 moradores. No desenho são 1.015 pessoas. A estimativa do IBGE para 2026 é de 214,2 milhões, mas esta página usa a contagem do",
+   "esperado": "214,2",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de idade",
+   "o_que": "numero calculado no texto",
+   "publicado": "Em 2022, 19,8% tinham até 14 anos e 10,9% tinham 65 ou mais. É essa proporção que pesa na previdência e nas contas públicas. As crianças aparecem desenhadas men",
+   "esperado": "19,8",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de idade",
+   "o_que": "numero calculado no texto",
+   "publicado": "Em 2022, 19,8% tinham até 14 anos e 10,9% tinham 65 ou mais. É essa proporção que pesa na previdência e nas contas públicas. As crianças aparecem desenhadas men",
+   "esperado": "10,9",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de situacao",
+   "o_que": "numero calculado no texto",
+   "publicado": "No campo vivem 25,6 milhões de pessoas. Área urbana é a classificação do IBGE para o lugar do domicílio, e inclui cidades pequenas. Clique num grupo para destac",
+   "esperado": "25,6",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de renda",
+   "o_que": "numero calculado no texto",
+   "publicado": "A renda aqui é a de todos os moradores da casa somada e dividida pelo número de moradores. As pessoas estão em fila, da menor para a maior renda: quanto mais es",
+   "esperado": "4.609",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de renda",
+   "o_que": "numero calculado no texto",
+   "publicado": "A renda aqui é a de todos os moradores da casa somada e dividida pelo número de moradores. As pessoas estão em fila, da menor para a maior renda: quanto mais es",
+   "esperado": "15.214",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de escolaridade",
+   "o_que": "numero calculado no texto",
+   "publicado": "A conta é sobre quem tem 25 anos ou mais (133,1 milhões), idade em que a maioria já terminou de estudar. 18,4% têm curso superior completo. Clique num grupo par",
+   "esperado": "18,4",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de internet",
+   "o_que": "numero calculado no texto",
+   "publicado": "A pesquisa pergunta a quem tem 10 anos ou mais (186,4 milhões). Ficaram de fora da rede 17,7 milhões de pessoas. Clique num grupo para destacá-lo no mapa.",
+   "esperado": "17,7",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de religiao",
+   "o_que": "numero calculado no texto",
+   "publicado": "A religião é a que cada pessoa declara ao Censo, e a pergunta vale para quem tem 10 anos ou mais. 9,3% disseram não ter religião. Clique num grupo para destacá-",
+   "esperado": "9,3",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de cidades",
+   "o_que": "numero calculado no texto",
+   "publicado": "Cada torre é um dos 152 municípios com 200 mil habitantes ou mais, e a altura é a população. As pessoas menores, em tinta fina, são as cidades pequenas de cada ",
+   "esperado": "152 municípios",
+   "ok": true
+  },
+  {
+   "onde": "tela / texto de cidades",
+   "o_que": "numero calculado no texto",
+   "publicado": "Cada torre é um dos 152 municípios com 200 mil habitantes ou mais, e a altura é a população. As pessoas menores, em tinta fina, são as cidades pequenas de cada ",
+   "esperado": "22 municípios",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de sexo",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Há 6,0 milhões de mulheres a mais que homens",
+   "esperado": "6,0",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de idade",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Para cada 100 pessoas em idade de trabalhar há 44 crianças e idosos",
+   "esperado": "44",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de cor",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Pardos e pretos somam 55,5% da população",
+   "esperado": "55,5",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de situacao",
+   "o_que": "numero calculado no titulo",
+   "publicado": "87,4% vivem em área urbana",
+   "esperado": "87,4",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de trabalho",
+   "o_que": "numero calculado no titulo",
+   "publicado": "48,5% da população está trabalhando",
+   "esperado": "48,5",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de setor",
+   "o_que": "numero calculado no titulo",
+   "publicado": "72,2% de quem trabalha está no comércio e nos serviços",
+   "esperado": "72,2",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de renda",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Metade dos brasileiros vive com até R$ 1.490 por mês por pessoa",
+   "esperado": "1.490",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de escolaridade",
+   "o_que": "numero calculado no titulo",
+   "publicado": "35,2% dos adultos não completaram o ensino fundamental",
+   "esperado": "35,2",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de internet",
+   "o_que": "numero calculado no titulo",
+   "publicado": "90,5% usaram a internet nos últimos três meses",
+   "esperado": "90,5",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de religiao",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Católicos e evangélicos somam 83,6% de quem tem 10 anos ou mais",
+   "esperado": "83,6",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de populacao",
+   "o_que": "numero calculado no titulo",
+   "publicado": "Somos 203,1 milhões. Aqui, cada pessoa desenhada vale 200 mil",
+   "esperado": "203,1",
+   "ok": true
+  },
+  {
+   "onde": "tela / titulo de cidades",
+   "o_que": "numero calculado no titulo",
+   "publicado": "54,1% dos brasileiros moram em municípios com menos de 200 mil habitantes",
+   "esperado": "54,1",
+   "ok": true
+  }
+ ]
+}

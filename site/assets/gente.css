@@ -1,0 +1,56 @@
+/* Página Gente — o globo fica preso na tela e o texto rola ao lado (em cima, no celular).
+   Usa as variáveis de estilo.css; nenhuma cor nova. */
+.gente-abre { padding: 2rem 0 1rem; }
+.gente-abre p:not(.kicker) { font-family: var(--titulo); font-weight: 300; font-size: 1.125rem; line-height: 1.55; max-width: var(--medida); margin: .9rem 0 0; }
+.gente-aviso { font-size: .8125rem; font-weight: 500; color: var(--pencil); margin: .75rem 0 0; }
+
+.gente-cena { display: grid; grid-template-columns: minmax(0, 1fr); }
+.gente-palco { position: sticky; top: var(--topo-h, 3.3rem); z-index: 5; align-self: start; height: 54vh; min-height: 300px;
+  background: var(--paper); border-bottom: 1px solid var(--grid2); margin: 0 -1rem; }
+.gente-palco canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.gente-palco canvas.arrastando { cursor: grabbing; }
+.gente-dica { position: absolute; right: .75rem; top: .4rem; margin: 0; font-size: .75rem; color: var(--thin); pointer-events: none; }
+
+.passo { min-height: 62vh; padding: 1.75rem 0 2.5rem; scroll-margin-top: calc(var(--topo-h, 3.3rem) + 54vh); }
+.passo h2 { font-size: clamp(1.7rem, 4.6vw, 2.5rem); line-height: 1.08; }
+.passo p { font-family: var(--titulo); font-weight: 300; font-size: 1.125rem; line-height: 1.55; max-width: var(--medida); margin: .9rem 0 0; }
+.passo p.fonte, .passo p.nota-base { font-family: var(--corpo); font-weight: 400; font-size: .75rem; line-height: 1.45; color: var(--thin); margin: .75rem 0 0; }
+.passo p.nota-base { font-size: .8125rem; }
+
+.gente-leg { list-style: none; margin: 1rem 0 0; padding: 0; max-width: var(--medida); border-top: 1px solid var(--grid2); }
+.gente-leg li { border-bottom: 1px solid var(--grid2); font-size: .9375rem; }
+.gente-leg .leg-b { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr) auto; gap: .5rem; align-items: baseline; width: 100%; padding: .45rem .3rem; margin: 0;
+  font: inherit; font-weight: 400; color: var(--ink); text-align: left; background: transparent; border: 0; border-left: 3px solid transparent; border-radius: 0; min-height: 0; }
+.gente-leg button.leg-b { cursor: pointer; }
+.gente-leg button.leg-b:hover { background: var(--wash); }
+.gente-leg button.leg-b[aria-pressed="true"] { background: var(--wash); border-left-color: var(--pencil); color: var(--ink); }
+.gente-leg .boneco { color: var(--cor, var(--ink)); }
+.gente-leg .vazio .boneco path { stroke-dasharray: 1.6 1.6; }
+.gente-toque { font-family: var(--corpo) !important; font-size: .75rem !important; color: var(--thin); margin: .4rem 0 0 !important; }
+.gente-leg .num { font-family: var(--titulo); font-weight: 300; font-size: 1.125rem; white-space: nowrap; text-align: right; }
+.gente-leg small { color: var(--thin); font-family: var(--corpo); font-size: .8125rem; }
+.gente-leg .boneco { width: 1rem; height: 1.1rem; align-self: center; }
+.gente-leg .boneco path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.gente-leg .fora .leg-b { color: var(--thin); }
+.gente-leg .fora .boneco { color: var(--thin); opacity: .6; }
+.gente-leg .titulo-fora { font-size: .8125rem; font-weight: 500; color: var(--thin); padding: .5rem .3rem .25rem; border-bottom: 0; }
+
+.gente-zoom { position: absolute; left: .75rem; bottom: .5rem; display: flex; gap: .3rem; }
+.gente-zoom button { background: var(--paper); min-width: 2.25rem; min-height: 2.25rem; font-size: .9375rem; }
+.gente-zoom button:hover { background: var(--wash); }
+.gente-fim { padding: 1rem 0 2.5rem; }
+.gente-tabela { margin: 0 0 1.25rem; border-top: 2px solid var(--ink); }
+.gente-tabela summary { cursor: pointer; font-family: var(--titulo); font-size: 1.25rem; padding: .7rem 0; }
+.gente-tabela .rolar { overflow-x: auto; }
+.gente-tabela table { min-width: 34rem; table-layout: auto; }
+.gente-tabela td:nth-child(2), .gente-tabela th:nth-child(2) { text-align: left; }
+.gente-palco:focus-visible { outline-offset: -2px; }
+.gente-fim p { font-size: .875rem; color: var(--thin); max-width: 44rem; margin: .5rem 0 0; }
+
+@media (min-width: 62rem) {
+  .gente-cena { grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); column-gap: 2.5rem; }
+  .gente-palco { order: 2; height: calc(100vh - var(--topo-h, 3.3rem)); border-bottom: 0; margin: 0; }
+  .gente-passos { order: 1; }
+  .passo { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 3rem 0; scroll-margin-top: var(--topo-h, 3.3rem); }
+}
+@media print { .gente-palco { display: none; } }

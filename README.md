@@ -7,6 +7,10 @@ Estados Unidos, feito só com dados de fontes oficiais. Bilíngue (português e 
 [Sobre](https://pedrogsalviano.github.io/leitura-economica/sobre.html) ·
 [Status dos dados](https://pedrogsalviano.github.io/leitura-economica/status/)
 
+Além do painel, o site tem a página **Gente**: quem são os brasileiros por trás dos números (população,
+trabalho, renda, escolaridade e onde moram), com dados do Censo 2022 e da PNAD Contínua do IBGE,
+coletados uma vez e conferidos um a um.
+
 O código, os testes e os textos foram produzidos por IA, sob direção e revisão humanas. Não é
 recomendação de investimento.
 

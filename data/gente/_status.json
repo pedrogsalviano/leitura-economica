@@ -1,0 +1,64 @@
+{
+ "gerado_em": "2026-12-08T09:02:40+00:00",
+ "itens": {
+  "cidades": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "cor": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "escolaridade": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "idade": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "internet": {
+   "situacao": "atualizada",
+   "data_referencia": "2025-01-01"
+  },
+  "malha_br": {
+   "situacao": "atualizada"
+  },
+  "mundo": {
+   "situacao": "atualizada"
+  },
+  "populacao": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "religiao": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "renda": {
+   "situacao": "atualizada",
+   "data_referencia": "2025-01-01"
+  },
+  "setor": {
+   "situacao": "atualizada",
+   "data_referencia": "2026-07-01"
+  },
+  "sexo": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "situacao": {
+   "situacao": "atualizada",
+   "data_referencia": "2022-08-01"
+  },
+  "trabalho": {
+   "situacao": "atualizada",
+   "data_referencia": "2026-07-01"
+  },
+  "vinculo": {
+   "situacao": "atualizada",
+   "data_referencia": "2026-07-01"
+  }
+ },
+ "alertas": []
+}

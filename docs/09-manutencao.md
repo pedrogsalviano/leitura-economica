@@ -121,3 +121,26 @@ Nunca coloque chaves em arquivos do repositório nem no código do site.
   dia podem esgotar a cota.
 - **Coleta local sem a chave do FRED**: as séries do FRED ficam como `sem_chave`. Evite enviar ao
   GitHub um `data/` gerado localmente; deixe a coleta do GitHub gravar os dados.
+
+## 6. Página Gente (dados congelados)
+
+A página Gente não entra na coleta diária nem no monitor: os dados foram coletados uma vez, em 08/12/2026, e
+só mudam quando alguém roda a atualização à mão. Decisão do Pedro; detalhes em docs/11 a docs/14.
+
+Para atualizar (por exemplo, quando sair uma PNAD nova):
+
+1. `.venv\Scripts\python -m pipeline.gente` regrava `data/gente/*.json` (cerca de 20 segundos, 21 chamadas ao IBGE).
+2. `.venv\Scripts\python tests\verify_gente.py` confere todos os valores no IBGE. Tem de dar 100%.
+3. Subir o servidor local (`tests\servidor_local.py`), abrir `http://localhost:8765/site/gente.html?lang=pt` e,
+   no console do navegador: `await fetch("/__tela", {method: "POST", body: JSON.stringify([rbTelaGente()])})`.
+4. `.venv\Scripts\python tests\verify_gente.py --tela .cache\tela.json` confere o que está na tela.
+5. Ler os títulos das seções: eles são frases com números calculados e podem deixar de fazer sentido se o
+   dado mudar de lado (por exemplo, "metade", "a mais").
+6. Commit de `data/gente/` e push. Aqui o `data/` gerado na máquina é o que vale, ao contrário do resto.
+
+O que muda e o que não muda: Censo 2022 (população, sexo, idade, cor, urbano e rural, escolaridade, religião,
+cidades) só muda por revisão do IBGE; PNAD trimestral (trabalho, setores, vínculo) e anual (renda, internet)
+ganham período novo. A unidade do desenho (200 mil) é a constante `UNIDADE` em `pipeline/gente.py`.
+
+Logo e endereço nos PNG: `site/assets/graficos.js` (gráficos do painel) e `site/assets/gente.js` (mapa). As
+medidas oficiais estão no CLAUDE.md, seção Marca.

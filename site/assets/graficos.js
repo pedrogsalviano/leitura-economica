@@ -345,13 +345,15 @@ function baixarPng(cfg) {
   quebrar(ctx, rodape, L - 320).slice(0, 3).forEach((linha, i) => ctx.fillText(linha, 40, A - 86 + i * 20));
   // marca: o nome e a linha de caneta, que dá um laço e sai pela direita
   ctx.fillStyle = c.ink; ctx.font = `400 24px ${SERIFA}`; ctx.textBaseline = "alphabetic"; ctx.textAlign = "right";
-  ctx.fillText("Leitura Econômica", L - 40, A - 52);
-  const lw = ctx.measureText("Leitura Econômica").width, ly = A - 36, r = 6, cx = L - 76;
+  ctx.fillText("Leitura Econômica", L - 40, A - 58);
+  const lw = ctx.measureText("Leitura Econômica").width, ly = A - 37, r = 6, cx = L - 76; // a linha fica 21 px abaixo da base do nome
   ctx.strokeStyle = c.ink; ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.lineJoin = "round";
   ctx.beginPath(); ctx.moveTo(L - 40 - lw, ly); ctx.lineTo(cx - r, ly);
   ctx.bezierCurveTo(cx + 1.6 * r, ly, cx + 1.3 * r, ly - 2.4 * r, cx, ly - 2.4 * r);
   ctx.bezierCurveTo(cx - 1.3 * r, ly - 2.4 * r, cx - 1.6 * r, ly, cx + r, ly);
   ctx.lineTo(L, ly); ctx.stroke();
+  ctx.fillStyle = c.thin; ctx.font = `500 15px ${FONTE}`; ctx.textBaseline = "alphabetic"; ctx.textAlign = "center";
+  ctx.fillText("leituraeconomica.com", L - 40 - lw / 2, A - 13); // centrado sob o nome
   const a = document.createElement("a");
   a.download = `leitura-economica-${cfg.id}-${estado.idioma}.png`; a.href = tela.toDataURL("image/png"); a.click();
 }

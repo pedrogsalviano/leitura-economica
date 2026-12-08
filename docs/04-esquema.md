@@ -163,3 +163,90 @@ Cálculos proprietários sobre séries oficiais. Todo arquivo traz: `esquema`, `
 Uso interno (não vão para a interface): `_status.json` (situação de cada análise), `_curvas_ajustes.json`
 (cache do ajuste de curvas), `_nowcast_backtest.json` (backtest detalhado), `_verificacao.txt` (saída do
 verify_analise no Actions). Falha de uma análise mantém o JSON anterior e entra em `_alertas.json`.
+
+## 10. Página Gente (`data/gente/`, Fase 1 da página)
+
+Dados sociodemográficos: tabelas de um período, não séries no tempo. Gerados por `python -m pipeline.gente`.
+
+| Arquivo | Para quê | Tamanho |
+|---|---|---|
+| `data/gente/recortes.json` | Um bloco por recorte (12): base, grupos, quem fica fora da base e números de apoio. | ~57 KB |
+| `data/gente/cidades.json` | Os 657 municípios com 50 mil habitantes ou mais e as 133 regiões geográficas intermediárias. | ~89 KB |
+| `data/gente/malha_br.json` | Contorno dos estados (IBGE, TopoJSON, qualidade mínima). | ~32 KB |
+| `data/gente/mundo.json` | Contorno dos continentes (Natural Earth). **Não é fonte oficial**: só desenho de fundo. | ~76 KB |
+| `data/gente/_status.json` | Situação de cada item na última coleta e alertas. Uso interno. | ~1 KB |
+
+### Recortes (`recortes.json`)
+
+```json
+{
+ "esquema": "1.0", "id": "gente.recortes",
+ "unidade_desenho": 200000, "n_pessoas": 1015, "populacao_desenho": 203080756,
+ "coletado_em": "…", "atualizado_em": "…",
+ "recortes": [
+  {
+   "id": "setor", "pesquisa": "PNAD Contínua trimestral", "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 5434 / v4090", "url": "https://apisidra.ibge.gov.br/values/t/5434/…", "urls": ["…"],
+   "licenca": "IBGE: uso livre com citacao da fonte", "frequencia": "trimestral", "max_atraso_dias": 200,
+   "periodo": "202603", "data_referencia": "2026-07-01", "unidade": "mil pessoas",
+   "base": {"nome": "Ocupados", "nome_en": "Employed", "valor": 103638, "consulta": {…}},
+   "diferenca_arredondamento": 1,
+   "grupos": [
+    {"id": "industria", "nome": "Indústria e construção", "nome_en": "Industry and construction",
+     "valor": 20822, "pct": 20.09, "pessoas": 99, "derivado": true,
+     "partes": [{"valor": 13149, "rotulo": "Indústria geral",
+                 "consulta": {"tabela": 5434, "variavel": 4090, "periodo": "202603", "classificacao": {"888": "47948"}}},
+                {"valor": 7673, "rotulo": "Construção", "consulta": {…}}]}
+   ],
+   "fora_da_base": [{"id": "menores_14", "nome": "Menores de 14 anos", "valor": 37977, "pessoas": 180, "partes": [ … ]}],
+   "apoio": [{"id": "informalidade", "valor": 37.5, "unidade": "%", "codigo": "SIDRA 8529 / v12466", "consulta": {…}}]
+  }
+ ]
+}
+```
+
+| Campo | Significado |
+|---|---|
+| `unidade_desenho`, `n_pessoas`, `populacao_desenho` | Quanto vale cada pessoa desenhada, quantas são e a população usada (Censo 2022). |
+| `base` | O denominador do recorte, com nome nas duas línguas. **Todo percentual é sobre a base.** |
+| `grupos[].valor` | Na unidade do recorte (`pessoas` no Censo, `mil pessoas` na PNAD). É a soma das `partes`. |
+| `grupos[].pct` | `100 * valor / base`, com duas casas. Calculado aqui, não copiado da fonte. |
+| `grupos[].pessoas` | Pessoas desenhadas do grupo, pelo método dos maiores restos sobre grupos + `fora_da_base`. A soma é sempre `n_pessoas`. |
+| `menos_de_uma_unidade` | Aparece quando o grupo existe mas ficou com zero pessoas desenhadas. O site mostra um boneco tracejado. |
+| `partes[].consulta` | Tabela, variável, período e categorias que reproduzem o valor na fonte. É o que o verificador usa. |
+| `derivado` | `true` quando o número é soma de várias categorias ou cálculo próprio. Com `formula` quando não há partes (diferença). |
+| `fora_da_base` | Quem não entra na conta (crianças abaixo da idade da pergunta, quem não está ocupado). Fica no desenho, apagado. |
+| `diferenca_arredondamento` | Base menos a soma dos grupos, quando a própria fonte não fecha (arredondamento em mil pessoas ou estimativa da amostra). |
+| `apoio` | Números de apoio ao texto (estimativa de população, taxa de informalidade, razão de dependência). |
+| `data_referencia` | Censo: `2022-08-01` (data de referência do Censo). PNAD trimestral: dia 1 do trimestre. PNAD anual: 1º de janeiro do ano. |
+| `frequencia`, `max_atraso_dias` | `decenal` (5000), `anual` (1000) ou `trimestral` (200). Para a regra de dado defasado. |
+
+Recortes: `populacao`, `sexo`, `idade` (com `faixas` de cinco anos), `cor`, `situacao`, `trabalho`, `setor`,
+`vinculo`, `renda`, `escolaridade`, `internet`, `religiao`.
+
+O recorte `renda` tem `"tipo": "percentis"`: em vez de grupos, traz `pontos` (`p` de 5 a 99 e o limite
+superior da classe, em reais por pessoa do domicílio).
+
+Regras de validação antes de gravar: os grupos têm de somar a base (folga só do arredondamento da fonte,
+definida por recorte); nenhum grupo negativo; totais de tabelas diferentes do Censo têm de coincidir; a
+soma dos municípios tem de dar a população do Censo. Recorte que falha mantém o bloco anterior e vai para
+`_status.json`.
+
+### Cidades (`cidades.json`)
+
+```json
+{
+ "id": "gente.cidades", "codigo": "SIDRA 4714 / v93", "data_referencia": "2022-08-01",
+ "corte_cidade": 50000, "populacao_total": 203080756, "n_municipios": 5570,
+ "colunas": ["codigo", "nome", "uf", "regiao", "lon", "lat", "populacao"],
+ "cidades": [["3550308", "São Paulo", "SP", "3501", -46.65, -23.647, 11451999]],
+ "regioes": [{"codigo": "1101", "nome": "Porto Velho", "uf": "RO", "populacao": 845344,
+              "pop_cidades": 607858, "pop_menores": 237486, "n_menores": 15, "lon": -63.803, "lat": -9.569,
+              "pontos": [[-64.538, -11.304, 39387]]}]
+}
+```
+
+`cidades` soma com `regioes[].pop_menores` a população do país. `pontos` são até 8 municípios menores de
+cada região (posição e população), para espalhar o "interior" no desenho. A posição de um município é o
+centro de área do seu maior polígono (`fonte_posicao`: cálculo proprietário sobre a malha do IBGE), não a
+sede.

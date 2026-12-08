@@ -46,8 +46,16 @@ svg.traco.saida { height: 44px; width: calc(100% + 2rem); margin: 0 -1rem .75rem
 
 /* ---------- cabeçalho ---------- */
 .topo { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--grid2); }
-.topo-linha { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; max-width: var(--pagina); margin: 0 auto; padding: .5rem 1rem; }
-.marca { font-family: var(--titulo); font-weight: 400; font-size: 1.3125rem; letter-spacing: -.01em; line-height: 1.3; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.topo-linha { display: flex; align-items: flex-start; gap: .5rem; flex-wrap: wrap; max-width: var(--pagina); margin: 0 auto; padding: .5rem 1rem; }
+.marca { display: inline-flex; flex-direction: column; font-family: var(--titulo); font-weight: 400; font-size: 1.3125rem; letter-spacing: -.01em; line-height: 1.3; color: var(--ink); text-decoration: none; white-space: nowrap; }
+/* o logo: a linha de caneta sob o nome, com o laço perto do fim */
+.marca-linha { display: block; width: 0; min-width: 100%; height: 16px; margin-top: -3px; overflow: hidden; } /* largura 0 + mínimo 100%: a linha acompanha o nome sem alargar a marca */
+.marca-linha path { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+/* áreas do site (Painel, Gente): ficam junto da marca, com o lápis vermelho marcando onde o leitor está */
+.areas { display: flex; gap: .2rem 1.1rem; align-items: baseline; margin: .12rem 0 0 .9rem; }
+.areas a { font-family: var(--titulo); font-weight: 400; font-size: 1.125rem; line-height: 1.3; color: var(--thin); text-decoration: none; border-bottom: 2px solid transparent; }
+.areas a:hover { color: var(--ink); }
+.areas a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--pencil); }
 .topo-acoes { margin-left: auto; display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
 button, .botao { font: inherit; font-weight: 500; font-size: .875rem; color: var(--ink); background: transparent; border: 1px solid var(--ink); border-radius: 2px; padding: .3rem .8rem; cursor: pointer; min-height: 2.25rem; }
 button:hover { background: var(--wash); }
@@ -207,5 +215,17 @@ footer strong { font-family: var(--titulo); font-weight: 400; font-size: 1.0625r
 }
 @media print { .topo, .acoes, .periodos, svg.traco { display: none; } section { break-inside: avoid; } }
 
-/* no celular o link Sobre vai para dentro do menu, para a barra ficar em duas linhas */
-@media (max-width: 39.99rem) { .topo-acoes .so-largo { display: none; } }
+/* no celular o link Sobre vai para dentro do menu e os botões encolhem, para marca, áreas, tema e idioma caberem numa linha */
+@media (max-width: 39.99rem) {
+  .topo-acoes .so-largo { display: none; }
+  .topo-linha { gap: .3rem; flex-wrap: nowrap; }
+  .marca { font-size: 1.1875rem; }
+  .areas { margin-left: .45rem; gap: .2rem .6rem; }
+  .areas a { font-size: 1rem; }
+  .topo-acoes { gap: .25rem; flex-wrap: nowrap; }
+  .topo-acoes button { font-size: .75rem; padding: .2rem .45rem; min-height: 2rem; }
+  /* o botão de idioma mostra só a sigla (o nome completo continua no rótulo para leitor de tela) */
+  #b-idioma { font-size: 0; }
+  #b-idioma::after { font-size: .75rem; content: "EN"; }
+  html[lang="en"] #b-idioma::after { content: "PT"; }
+}

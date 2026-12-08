@@ -1,0 +1,2549 @@
+{
+ "esquema": "1.0",
+ "id": "gente.recortes",
+ "unidade_desenho": 200000,
+ "n_pessoas": 1015,
+ "populacao_desenho": 203080756,
+ "nota_desenho": "Cada pessoa desenhada vale unidade_desenho habitantes do Censo 2022. Em recortes de outra pesquisa as pessoas são repartidas pelas proporções daquela pesquisa.",
+ "recortes": [
+  {
+   "id": "populacao",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9514 / v93",
+   "url": "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/6579/n1/all/v/9324/p/last%201?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "População residente",
+    "nome_en": "Resident population",
+    "valor": 203080756,
+    "rotulo": "Total / Total / Total",
+    "consulta": {
+     "tabela": 9514,
+     "variavel": 93,
+     "periodo": "2022",
+     "classificacao": {
+      "2": "6794",
+      "287": "100362",
+      "286": "113635"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "todos",
+     "nome": "População residente",
+     "nome_en": "Resident population",
+     "valor": 203080756,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 203080756,
+       "rotulo": "Total / Total / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "100362",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 100.0,
+     "pessoas": 1015
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": [
+    {
+     "id": "estimativa",
+     "nome": "População residente estimada",
+     "nome_en": "Estimated resident population",
+     "unidade": "pessoas",
+     "codigo": "SIDRA 6579 / v9324",
+     "pesquisa": "Estimativas de População",
+     "data_referencia": "2026-01-01",
+     "valor": 214211951,
+     "rotulo": null,
+     "consulta": {
+      "tabela": 6579,
+      "variavel": 9324,
+      "periodo": "2026",
+      "classificacao": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "sexo",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9514 / v93",
+   "url": "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/all/c287/100362/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "População residente",
+    "nome_en": "Resident population",
+    "valor": 203080756,
+    "rotulo": "Total / Total / Total",
+    "consulta": {
+     "tabela": 9514,
+     "variavel": 93,
+     "periodo": "2022",
+     "classificacao": {
+      "2": "6794",
+      "287": "100362",
+      "286": "113635"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "mulheres",
+     "nome": "Mulheres",
+     "nome_en": "Women",
+     "valor": 104548325,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 104548325,
+       "rotulo": "Mulheres / Total / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "5",
+         "287": "100362",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 51.48,
+     "pessoas": 523
+    },
+    {
+     "id": "homens",
+     "nome": "Homens",
+     "nome_en": "Men",
+     "valor": 98532431,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 98532431,
+       "rotulo": "Homens / Total / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "4",
+         "287": "100362",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 48.52,
+     "pessoas": 492
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": []
+  },
+  {
+   "id": "idade",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9514 / v93",
+   "url": "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/all/c286/113635?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/all/c286/113635?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "População residente",
+    "nome_en": "Resident population",
+    "valor": 203080756,
+    "rotulo": "Total / Total / Total",
+    "consulta": {
+     "tabela": 9514,
+     "variavel": 93,
+     "periodo": "2022",
+     "classificacao": {
+      "2": "6794",
+      "287": "100362",
+      "286": "113635"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "0_14",
+     "nome": "0 a 14 anos",
+     "nome_en": "Ages 0 to 14",
+     "valor": 40129261,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 12704860,
+       "rotulo": "Total / 0 a 4 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93070",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 13749440,
+       "rotulo": "Total / 5 a 9 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93084",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 13674961,
+       "rotulo": "Total / 10 a 14 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93085",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 19.76,
+     "pessoas": 200
+    },
+    {
+     "id": "15_64",
+     "nome": "15 a 64 anos",
+     "nome_en": "Ages 15 to 64",
+     "valor": 140782394,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 14375942,
+       "rotulo": "Total / 15 a 19 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93086",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 15466463,
+       "rotulo": "Total / 20 a 24 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93087",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 15469723,
+       "rotulo": "Total / 25 a 29 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93088",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 15473117,
+       "rotulo": "Total / 30 a 34 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93089",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 16172791,
+       "rotulo": "Total / 35 a 39 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93090",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 16072170,
+       "rotulo": "Total / 40 a 44 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93091",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 13640112,
+       "rotulo": "Total / 45 a 49 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93092",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 12598581,
+       "rotulo": "Total / 50 a 54 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93093",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 11569106,
+       "rotulo": "Total / 55 a 59 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93094",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 9944389,
+       "rotulo": "Total / 60 a 64 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93095",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 69.32,
+     "pessoas": 704
+    },
+    {
+     "id": "65_mais",
+     "nome": "65 anos ou mais",
+     "nome_en": "Ages 65 and over",
+     "valor": 22169101,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 7876232,
+       "rotulo": "Total / 65 a 69 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93096",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 5858536,
+       "rotulo": "Total / 70 a 74 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93097",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 3847379,
+       "rotulo": "Total / 75 a 79 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "93098",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 2475030,
+       "rotulo": "Total / 80 a 84 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "49108",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 1329203,
+       "rotulo": "Total / 85 a 89 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "49109",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 579729,
+       "rotulo": "Total / 90 a 94 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "60040",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 165178,
+       "rotulo": "Total / 95 a 99 anos / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "60041",
+         "286": "113635"
+        }
+       }
+      },
+      {
+       "valor": 37814,
+       "rotulo": "Total / 100 anos ou mais / Total",
+       "consulta": {
+        "tabela": 9514,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "2": "6794",
+         "287": "6653",
+         "286": "113635"
+        }
+       }
+      }
+     ],
+     "pct": 10.92,
+     "pessoas": 111
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": [
+    {
+     "id": "razao_dependencia",
+     "nome": "Dependentes (0 a 14 e 65 ou mais) para cada 100 pessoas de 15 a 64 anos",
+     "nome_en": "Dependents (0-14 and 65+) per 100 people aged 15-64",
+     "unidade": "por 100",
+     "valor": 44.3,
+     "derivado": true,
+     "formula": "100 * (0_14 + 65_mais) / 15_64"
+    }
+   ],
+   "faixas": [
+    {
+     "de": 0,
+     "ate": 4,
+     "valor": 12704860,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93070",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 5,
+     "ate": 9,
+     "valor": 13749440,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93084",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 10,
+     "ate": 14,
+     "valor": 13674961,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93085",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 15,
+     "ate": 19,
+     "valor": 14375942,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93086",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 20,
+     "ate": 24,
+     "valor": 15466463,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93087",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 25,
+     "ate": 29,
+     "valor": 15469723,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93088",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 30,
+     "ate": 34,
+     "valor": 15473117,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93089",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 35,
+     "ate": 39,
+     "valor": 16172791,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93090",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 40,
+     "ate": 44,
+     "valor": 16072170,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93091",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 45,
+     "ate": 49,
+     "valor": 13640112,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93092",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 50,
+     "ate": 54,
+     "valor": 12598581,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93093",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 55,
+     "ate": 59,
+     "valor": 11569106,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93094",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 60,
+     "ate": 64,
+     "valor": 9944389,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93095",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 65,
+     "ate": 69,
+     "valor": 7876232,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93096",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 70,
+     "ate": 74,
+     "valor": 5858536,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93097",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 75,
+     "ate": 79,
+     "valor": 3847379,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "93098",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 80,
+     "ate": 84,
+     "valor": 2475030,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "49108",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 85,
+     "ate": 89,
+     "valor": 1329203,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "49109",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 90,
+     "ate": 94,
+     "valor": 579729,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "60040",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 95,
+     "ate": 99,
+     "valor": 165178,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "60041",
+       "286": "113635"
+      }
+     }
+    },
+    {
+     "de": 100,
+     "ate": null,
+     "valor": 37814,
+     "consulta": {
+      "tabela": 9514,
+      "variavel": 93,
+      "periodo": "2022",
+      "classificacao": {
+       "2": "6794",
+       "287": "6653",
+       "286": "113635"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cor",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9605 / v93",
+   "url": "https://apisidra.ibge.gov.br/values/t/9605/n1/all/v/93/p/2022/c86/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9605/n1/all/v/93/p/2022/c86/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "População residente",
+    "nome_en": "Resident population",
+    "valor": 203080756,
+    "rotulo": "Total",
+    "consulta": {
+     "tabela": 9605,
+     "variavel": 93,
+     "periodo": "2022",
+     "classificacao": {
+      "86": "95251"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "parda",
+     "nome": "Parda",
+     "nome_en": "Brown (parda)",
+     "valor": 92083286,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 92083286,
+       "rotulo": "Parda",
+       "consulta": {
+        "tabela": 9605,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "86": "2779"
+        }
+       }
+      }
+     ],
+     "pct": 45.34,
+     "pessoas": 460
+    },
+    {
+     "id": "branca",
+     "nome": "Branca",
+     "nome_en": "White",
+     "valor": 88252121,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 88252121,
+       "rotulo": "Branca",
+       "consulta": {
+        "tabela": 9605,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "86": "2776"
+        }
+       }
+      }
+     ],
+     "pct": 43.46,
+     "pessoas": 441
+    },
+    {
+     "id": "preta",
+     "nome": "Preta",
+     "nome_en": "Black",
+     "valor": 20656458,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 20656458,
+       "rotulo": "Preta",
+       "consulta": {
+        "tabela": 9605,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "86": "2777"
+        }
+       }
+      }
+     ],
+     "pct": 10.17,
+     "pessoas": 103
+    },
+    {
+     "id": "indigena",
+     "nome": "Indígena",
+     "nome_en": "Indigenous",
+     "valor": 1227642,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 1227642,
+       "rotulo": "Indígena",
+       "consulta": {
+        "tabela": 9605,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "86": "2780"
+        }
+       }
+      }
+     ],
+     "pct": 0.6,
+     "pessoas": 6
+    },
+    {
+     "id": "amarela",
+     "nome": "Amarela",
+     "nome_en": "Asian (amarela)",
+     "valor": 850130,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 850130,
+       "rotulo": "Amarela",
+       "consulta": {
+        "tabela": 9605,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "86": "2778"
+        }
+       }
+      }
+     ],
+     "pct": 0.42,
+     "pessoas": 5
+    },
+    {
+     "id": "sem_declaracao",
+     "nome": "Sem declaração",
+     "nome_en": "Not declared",
+     "valor": 11119,
+     "derivado": true,
+     "formula": "base menos a soma dos grupos publicados",
+     "partes": [],
+     "pct": 0.01,
+     "pessoas": 0,
+     "menos_de_uma_unidade": true
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": []
+  },
+  {
+   "id": "situacao",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9923 / v93",
+   "url": "https://apisidra.ibge.gov.br/values/t/9923/n1/all/v/93/p/2022/c1/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9923/n1/all/v/93/p/2022/c1/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "População residente",
+    "nome_en": "Resident population",
+    "valor": 203080756,
+    "rotulo": "Total",
+    "consulta": {
+     "tabela": 9923,
+     "variavel": 93,
+     "periodo": "2022",
+     "classificacao": {
+      "1": "6795"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "urbana",
+     "nome": "Área urbana",
+     "nome_en": "Urban areas",
+     "valor": 177508417,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 177508417,
+       "rotulo": "Urbana",
+       "consulta": {
+        "tabela": 9923,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "1": "1"
+        }
+       }
+      }
+     ],
+     "pct": 87.41,
+     "pessoas": 887
+    },
+    {
+     "id": "rural",
+     "nome": "Área rural",
+     "nome_en": "Rural areas",
+     "valor": 25572339,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 25572339,
+       "rotulo": "Rural",
+       "consulta": {
+        "tabela": 9923,
+        "variavel": 93,
+        "periodo": "2022",
+        "classificacao": {
+         "1": "2"
+        }
+       }
+      }
+     ],
+     "pct": 12.59,
+     "pessoas": 128
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": []
+  },
+  {
+   "id": "trabalho",
+   "pesquisa": "PNAD Contínua trimestral",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 4092 / v1641",
+   "url": "https://apisidra.ibge.gov.br/values/t/4092/n1/all/v/1641/p/last%201/c629/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/4092/n1/all/v/1641/p/last%201/c629/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/5918/n1/all/v/606/p/202603/c58/all?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "trimestral",
+   "max_atraso_dias": 200,
+   "periodo": "202603",
+   "data_referencia": "2026-07-01",
+   "unidade": "mil pessoas",
+   "base": {
+    "nome": "População",
+    "nome_en": "Population",
+    "valor": 213706,
+    "rotulo": "Total",
+    "consulta": {
+     "tabela": 5918,
+     "variavel": 606,
+     "periodo": "202603",
+     "classificacao": {
+      "58": "95253"
+     }
+    }
+   },
+   "diferenca_arredondamento": 0,
+   "grupos": [
+    {
+     "id": "ocupados",
+     "nome": "Ocupados",
+     "nome_en": "Employed",
+     "valor": 103638,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 103638,
+       "rotulo": "Força de trabalho - ocupada",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32387"
+        }
+       }
+      }
+     ],
+     "pct": 48.5,
+     "pessoas": 492
+    },
+    {
+     "id": "desocupados",
+     "nome": "Desocupados (procuram trabalho)",
+     "nome_en": "Unemployed (looking for work)",
+     "valor": 5628,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 5628,
+       "rotulo": "Força de trabalho - desocupada",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32446"
+        }
+       }
+      }
+     ],
+     "pct": 2.63,
+     "pessoas": 27
+    },
+    {
+     "id": "fora_forca",
+     "nome": "Fora da força de trabalho",
+     "nome_en": "Outside the labor force",
+     "valor": 66463,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 66463,
+       "rotulo": "Fora da força de trabalho",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32447"
+        }
+       }
+      }
+     ],
+     "pct": 31.1,
+     "pessoas": 316
+    },
+    {
+     "id": "menores_14",
+     "nome": "Menores de 14 anos",
+     "nome_en": "Under 14",
+     "valor": 37977,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 37977,
+       "rotulo": "0 a 13 anos",
+       "consulta": {
+        "tabela": 5918,
+        "variavel": 606,
+        "periodo": "202603",
+        "classificacao": {
+         "58": "40288"
+        }
+       }
+      }
+     ],
+     "pct": 17.77,
+     "pessoas": 180
+    }
+   ],
+   "fora_da_base": [],
+   "apoio": [
+    {
+     "id": "participacao",
+     "nome": "Taxa de participação na força de trabalho (14 anos ou mais)",
+     "nome_en": "Labor force participation rate (14 and over)",
+     "unidade": "%",
+     "valor": 62.2,
+     "derivado": true,
+     "formula": "100 * (ocupados + desocupados) / pessoas de 14 anos ou mais"
+    },
+    {
+     "id": "pop_14_mais",
+     "nome": "Pessoas de 14 anos ou mais",
+     "nome_en": "People aged 14 and over",
+     "unidade": "mil pessoas",
+     "codigo": "SIDRA 4092 / v1641",
+     "valor": 175729,
+     "rotulo": "Total",
+     "consulta": {
+      "tabela": 4092,
+      "variavel": 1641,
+      "periodo": "202603",
+      "classificacao": {
+       "629": "32385"
+      }
+     }
+    }
+   ],
+   "codigo_extra": "SIDRA 5918 / v606 (população e menores de 14 anos)"
+  },
+  {
+   "id": "setor",
+   "pesquisa": "PNAD Contínua trimestral",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 5434 / v4090",
+   "url": "https://apisidra.ibge.gov.br/values/t/5434/n1/all/v/4090/p/202603/c888/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/4092/n1/all/v/1641/p/last%201/c629/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/5918/n1/all/v/606/p/202603/c58/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/8529/n1/all/v/12466/p/202603?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/5434/n1/all/v/4090/p/202603/c888/all?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "trimestral",
+   "max_atraso_dias": 200,
+   "periodo": "202603",
+   "data_referencia": "2026-07-01",
+   "unidade": "mil pessoas",
+   "base": {
+    "nome": "Ocupados",
+    "nome_en": "Employed",
+    "valor": 103638,
+    "rotulo": "Total",
+    "consulta": {
+     "tabela": 5434,
+     "variavel": 4090,
+     "periodo": "202603",
+     "classificacao": {
+      "888": "47946"
+     }
+    }
+   },
+   "diferenca_arredondamento": 1,
+   "grupos": [
+    {
+     "id": "servicos",
+     "nome": "Comércio e serviços",
+     "nome_en": "Trade and services",
+     "valor": 74811,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 19274,
+       "rotulo": "Comércio, reparação de veículos automotores e motocicletas",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "47950"
+        }
+       }
+      },
+      {
+       "valor": 6362,
+       "rotulo": "Transporte, armazenagem e correio",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "56622"
+        }
+       }
+      },
+      {
+       "valor": 5516,
+       "rotulo": "Alojamento e alimentação",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "56623"
+        }
+       }
+      },
+      {
+       "valor": 13254,
+       "rotulo": "Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "56624"
+        }
+       }
+      },
+      {
+       "valor": 19480,
+       "rotulo": "Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "60032"
+        }
+       }
+      },
+      {
+       "valor": 5467,
+       "rotulo": "Outros serviços",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "56627"
+        }
+       }
+      },
+      {
+       "valor": 5458,
+       "rotulo": "Serviços domésticos",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "56628"
+        }
+       }
+      }
+     ],
+     "pct": 72.18,
+     "pessoas": 355
+    },
+    {
+     "id": "industria",
+     "nome": "Indústria e construção",
+     "nome_en": "Industry and construction",
+     "valor": 20822,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 13149,
+       "rotulo": "Indústria geral",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "47948"
+        }
+       }
+      },
+      {
+       "valor": 7673,
+       "rotulo": "Construção",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "47949"
+        }
+       }
+      }
+     ],
+     "pct": 20.09,
+     "pessoas": 99
+    },
+    {
+     "id": "agro",
+     "nome": "Agropecuária",
+     "nome_en": "Agriculture",
+     "valor": 7964,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 7964,
+       "rotulo": "Agricultura, pecuária, produção florestal, pesca e aquicultura",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "47947"
+        }
+       }
+      }
+     ],
+     "pct": 7.68,
+     "pessoas": 38
+    },
+    {
+     "id": "mal_definidas",
+     "nome": "Atividades mal definidas",
+     "nome_en": "Ill-defined activities",
+     "valor": 40,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 40,
+       "rotulo": "Atividades mal definidas",
+       "consulta": {
+        "tabela": 5434,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "888": "60033"
+        }
+       }
+      }
+     ],
+     "pct": 0.04,
+     "pessoas": 0,
+     "menos_de_uma_unidade": true
+    }
+   ],
+   "fora_da_base": [
+    {
+     "id": "desocupados",
+     "nome": "Desocupados (procuram trabalho)",
+     "nome_en": "Unemployed (looking for work)",
+     "valor": 5628,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 5628,
+       "rotulo": "Força de trabalho - desocupada",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32446"
+        }
+       }
+      }
+     ],
+     "pessoas": 27
+    },
+    {
+     "id": "fora_forca",
+     "nome": "Fora da força de trabalho",
+     "nome_en": "Outside the labor force",
+     "valor": 66463,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 66463,
+       "rotulo": "Fora da força de trabalho",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32447"
+        }
+       }
+      }
+     ],
+     "pessoas": 316
+    },
+    {
+     "id": "menores_14",
+     "nome": "Menores de 14 anos",
+     "nome_en": "Under 14",
+     "valor": 37977,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 37977,
+       "rotulo": "0 a 13 anos",
+       "consulta": {
+        "tabela": 5918,
+        "variavel": 606,
+        "periodo": "202603",
+        "classificacao": {
+         "58": "40288"
+        }
+       }
+      }
+     ],
+     "pessoas": 180
+    }
+   ],
+   "apoio": [
+    {
+     "id": "informalidade",
+     "nome": "Taxa de informalidade dos ocupados",
+     "nome_en": "Informality rate among the employed",
+     "unidade": "%",
+     "codigo": "SIDRA 8529 / v12466",
+     "valor": 37.5,
+     "rotulo": null,
+     "consulta": {
+      "tabela": 8529,
+      "variavel": 12466,
+      "periodo": "202603",
+      "classificacao": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "vinculo",
+   "pesquisa": "PNAD Contínua trimestral",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 4097 / v4090",
+   "url": "https://apisidra.ibge.gov.br/values/t/4097/n1/all/v/4090/p/202603/c11913/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/4092/n1/all/v/1641/p/last%201/c629/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/5918/n1/all/v/606/p/202603/c58/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/4097/n1/all/v/4090/p/202603/c11913/all?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "trimestral",
+   "max_atraso_dias": 200,
+   "periodo": "202603",
+   "data_referencia": "2026-07-01",
+   "unidade": "mil pessoas",
+   "base": {
+    "nome": "Ocupados",
+    "nome_en": "Employed",
+    "valor": 103638,
+    "rotulo": "Total",
+    "consulta": {
+     "tabela": 4097,
+     "variavel": 4090,
+     "periodo": "202603",
+     "classificacao": {
+      "11913": "96165"
+     }
+    }
+   },
+   "diferenca_arredondamento": -1,
+   "grupos": [
+    {
+     "id": "privado_com_carteira",
+     "nome": "Empregado do setor privado com carteira",
+     "nome_en": "Private-sector employee with a formal contract",
+     "valor": 39413,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 39413,
+       "rotulo": "Empregado no setor privado, exclusive trabalhador doméstico - com carteira de trabalho assinada",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "31722"
+        }
+       }
+      }
+     ],
+     "pct": 38.03,
+     "pessoas": 187
+    },
+    {
+     "id": "conta_propria",
+     "nome": "Conta própria",
+     "nome_en": "Self-employed",
+     "valor": 26122,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 26122,
+       "rotulo": "Conta própria",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "96171"
+        }
+       }
+      }
+     ],
+     "pct": 25.21,
+     "pessoas": 124
+    },
+    {
+     "id": "privado_sem_carteira",
+     "nome": "Empregado do setor privado sem carteira",
+     "nome_en": "Private-sector employee without a formal contract",
+     "valor": 13737,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 13737,
+       "rotulo": "Empregado no setor privado, exclusive trabalhador doméstico - sem carteira de trabalho assinada",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "31723"
+        }
+       }
+      }
+     ],
+     "pct": 13.25,
+     "pessoas": 65
+    },
+    {
+     "id": "setor_publico",
+     "nome": "Empregado do setor público",
+     "nome_en": "Public-sector employee",
+     "valor": 13162,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 13162,
+       "rotulo": "Empregado no setor público",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "31727"
+        }
+       }
+      }
+     ],
+     "pct": 12.7,
+     "pessoas": 63
+    },
+    {
+     "id": "domestico",
+     "nome": "Trabalhador doméstico",
+     "nome_en": "Domestic worker",
+     "valor": 5411,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 5411,
+       "rotulo": "Trabalhador doméstico",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "31724"
+        }
+       }
+      }
+     ],
+     "pct": 5.22,
+     "pessoas": 26
+    },
+    {
+     "id": "empregador",
+     "nome": "Empregador",
+     "nome_en": "Employer",
+     "valor": 4493,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 4493,
+       "rotulo": "Empregador",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "96170"
+        }
+       }
+      }
+     ],
+     "pct": 4.34,
+     "pessoas": 21
+    },
+    {
+     "id": "familiar",
+     "nome": "Trabalhador familiar auxiliar",
+     "nome_en": "Contributing family worker",
+     "valor": 1301,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 1301,
+       "rotulo": "Trabalhador familiar auxiliar",
+       "consulta": {
+        "tabela": 4097,
+        "variavel": 4090,
+        "periodo": "202603",
+        "classificacao": {
+         "11913": "31731"
+        }
+       }
+      }
+     ],
+     "pct": 1.26,
+     "pessoas": 6
+    }
+   ],
+   "fora_da_base": [
+    {
+     "id": "desocupados",
+     "nome": "Desocupados (procuram trabalho)",
+     "nome_en": "Unemployed (looking for work)",
+     "valor": 5628,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 5628,
+       "rotulo": "Força de trabalho - desocupada",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32446"
+        }
+       }
+      }
+     ],
+     "pessoas": 27
+    },
+    {
+     "id": "fora_forca",
+     "nome": "Fora da força de trabalho",
+     "nome_en": "Outside the labor force",
+     "valor": 66463,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 66463,
+       "rotulo": "Fora da força de trabalho",
+       "consulta": {
+        "tabela": 4092,
+        "variavel": 1641,
+        "periodo": "202603",
+        "classificacao": {
+         "629": "32447"
+        }
+       }
+      }
+     ],
+     "pessoas": 316
+    },
+    {
+     "id": "menores_14",
+     "nome": "Menores de 14 anos",
+     "nome_en": "Under 14",
+     "valor": 37977,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 37977,
+       "rotulo": "0 a 13 anos",
+       "consulta": {
+        "tabela": 5918,
+        "variavel": 606,
+        "periodo": "202603",
+        "classificacao": {
+         "58": "40288"
+        }
+       }
+      }
+     ],
+     "pessoas": 180
+    }
+   ],
+   "apoio": []
+  },
+  {
+   "id": "renda",
+   "tipo": "percentis",
+   "pesquisa": "PNAD Contínua anual",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 7438 / v10769",
+   "url": "https://apisidra.ibge.gov.br/values/t/7438/n1/all/v/10769/p/last%201/c1019/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/7438/n1/all/v/10769/p/last%201/c1019/all?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "anual",
+   "max_atraso_dias": 1000,
+   "periodo": "2025",
+   "data_referencia": "2025-01-01",
+   "unidade": "R$ por pessoa do domicílio, por mês",
+   "nota": "Limite superior de cada classe de percentual das pessoas, em ordem crescente de rendimento domiciliar per capita, a preços médios do ano.",
+   "pontos": [
+    {
+     "p": 5,
+     "valor": 299,
+     "rotulo": "P5",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49259"
+      }
+     }
+    },
+    {
+     "p": 10,
+     "valor": 451,
+     "rotulo": "P10",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49260"
+      }
+     }
+    },
+    {
+     "p": 20,
+     "valor": 694,
+     "rotulo": "P20",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49261"
+      }
+     }
+    },
+    {
+     "p": 30,
+     "valor": 906,
+     "rotulo": "P30",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49262"
+      }
+     }
+    },
+    {
+     "p": 40,
+     "valor": 1154,
+     "rotulo": "P40",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49263"
+      }
+     }
+    },
+    {
+     "p": 50,
+     "valor": 1490,
+     "rotulo": "P50",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49264"
+      }
+     }
+    },
+    {
+     "p": 60,
+     "valor": 1697,
+     "rotulo": "P60",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49265"
+      }
+     }
+    },
+    {
+     "p": 70,
+     "valor": 2158,
+     "rotulo": "P70",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49266"
+      }
+     }
+    },
+    {
+     "p": 80,
+     "valor": 2958,
+     "rotulo": "P80",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49267"
+      }
+     }
+    },
+    {
+     "p": 90,
+     "valor": 4609,
+     "rotulo": "P90",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49268"
+      }
+     }
+    },
+    {
+     "p": 95,
+     "valor": 6900,
+     "rotulo": "P95",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49269"
+      }
+     }
+    },
+    {
+     "p": 99,
+     "valor": 15214,
+     "rotulo": "P99",
+     "consulta": {
+      "tabela": 7438,
+      "variavel": 10769,
+      "periodo": "2025",
+      "classificacao": {
+       "1019": "49270"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "escolaridade",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 10061 / v2667",
+   "url": "https://apisidra.ibge.gov.br/values/t/10061/n1/all/v/2667/p/2022/c1568/all/c58/108866/c2/6794/c86/95251?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/10061/n1/all/v/2667/p/2022/c1568/all/c58/108866/c2/6794/c86/95251?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/all/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "Pessoas de 25 anos ou mais",
+    "nome_en": "People aged 25 and over",
+    "valor": 133108020,
+    "rotulo": "Total / 25 anos ou mais / Total / Total",
+    "consulta": {
+     "tabela": 10061,
+     "variavel": 2667,
+     "periodo": "2022",
+     "classificacao": {
+      "1568": "120704",
+      "58": "108866",
+      "2": "6794",
+      "86": "95251"
+     }
+    }
+   },
+   "diferenca_arredondamento": -1,
+   "grupos": [
+    {
+     "id": "sem_fundamental",
+     "nome": "Sem instrução ou fundamental incompleto",
+     "nome_en": "No schooling or incomplete primary",
+     "valor": 46912823,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 46912823,
+       "rotulo": "Sem instrução e fundamental incompleto / 25 anos ou mais / Total / Total",
+       "consulta": {
+        "tabela": 10061,
+        "variavel": 2667,
+        "periodo": "2022",
+        "classificacao": {
+         "1568": "9493",
+         "58": "108866",
+         "2": "6794",
+         "86": "95251"
+        }
+       }
+      }
+     ],
+     "pct": 35.24,
+     "pessoas": 235
+    },
+    {
+     "id": "fundamental",
+     "nome": "Fundamental completo ou médio incompleto",
+     "nome_en": "Primary complete or incomplete secondary",
+     "valor": 18666167,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 18666167,
+       "rotulo": "Fundamental completo e médio incompleto / 25 anos ou mais / Total / Total",
+       "consulta": {
+        "tabela": 10061,
+        "variavel": 2667,
+        "periodo": "2022",
+        "classificacao": {
+         "1568": "9494",
+         "58": "108866",
+         "2": "6794",
+         "86": "95251"
+        }
+       }
+      }
+     ],
+     "pct": 14.02,
+     "pessoas": 93
+    },
+    {
+     "id": "medio",
+     "nome": "Médio completo ou superior incompleto",
+     "nome_en": "Secondary complete or incomplete higher education",
+     "valor": 43044784,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 43044784,
+       "rotulo": "Médio completo e superior incompleto / 25 anos ou mais / Total / Total",
+       "consulta": {
+        "tabela": 10061,
+        "variavel": 2667,
+        "periodo": "2022",
+        "classificacao": {
+         "1568": "9495",
+         "58": "108866",
+         "2": "6794",
+         "86": "95251"
+        }
+       }
+      }
+     ],
+     "pct": 32.34,
+     "pessoas": 215
+    },
+    {
+     "id": "superior",
+     "nome": "Superior completo",
+     "nome_en": "Higher education complete",
+     "valor": 24484247,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 24484247,
+       "rotulo": "Superior completo / 25 anos ou mais / Total / Total",
+       "consulta": {
+        "tabela": 10061,
+        "variavel": 2667,
+        "periodo": "2022",
+        "classificacao": {
+         "1568": "99713",
+         "58": "108866",
+         "2": "6794",
+         "86": "95251"
+        }
+       }
+      }
+     ],
+     "pct": 18.39,
+     "pessoas": 122
+    }
+   ],
+   "fora_da_base": [
+    {
+     "id": "menores_25",
+     "nome": "Menores de 25 anos",
+     "nome_en": "Under 25",
+     "valor": 69972736,
+     "derivado": true,
+     "formula": "populacao residente (SIDRA 9514) menos a base do recorte",
+     "partes": [],
+     "conferencia_pela_idade": 69971666,
+     "pessoas": 350
+    }
+   ],
+   "apoio": []
+  },
+  {
+   "id": "internet",
+   "pesquisa": "PNAD Contínua anual",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 6793 / v140",
+   "url": "https://apisidra.ibge.gov.br/values/t/6793/n1/all/v/140/p/last%201/c1/6795/c2/6794/c422/all?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/6793/n1/all/v/140/p/last%201/c1/6795/c2/6794/c422/all?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/6407/n1/all/v/606/p/2025/c2/6794/c58/all?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "anual",
+   "max_atraso_dias": 1000,
+   "periodo": "2025",
+   "data_referencia": "2025-01-01",
+   "unidade": "mil pessoas",
+   "base": {
+    "nome": "Pessoas de 10 anos ou mais",
+    "nome_en": "People aged 10 and over",
+    "valor": 186432,
+    "rotulo": "Total / Total / Total",
+    "consulta": {
+     "tabela": 6793,
+     "variavel": 140,
+     "periodo": "2025",
+     "classificacao": {
+      "1": "6795",
+      "2": "6794",
+      "422": "10979"
+     }
+    }
+   },
+   "diferenca_arredondamento": -1,
+   "grupos": [
+    {
+     "id": "usaram",
+     "nome": "Usaram a internet nos últimos três meses",
+     "nome_en": "Used the internet in the last three months",
+     "valor": 168736,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 168736,
+       "rotulo": "Total / Total / Utilizaram internet",
+       "consulta": {
+        "tabela": 6793,
+        "variavel": 140,
+        "periodo": "2025",
+        "classificacao": {
+         "1": "6795",
+         "2": "6794",
+         "422": "48578"
+        }
+       }
+      }
+     ],
+     "pct": 90.51,
+     "pessoas": 803
+    },
+    {
+     "id": "nao_usaram",
+     "nome": "Não usaram",
+     "nome_en": "Did not use it",
+     "valor": 17697,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 17697,
+       "rotulo": "Total / Total / Não utilizaram internet",
+       "consulta": {
+        "tabela": 6793,
+        "variavel": 140,
+        "periodo": "2025",
+        "classificacao": {
+         "1": "6795",
+         "2": "6794",
+         "422": "48579"
+        }
+       }
+      }
+     ],
+     "pct": 9.49,
+     "pessoas": 84
+    }
+   ],
+   "fora_da_base": [
+    {
+     "id": "menores_10",
+     "nome": "Menores de 10 anos",
+     "nome_en": "Under 10",
+     "valor": 26885,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 12631,
+       "rotulo": "Total / 0 a 4 anos",
+       "consulta": {
+        "tabela": 6407,
+        "variavel": 606,
+        "periodo": "2025",
+        "classificacao": {
+         "2": "6794",
+         "58": "1140"
+        }
+       }
+      },
+      {
+       "valor": 14254,
+       "rotulo": "Total / 5 a 9 anos",
+       "consulta": {
+        "tabela": 6407,
+        "variavel": 606,
+        "periodo": "2025",
+        "classificacao": {
+         "2": "6794",
+         "58": "1141"
+        }
+       }
+      }
+     ],
+     "pessoas": 128
+    }
+   ],
+   "apoio": [],
+   "codigo_extra": "SIDRA 6407 / v606 (menores de 10 anos)"
+  },
+  {
+   "id": "religiao",
+   "pesquisa": "Censo Demográfico 2022",
+   "fonte": "IBGE (SIDRA)",
+   "codigo": "SIDRA 9537 / v140",
+   "url": "https://apisidra.ibge.gov.br/values/t/9537/n1/all/v/140/p/2022/c133/all/c2/6794/c58/95253?formato=json",
+   "urls": [
+    "https://apisidra.ibge.gov.br/values/t/9537/n1/all/v/140/p/2022/c133/all/c2/6794/c58/95253?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/100362/c286/113635?formato=json",
+    "https://apisidra.ibge.gov.br/values/t/9514/n1/all/v/93/p/2022/c2/6794/c287/all/c286/113635?formato=json"
+   ],
+   "licenca": "IBGE: uso livre com citacao da fonte",
+   "frequencia": "decenal",
+   "max_atraso_dias": 5000,
+   "periodo": "2022",
+   "data_referencia": "2022-08-01",
+   "unidade": "pessoas",
+   "base": {
+    "nome": "Pessoas de 10 anos ou mais",
+    "nome_en": "People aged 10 and over",
+    "valor": 176600150,
+    "rotulo": "Total / Total / Total",
+    "consulta": {
+     "tabela": 9537,
+     "variavel": 140,
+     "periodo": "2022",
+     "classificacao": {
+      "133": "95278",
+      "2": "6794",
+      "58": "95253"
+     }
+    }
+   },
+   "diferenca_arredondamento": -1,
+   "grupos": [
+    {
+     "id": "catolica",
+     "nome": "Católica apostólica romana",
+     "nome_en": "Roman Catholic",
+     "valor": 100216153,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 100216153,
+       "rotulo": "Católica Apostólica Romana / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "95263",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 56.75,
+     "pessoas": 501
+    },
+    {
+     "id": "evangelicas",
+     "nome": "Evangélicas",
+     "nome_en": "Evangelical",
+     "valor": 47418024,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 47418024,
+       "rotulo": "Evangélicas / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "95277",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 26.85,
+     "pessoas": 237
+    },
+    {
+     "id": "sem_religiao",
+     "nome": "Sem religião",
+     "nome_en": "No religion",
+     "valor": 16385342,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 16385342,
+       "rotulo": "Sem religião / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "2836",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 9.28,
+     "pessoas": 82
+    },
+    {
+     "id": "outras",
+     "nome": "Outras religiosidades",
+     "nome_en": "Other religions",
+     "valor": 7079101,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 7079101,
+       "rotulo": "Outras religiosidades / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "95275",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 4.01,
+     "pessoas": 36
+    },
+    {
+     "id": "espirita",
+     "nome": "Espírita",
+     "nome_en": "Spiritist",
+     "valor": 3257455,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 3257455,
+       "rotulo": "Espírita / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "2826",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 1.84,
+     "pessoas": 16
+    },
+    {
+     "id": "umbanda_candomble",
+     "nome": "Umbanda e candomblé",
+     "nome_en": "Umbanda and Candomblé",
+     "valor": 1849824,
+     "derivado": false,
+     "partes": [
+      {
+       "valor": 1849824,
+       "rotulo": "Umbanda e Candomblé / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "2827",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 1.05,
+     "pessoas": 9
+    },
+    {
+     "id": "demais",
+     "nome": "Tradições indígenas, não sabe e sem declaração",
+     "nome_en": "Indigenous traditions, unknown and not declared",
+     "valor": 394252,
+     "derivado": true,
+     "partes": [
+      {
+       "valor": 99425,
+       "rotulo": "Tradições indígenas / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "95274",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      },
+      {
+       "valor": 95355,
+       "rotulo": "Não sabe / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "12890",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      },
+      {
+       "valor": 199472,
+       "rotulo": "Sem declaração / Total / Total",
+       "consulta": {
+        "tabela": 9537,
+        "variavel": 140,
+        "periodo": "2022",
+        "classificacao": {
+         "133": "2837",
+         "2": "6794",
+         "58": "95253"
+        }
+       }
+      }
+     ],
+     "pct": 0.22,
+     "pessoas": 2
+    }
+   ],
+   "fora_da_base": [
+    {
+     "id": "menores_10",
+     "nome": "Menores de 10 anos",
+     "nome_en": "Under 10",
+     "valor": 26480606,
+     "derivado": true,
+     "formula": "populacao residente (SIDRA 9514) menos a base do recorte",
+     "partes": [],
+     "conferencia_pela_idade": 26454300,
+     "pessoas": 132
+    }
+   ],
+   "apoio": []
+  }
+ ],
+ "coletado_em": "2026-12-08T09:02:40+00:00",
+ "atualizado_em": "2026-12-08T09:02:40+00:00"
+}

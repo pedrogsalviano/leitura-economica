@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gente — Leitura Econômica</title>
+<meta name="description" content="Quem são os brasileiros por trás dos números da economia: população, trabalho e onde moram, com dados do IBGE.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1645" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M0 22 L11 22 C24 22 22 7 16 7 C10 7 8 22 21 22 L32 22%27 fill=%27none%27 stroke=%27%231a2a86%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("le-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/gente.css">
+<script type="module" src="assets/gente.js"></script>
+</head>
+<body>
+<a class="pular" href="#conteudo" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-linha">
+    <a class="marca" href="./">Leitura Econômica<svg class="marca-linha" viewBox="0 0 400 16" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><path d="M0 14.5 L363.25 14.5 C376.9 14.5 375.33 1.9 368.5 1.9 C361.67 1.9 360.1 14.5 373.75 14.5 L400 14.5"/></svg></a>
+    <nav class="areas" aria-label="Áreas do site" data-aria-pt="Áreas do site" data-aria-en="Site areas">
+      <a href="./" data-pt="Painel" data-en="Dashboard">Painel</a>
+      <a href="./gente.html" aria-current="page" data-pt="Gente" data-en="People">Gente</a>
+    </nav>
+    <div class="topo-acoes">
+      <a class="elo so-largo" href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a>
+      <button type="button" id="b-tema" data-pt="Escuro" data-en="Dark" aria-label="Mudar para o tema escuro" data-aria-pt="Mudar para o tema escuro" data-aria-en="Switch to dark theme">Escuro</button>
+      <button type="button" id="b-idioma" lang="en" data-pt="English" data-en="Português" aria-label="Switch language" data-aria-pt="Switch to English" data-aria-en="Mudar para português">English</button>
+    </div>
+  </div>
+  <details class="menu" id="menu">
+    <summary data-pt="Temas" data-en="Topics">Temas</summary>
+    <nav aria-label="Temas" data-aria-pt="Temas" data-aria-en="Topics">
+      <a href="#p-populacao" data-pt="População" data-en="Population">População</a>
+      <a href="#p-sexo" data-pt="Sexo" data-en="Sex">Sexo</a>
+      <a href="#p-idade" data-pt="Idade" data-en="Age">Idade</a>
+      <a href="#p-cor" data-pt="Cor ou raça" data-en="Color or race">Cor ou raça</a>
+      <a href="#p-situacao" data-pt="Cidade ou campo" data-en="Town or country">Cidade ou campo</a>
+      <a href="#p-trabalho" data-pt="Trabalho" data-en="Work">Trabalho</a>
+      <a href="#p-setor" data-pt="Setores" data-en="Sectors">Setores</a>
+      <a href="#p-renda" data-pt="Renda" data-en="Income">Renda</a>
+      <a href="#p-escolaridade" data-pt="Escolaridade" data-en="Schooling">Escolaridade</a>
+      <a href="#p-internet" data-pt="Internet" data-en="Internet">Internet</a>
+      <a href="#p-religiao" data-pt="Religião" data-en="Religion">Religião</a>
+      <a href="#p-cidades" data-pt="Cidades" data-en="Cities">Cidades</a>
+    </nav>
+  </details>
+</header>
+<main id="conteudo">
+  <section class="gente-abre">
+    <p class="kicker" data-pt="Gente" data-en="People">Gente</p>
+    <h1 data-pt="Quem faz a economia" data-en="Who makes the economy">Quem faz a economia</h1>
+    <p data-pt="Por trás de cada número do painel há pessoas. Role a página: as mesmas pessoas se reorganizam para responder a uma pergunta de cada vez."
+       data-en="Behind every figure on the dashboard there are people. Scroll down: the same people rearrange themselves to answer one question at a time.">Por trás de cada número do painel há pessoas. Role a página: as mesmas pessoas se reorganizam para responder a uma pergunta de cada vez.</p>
+  </section>
+
+  <div class="gente-cena">
+    <div class="gente-palco" id="palco" tabindex="0" role="group" aria-label="Mapa. Setas giram, mais e menos aproximam, zero volta." data-aria-pt="Mapa. Setas giram, mais e menos aproximam, zero volta." data-aria-en="Map. Arrow keys rotate, plus and minus zoom, zero resets.">
+      <canvas id="globo" aria-hidden="true"></canvas>
+      <div class="gente-zoom" role="group" aria-label="Aproximação do mapa" data-aria-pt="Aproximação do mapa" data-aria-en="Map zoom">
+        <button type="button" class="mini" id="z-mais" aria-label="Aproximar" data-aria-pt="Aproximar" data-aria-en="Zoom in">+</button>
+        <button type="button" class="mini" id="z-menos" aria-label="Afastar" data-aria-pt="Afastar" data-aria-en="Zoom out">−</button>
+        <button type="button" class="mini" id="z-volta" data-pt="voltar" data-en="reset" aria-label="Voltar à vista da seção" data-aria-pt="Voltar à vista da seção" data-aria-en="Back to the section view">voltar</button>
+        <button type="button" class="mini" id="z-png" data-pt="Baixar PNG" data-en="Download PNG">Baixar PNG</button>
+      </div>
+      <p class="gente-dica" data-pt="arraste para girar · + para aproximar" data-en="drag to rotate · + to zoom in">arraste para girar · + para aproximar</p>
+    </div>
+    <div class="gente-passos" id="passos">
+      <p class="carregando" id="estado" role="status" data-pt="Carregando dados…" data-en="Loading data…">Carregando dados…</p>
+    </div>
+  </div>
+
+  <section class="gente-fim" id="fim"></section>
+</main>
+<footer>
+  <div class="dentro">
+    <strong>Leitura Econômica</strong> ·
+    <span data-pt="Painel público e gratuito. Dados de fontes oficiais; cálculos proprietários identificados." data-en="A free public dashboard. Data from official sources; proprietary estimates are labeled.">Painel público e gratuito. Dados de fontes oficiais; cálculos proprietários identificados.</span>
+    <a href="./" data-pt="Voltar ao painel" data-en="Back to the dashboard">Voltar ao painel</a> · <a href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a>
+  </div>
+</footer>
+</body>
+</html>
