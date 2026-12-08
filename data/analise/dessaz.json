@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.dessaz",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-07T23:05:49+00:00",
+ "gerado_em": "2026-12-08T21:29:58+00:00",
  "nome": "Inflação dessazonalizada e anualizada",
  "metodo": "STL robusto (período 12, janela sazonal 13) sobre a taxa mensal; ajuste concorrente (reestimado a cada coleta, então meses recentes podem ser revistos).",
  "nota": "docs/metodologia/01-dessazonalizacao.md",

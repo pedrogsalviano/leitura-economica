@@ -1,16 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-07T23:04:18+00:00",
+ "gerado_em": "2026-12-08T21:28:23+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-08T09:00:00-03:00",
-   "origem": "ibge",
-   "evento": "Pesquisa Mensal de Comércio",
-   "series": [
-    "br.pmc.mm_dessaz",
-    "br.pmc_ampliado.mm_dessaz"
-   ]
-  },
   {
    "quando": "2026-12-09T16:00:00-03:00",
    "origem": "fed",

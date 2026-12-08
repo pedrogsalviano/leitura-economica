@@ -12,13 +12,13 @@
  "licenca": "Dominio publico (governo federal dos EUA)",
  "verificacao_nome": "arquivo_oficial",
  "derivada": false,
- "data_referencia": "2026-12-07",
+ "data_referencia": "2026-12-08",
  "ultimo_valor": 4.37,
- "valor_anterior": 4.34,
- "coletado_em": "2026-12-07T23:04:18+00:00",
- "atualizado_em": "2026-12-07T23:04:18+00:00",
+ "valor_anterior": 4.37,
+ "coletado_em": "2026-12-08T21:28:23+00:00",
+ "atualizado_em": "2026-12-08T21:28:23+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 3483,
+ "n_observacoes": 3484,
  "observacoes": [
   ["2013-01-02", 0.08],
   ["2013-01-03", 0.08],
@@ -3502,6 +3502,7 @@
   ["2026-12-02", 4.33],
   ["2026-12-03", 4.34],
   ["2026-12-04", 4.34],
-  ["2026-12-07", 4.37]
+  ["2026-12-07", 4.37],
+  ["2026-12-08", 4.37]
  ]
 }

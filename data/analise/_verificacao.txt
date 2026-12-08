@@ -2,10 +2,10 @@ OK    12m IPCA = br.ipca.12m | analise 4.6284 x fonte 4.63
 OK    12m Núcleo MS = br.ipca.nucleo_ms.12m | analise 4.4062 x fonte 4.4062
 OK    12m Serviços = br.ipca.servicos.12m | analise 5.6521 x fonte 5.6521
 OK    fatores sazonais do IPCA somam ~0 em 5 anos | soma ajustada 24.97 x original 24.82
-OK    pre_10a x Anbima (2026-12-04) | nosso 14.761 x Anbima 14.688
-OK    real_10a x Anbima (2026-12-04) | nosso 7.464 x Anbima 7.411
-OK    implicita_10a x Anbima (2026-12-04) | nosso 6.790 x Anbima 6.775
-OK    pre_5a x Anbima (2026-12-04) | nosso 14.614 x Anbima 14.555
+OK    pre_10a x Anbima (2026-12-07) | nosso 14.726 x Anbima 14.685
+OK    real_10a x Anbima (2026-12-07) | nosso 7.457 x Anbima 7.415
+OK    implicita_10a x Anbima (2026-12-07) | nosso 6.765 x Anbima 6.768
+OK    pre_5a x Anbima (2026-12-07) | nosso 14.563 x Anbima 14.491
 OK    Copom R8/2026: método de um contrato (DI1F27) | simples 1.3 p.b. x publicado 0.8 p.b.
 OK    Taylor BR (média histórica, hiato HP) refeita | refeita 11.204 x publicada 11.2038
 OK    decomposição da dívida fecha | soma 5.410 x variação 5.410
