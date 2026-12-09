@@ -85,14 +85,16 @@ class Http:
     # -- chamadas ------------------------------------------------------------------------------
     def bytes(self, url: str, *, metodo: str = "GET", params=None, dados=None, json=None,
               cabecalhos=None, ttl: float = 0, aceitar_vazio: bool = False,
-              aceitar_status: tuple[int, ...] = (), timeout: float | None = None) -> bytes:
+              aceitar_status: tuple[int, ...] = (), timeout: float | None = None,
+              tentativas: int | None = None) -> bytes:
         chave = f"{metodo} {url} {sorted((params or {}).items())} {dados} {json}"
         em_cache = self._ler_cache(chave, ttl)
         if em_cache is not None:
             log.debug("cache: %s", url)
             return em_cache
         ultimo_erro: Exception | None = None
-        for tentativa in range(1, self.tentativas + 1):
+        total = tentativas or self.tentativas
+        for tentativa in range(1, total + 1):
             try:
                 self.chamadas += 1
                 r = self.sessao.request(metodo, url, params=params, data=dados, json=json,
@@ -113,12 +115,12 @@ class Http:
                 raise ErroFonte(str(e)) from None
             except (requests.RequestException, ErroFonte) as e:
                 ultimo_erro = e
-                if tentativa < self.tentativas:
+                if tentativa < total:
                     espera = self.espera_base * 2 ** (tentativa - 1) + random.uniform(0, 1)
                     log.warning("tentativa %d/%d falhou (%s); nova tentativa em %.0f s",
-                                tentativa, self.tentativas, e, espera)
+                                tentativa, total, e, espera)
                     self._dormir(espera)
-        raise ErroFonte(f"falhou apos {self.tentativas} tentativas: {ultimo_erro}")
+        raise ErroFonte(f"falhou apos {total} tentativas: {ultimo_erro}")
 
     def texto(self, url: str, *, codificacao: str = "utf-8", **kw) -> str:
         return self.bytes(url, **kw).decode(codificacao, errors="replace")

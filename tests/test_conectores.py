@@ -259,3 +259,25 @@ def test_nyfed(http_falso):
                                                  "targetRateFrom": 3.75, "targetRateTo": 4.0}]}})
     r = nyfed.coletar(h, [S("e", campo="percentRate"), S("t", campo="targetRateTo")], I, F)
     assert r["e"] == [("2026-12-03", 3.89)] and r["t"] == [("2026-12-03", 4.0)]
+
+
+def test_b3_fora_do_ar_nao_prende_a_coleta(http_falso):
+    """08/12/2026: a B3 não respondeu e cada arquivo esperou 4 x 300 s. Agora a primeira falha encerra
+    os pedidos à B3 daquela coleta (outros dias e curva de DI falham na hora) e a espera é curta."""
+    h = http_falso({"pesquisapregao": ErroFonte("Read timed out")})
+    r = b3.coletar(h, [S("ibov", indice="IBOV")], date(2026, 11, 20), F)
+    assert isinstance(r["ibov"], ErroFonte)
+    assert h.chamadas == 1                      # não insistiu nos outros dias
+    assert h.pedidos[0][1]["timeout"] == b3.TIMEOUT_S and h.pedidos[0][1]["tentativas"] == b3.TENTATIVAS
+    with pytest.raises(ErroFonte):
+        b3.curva_di(h, date(2026, 12, 4))
+    assert h.chamadas == 1                      # a curva de DI nem chegou a pedir
+
+
+def test_b3_teto_de_tempo(http_falso, monkeypatch):
+    h = http_falso({"pesquisapregao": _zip_duplo("BVBG.086.xml", PR)})
+    b3.curva_di(h, date(2026, 12, 4))
+    monkeypatch.setattr(b3.time, "monotonic", lambda: h._b3_estado["inicio"] + b3.ORCAMENTO_S + 1)
+    with pytest.raises(ErroFonte):
+        b3.curva_di(h, date(2026, 12, 4))
+    assert h.chamadas == 1

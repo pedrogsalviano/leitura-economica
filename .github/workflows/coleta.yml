@@ -35,7 +35,7 @@ concurrency:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     outputs:
       rodou: ${{ steps.decidir.outputs.rodar }}
     steps:
@@ -106,6 +106,7 @@ jobs:
         id: verificar
         if: steps.decidir.outputs.rodar == 'true'
         continue-on-error: true
+        timeout-minutes: 10   # uma fonte fora do ar não pode prender a gravação dos dados
         env:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
         run: python tests/verify_sources.py --n 30 --relatorio data/verificacao.json
