@@ -2,11 +2,11 @@ OK    12m IPCA = br.ipca.12m | analise 4.6284 x fonte 4.63
 OK    12m Núcleo MS = br.ipca.nucleo_ms.12m | analise 4.4062 x fonte 4.4062
 OK    12m Serviços = br.ipca.servicos.12m | analise 5.6521 x fonte 5.6521
 OK    fatores sazonais do IPCA somam ~0 em 5 anos | soma ajustada 24.97 x original 24.82
-OK    pre_10a x Anbima (2026-12-07) | nosso 14.726 x Anbima 14.685
-OK    real_10a x Anbima (2026-12-07) | nosso 7.457 x Anbima 7.415
-OK    implicita_10a x Anbima (2026-12-07) | nosso 6.765 x Anbima 6.768
-OK    pre_5a x Anbima (2026-12-07) | nosso 14.563 x Anbima 14.491
-OK    Copom R8/2026: método de um contrato (DI1F27) | simples 1.4 p.b. x publicado 1.5 p.b.
+OK    pre_10a x Anbima (2026-12-08) | nosso 14.820 x Anbima 14.774
+OK    real_10a x Anbima (2026-12-08) | nosso 7.534 x Anbima 7.445
+OK    implicita_10a x Anbima (2026-12-08) | nosso 6.775 x Anbima 6.821
+OK    pre_5a x Anbima (2026-12-08) | nosso 14.705 x Anbima 14.641
+FALHA Copom R1/2027: método de um contrato (DI1G27) | simples 21.6 p.b. x publicado 6.7 p.b.
 OK    Taylor BR (média histórica, hiato HP) refeita | refeita 11.204 x publicada 11.2038
 OK    decomposição da dívida fecha | soma 5.410 x variação 5.410
 OK    DBGG da análise = SGS 13762 | último valor da série oficial
@@ -14,4 +14,4 @@ OK    PCE núcleo 12m = índice do BEA | direto 3.261 x publicado 3.261
 OK    nowcast tem backtest com >= 30 trimestres | {'inicio_do_trimestre': 38, 'meio_do_trimestre': 38, 'fim_do_trimestre': 38, 'vespera_do_pib': 38}
 OK    nowcast bate o AR(1) em todos os horizontes | {'inicio_do_trimestre': (0.68, 0.77), 'meio_do_trimestre': (0.59, 0.72), 'fim_do_trimestre': (0.53, 0.72), 'vespera_do_pib': (0.49, 0.72)}
 
-15 de 15 conferem
+14 de 15 conferem

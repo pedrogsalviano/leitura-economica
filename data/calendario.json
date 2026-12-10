@@ -1,15 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-08T23:38:48+00:00",
+ "gerado_em": "2026-12-10T00:14:18+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-09T16:00:00-03:00",
-   "origem": "fed",
-   "evento": "FOMC Meeting",
-   "series": [
-    "us.fed.meta_max"
-   ]
-  },
   {
    "quando": "2026-12-10T09:00:00-03:00",
    "origem": "ibge",
