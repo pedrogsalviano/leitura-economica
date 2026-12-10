@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-10T00:16:43+00:00",
+ "gerado_em": "2026-12-10T03:26:15+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 1.0,
+   "segundos": 1.1,
    "data_referencia": "2026-11-01"
   },
   "compostos": {
    "situacao": "ok",
-   "segundos": 19.8,
+   "segundos": 16.2,
    "data_referencia": "2026-12-10"
   },
   "nowcast": {
@@ -18,17 +18,16 @@
   },
   "curvas": {
    "situacao": "ok",
-   "segundos": 5.9,
+   "segundos": 5.8,
    "data_referencia": "2026-12-08"
   },
   "copom": {
-   "situacao": "ok",
-   "segundos": 10.3,
-   "data_referencia": "2026-12-09"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('falhou apos 4 tentativas: HTTP 504 em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400')"
   },
   "taylor": {
    "situacao": "ok",
-   "segundos": 5.4,
+   "segundos": 1.5,
    "data_referencia": "2026-12-01"
   },
   "trabalho_fiscal": {

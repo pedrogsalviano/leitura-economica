@@ -1,4 +1,10 @@
 {
- "gerado_em": "2026-12-10T00:14:18+00:00",
- "alertas": []
+ "gerado_em": "2026-12-10T03:23:50+00:00",
+ "alertas": [
+  {
+   "serie": "analise.copom",
+   "tipo": "erro_analise",
+   "mensagem": "ErroFonte('falhou apos 4 tentativas: HTTP 504 em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400')"
+  }
+ ]
 }
