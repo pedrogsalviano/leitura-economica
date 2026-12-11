@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.copom",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-11T02:48:30+00:00",
+ "gerado_em": "2026-12-11T06:02:40+00:00",
  "nome": "Copom implícito na curva de DI",
  "metodo": "Meta Selic após cada reunião extraída das taxas de ajuste dos DI1 (B3) por mínimos quadrados no log do fator acumulado; CDI = meta + spread do dia; probabilidades entre os dois múltiplos de 25 p.b. vizinhos. Reuniões além da próxima podem ter data estimada (ver 'origem_data').",
  "nota": "docs/metodologia/05-copom-implicito.md",
@@ -20,7 +20,7 @@
   "variacao_pb": 6.8101,
   "acumulado_pb": 6.8101,
   "reuniao": "R1/2027",
-  "origem_data": "SGS 432 (BCB)",
+  "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
   "focus_mediana": 13.75,
   "probabilidades": {
    "manutenção": 0.7276,
@@ -38,7 +38,7 @@
    "variacao_pb": 6.8101,
    "acumulado_pb": 6.8101,
    "reuniao": "R1/2027",
-   "origem_data": "SGS 432 (BCB)",
+   "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.75
   },
   {

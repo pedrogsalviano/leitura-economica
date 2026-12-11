@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.trabalho_fiscal",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-11T02:48:35+00:00",
+ "gerado_em": "2026-12-11T06:02:46+00:00",
  "data_referencia": "2026-10-01",
  "nome": "Custo do trabalho e dinâmica da dívida",
  "nota": "docs/metodologia/07-custo-do-trabalho.md; docs/metodologia/08-fiscal.md",

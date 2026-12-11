@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.compostos",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-11T02:48:20+00:00",
+ "gerado_em": "2026-12-11T06:02:13+00:00",
  "nome": "Como está a economia e quão surpreendente tem sido",
  "metodo": "Escores-z vs. história desde 2013 (sem 2020-03 a 2021-06); média ponderada semanal (sexta-feira) com meia-vida de 6 semanas desde a divulgação; surpresas = realizado - mediana Focus da última pesquisa antes da divulgação, divididas pelo desvio histórico das surpresas, meia-vida de 4 semanas.",
  "nota": "docs/metodologia/02-compostos.md",
