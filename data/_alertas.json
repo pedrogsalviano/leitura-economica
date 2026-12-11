@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-10T03:23:50+00:00",
+ "gerado_em": "2026-12-11T02:46:24+00:00",
  "alertas": [
   {
-   "serie": "analise.copom",
-   "tipo": "erro_analise",
-   "mensagem": "ErroFonte('falhou apos 4 tentativas: HTTP 504 em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400')"
+   "serie": "br.ibcbr.dessaz",
+   "tipo": "desatualizada",
+   "mensagem": "ultimo dado e de 2026-09-01 (101 dias; limite 100)"
+  },
+  {
+   "serie": "br.ibcbr",
+   "tipo": "desatualizada",
+   "mensagem": "ultimo dado e de 2026-09-01 (101 dias; limite 100)"
   }
  ]
 }

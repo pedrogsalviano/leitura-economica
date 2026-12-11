@@ -15,9 +15,9 @@
  "data_referencia": "2026-07-01",
  "ultimo_valor": 198.03,
  "valor_anterior": 198.8,
- "coletado_em": "2026-12-10T03:23:50+00:00",
+ "coletado_em": "2026-12-11T02:46:24+00:00",
  "atualizado_em": "2026-12-05T21:08:17+00:00",
- "proxima_divulgacao": "2027-03-02T09:00:00-03:00",
+ "proxima_divulgacao": null,
  "n_observacoes": 55,
  "observacoes": [
   ["2013-01-01", 172.09],

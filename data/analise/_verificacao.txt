@@ -2,11 +2,11 @@ OK    12m IPCA = br.ipca.12m | analise 4.6284 x fonte 4.63
 OK    12m Núcleo MS = br.ipca.nucleo_ms.12m | analise 4.4062 x fonte 4.4062
 OK    12m Serviços = br.ipca.servicos.12m | analise 5.6521 x fonte 5.6521
 OK    fatores sazonais do IPCA somam ~0 em 5 anos | soma ajustada 24.97 x original 24.82
-OK    pre_10a x Anbima (2026-12-08) | nosso 14.820 x Anbima 14.774
-OK    real_10a x Anbima (2026-12-08) | nosso 7.534 x Anbima 7.445
-OK    implicita_10a x Anbima (2026-12-08) | nosso 6.775 x Anbima 6.821
-OK    pre_5a x Anbima (2026-12-08) | nosso 14.705 x Anbima 14.641
-FALHA Copom R1/2027: método de um contrato (DI1G27) | simples 21.6 p.b. x publicado 6.7 p.b.
+OK    pre_10a x Anbima (2026-12-09) | nosso 14.617 x Anbima 14.680
+OK    real_10a x Anbima (2026-12-09) | nosso 7.407 x Anbima 7.398
+OK    implicita_10a x Anbima (2026-12-09) | nosso 6.713 x Anbima 6.780
+OK    pre_5a x Anbima (2026-12-09) | nosso 14.545 x Anbima 14.524
+FALHA Copom R1/2027: método de um contrato (DI1G27) | simples 17.5 p.b. x publicado 6.8 p.b.
 OK    Taylor BR (média histórica, hiato HP) refeita | refeita 11.204 x publicada 11.2038
 OK    decomposição da dívida fecha | soma 5.410 x variação 5.410
 OK    DBGG da análise = SGS 13762 | último valor da série oficial

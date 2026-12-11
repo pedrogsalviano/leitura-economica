@@ -12,13 +12,13 @@
  "licenca": "derivada das series de origem",
  "verificacao_nome": "derivada",
  "derivada": true,
- "data_referencia": "2026-12-09",
- "ultimo_valor": 0.14,
- "valor_anterior": 0.18,
- "coletado_em": "2026-12-10T03:23:50+00:00",
- "atualizado_em": "2026-12-10T00:14:18+00:00",
+ "data_referencia": "2026-12-10",
+ "ultimo_valor": 0.15,
+ "valor_anterior": 0.14,
+ "coletado_em": "2026-12-11T02:46:24+00:00",
+ "atualizado_em": "2026-12-11T02:46:24+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 3485,
+ "n_observacoes": 3486,
  "observacoes": [
   ["2013-01-02", 1.59],
   ["2013-01-03", 1.65],
@@ -3504,6 +3504,7 @@
   ["2026-12-04", 0.22],
   ["2026-12-07", 0.22],
   ["2026-12-08", 0.18],
-  ["2026-12-09", 0.14]
+  ["2026-12-09", 0.14],
+  ["2026-12-10", 0.15]
  ]
 }

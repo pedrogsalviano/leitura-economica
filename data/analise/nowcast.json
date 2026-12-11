@@ -2,25 +2,25 @@
  "esquema": "1.0",
  "id": "analise.nowcast",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-10T03:25:16+00:00",
+ "gerado_em": "2026-12-11T02:48:21+00:00",
  "nome": "Nowcast do PIB do trimestre",
  "metodo": "Média de (a) equações-ponte por indicador e (b) fator dinâmico de frequência mista; meses faltantes completados por AR(2). Banda = ± RMSE do backtest no horizonte equivalente.",
  "nota": "docs/metodologia/03-nowcast-pib.md",
  "trimestre": "2026T4",
- "data_referencia": "2026-12-10",
- "nowcast_tt": 0.153,
- "nowcast_tt_anualizado": 0.6134,
+ "data_referencia": "2026-12-11",
+ "nowcast_tt": 0.1535,
+ "nowcast_tt_anualizado": 0.6155,
  "banda_pp": 0.5894,
  "componentes": {
   "pontes": {
    "ibcbr": 0.3064,
    "pim": 0.0525,
    "pmc": 0.3245,
-   "pms": 0.2965,
+   "pms": 0.2962,
    "caged": 0.249
   },
-  "ponte_media": 0.2458,
-  "dfm": 0.0602
+  "ponte_media": 0.2457,
+  "dfm": 0.0614
  },
  "meses_observados_no_trimestre": {
   "ibcbr": 0,

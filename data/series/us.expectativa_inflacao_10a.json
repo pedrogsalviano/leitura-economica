@@ -12,13 +12,13 @@
  "licenca": "Termos de uso do FRED",
  "verificacao_nome": "catalogo_fred",
  "derivada": false,
- "data_referencia": "2026-11-01",
- "ultimo_valor": 2.66630958,
- "valor_anterior": 2.73553113,
- "coletado_em": "2026-12-10T03:23:50+00:00",
- "atualizado_em": "2026-12-05T21:35:18+00:00",
+ "data_referencia": "2026-12-01",
+ "ultimo_valor": 2.70436429,
+ "valor_anterior": 2.66421053,
+ "coletado_em": "2026-12-11T02:46:24+00:00",
+ "atualizado_em": "2026-12-11T02:46:24+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 167,
+ "n_observacoes": 168,
  "observacoes": [
   ["2013-01-01", 1.4890559],
   ["2013-02-01", 1.5381946],
@@ -186,6 +186,7 @@
   ["2026-08-01", 2.4985705],
   ["2026-09-01", 2.58209608],
   ["2026-10-01", 2.73553113],
-  ["2026-11-01", 2.66630958]
+  ["2026-11-01", 2.66421053],
+  ["2026-12-01", 2.70436429]
  ]
 }

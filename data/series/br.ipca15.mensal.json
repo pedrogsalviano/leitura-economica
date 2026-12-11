@@ -15,9 +15,9 @@
  "data_referencia": "2026-11-01",
  "ultimo_valor": 0.22,
  "valor_anterior": 0.32,
- "coletado_em": "2026-12-10T03:23:50+00:00",
+ "coletado_em": "2026-12-11T02:46:24+00:00",
  "atualizado_em": "2026-12-05T21:21:34+00:00",
- "proxima_divulgacao": "2026-12-23T09:00:00-03:00",
+ "proxima_divulgacao": null,
  "n_observacoes": 167,
  "observacoes": [
   ["2013-01-01", 0.88],
