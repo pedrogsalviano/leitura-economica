@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "mercados",
- "gerado_em": "2026-12-11T06:00:01+00:00",
+ "gerado_em": "2026-12-12T02:39:03+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -17,13 +17,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-10",
-   "ultimo_valor": 5.7344,
-   "valor_anterior": 5.6853,
-   "coletado_em": "2026-12-11T06:00:01+00:00",
-   "atualizado_em": "2026-12-11T02:46:24+00:00",
+   "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.7407,
+   "valor_anterior": 5.7344,
+   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "atualizado_em": "2026-12-12T02:39:03+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3501,
+   "n_observacoes": 3502,
    "observacoes": [
     [
      "2013-01-02",
@@ -14028,6 +14028,10 @@
     [
      "2026-12-10",
      5.7344
+    ],
+    [
+     "2026-12-11",
+     5.7407
     ]
    ]
   },
@@ -14045,13 +14049,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-10",
-   "ultimo_valor": 5.7338,
-   "valor_anterior": 5.6847,
-   "coletado_em": "2026-12-11T06:00:01+00:00",
-   "atualizado_em": "2026-12-11T02:46:24+00:00",
+   "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.7401,
+   "valor_anterior": 5.7338,
+   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "atualizado_em": "2026-12-12T02:39:03+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3501,
+   "n_observacoes": 3502,
    "observacoes": [
     [
      "2013-01-02",
@@ -28056,6 +28060,10 @@
     [
      "2026-12-10",
      5.7338
+    ],
+    [
+     "2026-12-11",
+     5.7401
     ]
    ]
   },
@@ -28074,13 +28082,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir de ~45 dias antes da primeira coleta",
-   "data_referencia": "2026-12-10",
-   "ultimo_valor": 165566.43,
-   "valor_anterior": 168112.33,
-   "coletado_em": "2026-12-11T06:00:01+00:00",
-   "atualizado_em": "2026-12-11T02:46:24+00:00",
+   "data_referencia": "2026-12-11",
+   "ultimo_valor": 165174.38,
+   "valor_anterior": 165566.43,
+   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "atualizado_em": "2026-12-12T02:39:03+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 35,
+   "n_observacoes": 36,
    "observacoes": [
     [
      "2026-10-21",
@@ -28221,6 +28229,10 @@
     [
      "2026-12-10",
      165566.43
+    ],
+    [
+     "2026-12-11",
+     165174.38
     ]
    ]
   }

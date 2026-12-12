@@ -1,15 +1,4 @@
 {
- "gerado_em": "2026-12-11T06:00:01+00:00",
- "alertas": [
-  {
-   "serie": "br.ibcbr.dessaz",
-   "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-09-01 (101 dias; limite 100)"
-  },
-  {
-   "serie": "br.ibcbr",
-   "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-09-01 (101 dias; limite 100)"
-  }
- ]
+ "gerado_em": "2026-12-12T02:39:03+00:00",
+ "alertas": []
 }

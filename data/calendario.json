@@ -1,17 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-11T06:00:01+00:00",
+ "gerado_em": "2026-12-12T02:39:03+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-11T09:00:00-03:00",
-   "origem": "ibge",
-   "evento": "Índice Nacional de Preços ao Consumidor Amplo",
-   "series": [
-    "br.ipca.mensal",
-    "br.ipca.12m",
-    "br.inpc.mensal"
-   ]
-  },
   {
    "quando": "2026-12-14T08:25:00-03:00",
    "origem": "regra",
