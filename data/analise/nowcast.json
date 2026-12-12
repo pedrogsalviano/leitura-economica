@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.nowcast",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-12T02:42:12+00:00",
+ "gerado_em": "2026-12-12T06:01:44+00:00",
  "nome": "Nowcast do PIB do trimestre",
  "metodo": "Média de (a) equações-ponte por indicador e (b) fator dinâmico de frequência mista; meses faltantes completados por AR(2). Banda = ± RMSE do backtest no horizonte equivalente.",
  "nota": "docs/metodologia/03-nowcast-pib.md",

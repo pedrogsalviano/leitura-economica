@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-12T02:39:03+00:00",
+ "gerado_em": "2026-12-12T05:59:24+00:00",
  "indicadores": [
   {
    "rotulo": "PIB (t/t, com ajuste sazonal)",
@@ -13,7 +13,7 @@
    "frequencia": "trimestral",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 5932 / v6564",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": "2027-03-02T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -28,7 +28,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.caged.estoque",
    "codigo": "diferenca(br.caged.estoque)",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -43,7 +43,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 6381 / v4099",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": "2026-12-29T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -58,7 +58,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 1737 / v2265",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": "2027-01-12T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -73,7 +73,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 3065 / v1120",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": "2026-12-23T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -88,7 +88,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.ipca.nucleo_ms.mensal",
    "codigo": "acumulado_12m(br.ipca.nucleo_ms.mensal)",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -103,7 +103,7 @@
    "frequencia": "diaria",
    "fonte": "BCB (SGS)",
    "codigo": "SGS 432",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "catalogo_bcb"
   },
@@ -118,7 +118,7 @@
    "frequencia": "diaria",
    "fonte": "Anbima (ETTJ)",
    "codigo": "ETTJ PRE / vertice 2520 d.u.",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -133,7 +133,7 @@
    "frequencia": "diaria",
    "fonte": "Calculo proprietario sobre br.ettj.pre.10a, br.ettj.pre.2a",
    "codigo": "subtracao(br.ettj.pre.10a, br.ettj.pre.2a)",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -148,7 +148,7 @@
    "frequencia": "diaria",
    "fonte": "B3 (boletim diario, BVBG.087)",
    "codigo": "IR{aammdd}.zip / IBOV / ClsgPric",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -163,7 +163,7 @@
    "frequencia": "diaria",
    "fonte": "BCB (Olinda PTAX)",
    "codigo": "PTAX CotacaoDolarPeriodo / cotacaoVenda",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -178,7 +178,7 @@
    "frequencia": "mensal",
    "fonte": "BCB (SGS)",
    "codigo": "SGS 13762",
-   "coletado_em": "2026-12-12T02:39:03+00:00",
+   "coletado_em": "2026-12-12T05:59:24+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "catalogo_bcb"
   }
