@@ -1,4 +1,85 @@
 {
- "gerado_em": "2026-12-12T05:59:24+00:00",
- "alertas": []
+ "gerado_em": "2026-12-13T01:20:51+00:00",
+ "alertas": [
+  {
+   "serie": "br.selic.meta",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 432: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
+  {
+   "serie": "br.selic.diaria",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 11: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
+  {
+   "serie": "br.cdi.anualizado",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 4389: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
+  {
+   "serie": "br.selic.anualizada",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 1178: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
+  {
+   "serie": "br.igpm.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados"
+  },
+  {
+   "serie": "br.ipca.nucleo_ex0.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11427/dados"
+  },
+  {
+   "serie": "br.ipca.nucleo_ex2.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16121/dados"
+  },
+  {
+   "serie": "br.ipca.nucleo_ms.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados"
+  },
+  {
+   "serie": "br.ipca.nucleo_dp.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16122/dados"
+  },
+  {
+   "serie": "br.confianca.consumidor",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4393/dados"
+  },
+  {
+   "serie": "br.caged.estoque",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados"
+  },
+  {
+   "serie": "br.fiscal.primario_12m_pib",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados"
+  },
+  {
+   "serie": "br.fiscal.nominal_12m_pib",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5727/dados"
+  },
+  {
+   "serie": "br.fiscal.primario_mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4649/dados"
+  },
+  {
+   "serie": "br.pib.nominal_12m",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados"
+  },
+  {
+   "serie": "br.fiscal.dlsp_pib",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.copom",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-12T06:01:55+00:00",
+ "gerado_em": "2026-12-13T01:32:03+00:00",
  "nome": "Copom implícito na curva de DI",
  "metodo": "Meta Selic após cada reunião extraída das taxas de ajuste dos DI1 (B3) por mínimos quadrados no log do fator acumulado; CDI = meta + spread do dia; probabilidades entre os dois múltiplos de 25 p.b. vizinhos. Reuniões além da próxima podem ter data estimada (ver 'origem_data').",
  "nota": "docs/metodologia/05-copom-implicito.md",
@@ -114,20 +114,10 @@
  ],
  "backtest": {
   "n": 10,
-  "erro_medio_abs_implicito_pb": 2.8322,
+  "erro_medio_abs_implicito_pb": 2.9539,
   "erro_medio_abs_focus_pb": 2.5,
   "acerto_cenario_mais_provavel": 1.0,
   "reunioes": [
-   {
-    "reuniao": "R6/2025",
-    "data": "2025-09-17",
-    "vespera": "2025-09-16",
-    "implicito_pb": 0.2732,
-    "focus_pb": 0.0,
-    "decisao_pb": 0.0,
-    "mais_provavel": "manutenção",
-    "acertou_mais_provavel": true
-   },
    {
     "reuniao": "R7/2025",
     "data": "2025-11-05",
@@ -214,6 +204,16 @@
     "vespera": "2026-11-03",
     "implicito_pb": -7.3244,
     "focus_pb": -25.0,
+    "decisao_pb": 0.0,
+    "mais_provavel": "manutenção",
+    "acertou_mais_provavel": true
+   },
+   {
+    "reuniao": "R8/2026",
+    "data": "2026-12-09",
+    "vespera": "2026-12-08",
+    "implicito_pb": 1.4898,
+    "focus_pb": 0.0,
     "decisao_pb": 0.0,
     "mais_provavel": "manutenção",
     "acertou_mais_provavel": true
