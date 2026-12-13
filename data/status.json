@@ -1,20 +1,20 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-13T01:20:51+00:00",
+ "gerado_em": "2026-12-13T04:43:44+00:00",
  "resumo": {
-  "atualizada": 4,
-  "erro_fonte": 16,
-  "revisada": 4,
-  "sem_novidade": 113
+  "atualizada": 1,
+  "sem_novidade": 136
  },
- "n_alertas": 16,
+ "n_alertas": 0,
  "series": {
   "br.caged.estoque": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 48374598.0,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.caged.saldo": {
@@ -49,18 +49,22 @@
   },
   "br.cdi.anualizado": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "SGS 4389: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-10",
+   "ultimo_valor": 13.65,
+   "n_observacoes": 3501,
    "idade_dias": 3
   },
   "br.confianca.consumidor": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4393/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 118.59,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.credito.concessoes": {
@@ -365,34 +369,42 @@
   },
   "br.fiscal.dlsp_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 69.7,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.fiscal.nominal_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5727/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 9.43,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.fiscal.primario_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 0.4,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.fiscal.primario_mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4649/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": -49057.06,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.focus.cambio.ano0": {
@@ -487,11 +499,9 @@
   },
   "br.ibcbr": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "105 valor(es) revisado(s); ultimo: 2021-10-01 96.49415 -> 96.49349"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 109.21477,
    "n_observacoes": 166,
@@ -499,11 +509,9 @@
   },
   "br.ibcbr.dessaz": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "106 valor(es) revisado(s); ultimo: 2021-10-01 97.45103 -> 97.45599"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 109.94936,
    "n_observacoes": 166,
@@ -521,10 +529,12 @@
   },
   "br.igpm.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 1.24,
+   "n_observacoes": 167,
    "idade_dias": 42
   },
   "br.inflacao.meta": {
@@ -709,10 +719,12 @@
   },
   "br.ipca.nucleo_dp.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16122/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.25,
+   "n_observacoes": 167,
    "idade_dias": 42
   },
   "br.ipca.nucleo_ex0.12m": {
@@ -727,10 +739,12 @@
   },
   "br.ipca.nucleo_ex0.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11427/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.06,
+   "n_observacoes": 167,
    "idade_dias": 42
   },
   "br.ipca.nucleo_ex2.12m": {
@@ -745,10 +759,12 @@
   },
   "br.ipca.nucleo_ex2.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16121/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.08,
+   "n_observacoes": 167,
    "idade_dias": 42
   },
   "br.ipca.nucleo_ma.12m": {
@@ -783,10 +799,12 @@
   },
   "br.ipca.nucleo_ms.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.24,
+   "n_observacoes": 167,
    "idade_dias": 42
   },
   "br.ipca.semiduraveis.12m": {
@@ -901,10 +919,12 @@
   },
   "br.pib.nominal_12m": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 13462356.1,
+   "n_observacoes": 166,
    "idade_dias": 73
   },
   "br.pib.tt_dessaz": {
@@ -939,11 +959,9 @@
   },
   "br.pmc_ampliado.mm_dessaz": {
    "conector": "ibge_sidra",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "17 valor(es) revisado(s); ultimo: 2023-11-01 1.9 -> 1.7"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": -0.8,
    "n_observacoes": 166,
@@ -951,11 +969,9 @@
   },
   "br.pms.mm_dessaz": {
    "conector": "ibge_sidra",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "33 valor(es) revisado(s); ultimo: 2024-02-01 -0.3 -> -0.2"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": -0.3,
    "n_observacoes": 166,
@@ -993,31 +1009,37 @@
   },
   "br.selic.anualizada": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "SGS 1178: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 13.65,
+   "n_observacoes": 3502,
    "idade_dias": 2
   },
   "br.selic.diaria": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "SGS 11: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 0.050788,
+   "n_observacoes": 3502,
    "idade_dias": 2
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "SGS 432: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-12",
-   "idade_dias": 1
+   "data_referencia": "2026-12-13",
+   "ultimo_valor": 13.75,
+   "n_observacoes": 5095,
+   "idade_dias": 0
   },
   "br.tesouro_direto.ntnb_2035": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
@@ -1027,7 +1049,7 @@
   },
   "br.tesouro_direto.ntnb_2045": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
@@ -1037,7 +1059,7 @@
   },
   "br.tesouro_direto.ntnf_2031": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
@@ -1047,7 +1069,7 @@
   },
   "br.tesouro_direto.ntnf_2037": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
