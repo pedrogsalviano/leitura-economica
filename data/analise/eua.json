@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.eua",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-16T19:34:18+00:00",
+ "gerado_em": "2026-12-16T21:24:43+00:00",
  "nome": "Estados Unidos (resumo)",
  "data_referencia": "2026-12-16",
  "nota": "docs/metodologia/09-eua.md",
@@ -5164,15 +5164,15 @@
   "ganho_hora_12m": 2.973
  },
  "juros_10a": {
-  "data_referencia": "2026-12-15",
+  "data_referencia": "2026-12-16",
   "base_fim_do_ano": "2025-12-31",
-  "nominal_10a": 4.84,
-  "real_10a": 2.77,
-  "implicita_10a": 2.07,
+  "nominal_10a": 4.9,
+  "real_10a": 2.81,
+  "implicita_10a": 2.09,
   "variacao_no_ano_pb": {
-   "nominal": 66.0,
-   "implicita": -18.0,
-   "real": 84.0
+   "nominal": 72.0,
+   "implicita": -16.0,
+   "real": 88.0
   },
   "obs": "Implícita = nominal - real (curvas par do Tesouro dos EUA), aproximação usual; inclui prêmios.",
   "serie": {
@@ -7128,6 +7128,10 @@
     [
      "2026-12-15",
      4.84
+    ],
+    [
+     "2026-12-16",
+     4.9
     ]
    ],
    "real": [
@@ -9082,6 +9086,10 @@
     [
      "2026-12-15",
      2.77
+    ],
+    [
+     "2026-12-16",
+     2.81
     ]
    ],
    "implicita": [
@@ -11036,6 +11044,10 @@
     [
      "2026-12-15",
      2.07
+    ],
+    [
+     "2026-12-16",
+     2.09
     ]
    ]
   }

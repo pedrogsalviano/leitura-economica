@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-16T19:34:08+00:00",
+ "gerado_em": "2026-12-16T21:24:41+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -48,8 +48,8 @@
  "premio_inflacao_aprox": {
   "descricao": "Implícita 5y5y menos a mediana Focus do IPCA para o ano t+4 (proxy grosseira do prêmio de risco de inflação + convexidade + liquidez; não é expectativa pura).",
   "implicita_5a5a": 6.8796,
-  "focus_ipca_t4": 3.925,
-  "diferenca_pp": 2.9546
+  "focus_ipca_t4": null,
+  "diferenca_pp": null
  },
  "serie": {
   "pre_1a": [
