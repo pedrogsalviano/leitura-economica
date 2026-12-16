@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "atividade",
- "gerado_em": "2026-12-15T10:11:20+00:00",
+ "gerado_em": "2026-12-16T04:26:19+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -996,7 +996,7 @@
    "data_referencia": "2026-10-01",
    "ultimo_valor": 109.94936,
    "valor_anterior": 109.81718,
-   "coletado_em": "2026-12-15T10:11:20+00:00",
+   "coletado_em": "2026-12-16T04:26:19+00:00",
    "atualizado_em": "2026-12-13T01:20:51+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -1684,7 +1684,7 @@
    "data_referencia": "2026-10-01",
    "ultimo_valor": 109.21477,
    "valor_anterior": 109.43335,
-   "coletado_em": "2026-12-15T10:11:20+00:00",
+   "coletado_em": "2026-12-16T04:26:19+00:00",
    "atualizado_em": "2026-12-13T01:20:51+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -5121,13 +5121,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "catalogo_bcb",
    "derivada": false,
-   "data_referencia": "2026-10-01",
-   "ultimo_valor": 118.59,
-   "valor_anterior": 121.11,
-   "coletado_em": "2026-12-15T10:11:20+00:00",
-   "atualizado_em": "2026-12-05T21:08:17+00:00",
+   "data_referencia": "2026-12-01",
+   "ultimo_valor": 126.43,
+   "valor_anterior": 123.85,
+   "coletado_em": "2026-12-16T04:26:19+00:00",
+   "atualizado_em": "2026-12-16T04:26:19+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 166,
+   "n_observacoes": 168,
    "observacoes": [
     [
      "2013-01-01",
@@ -5792,6 +5792,14 @@
     [
      "2026-10-01",
      118.59
+    ],
+    [
+     "2026-11-01",
+     123.85
+    ],
+    [
+     "2026-12-01",
+     126.43
     ]
    ]
   }
