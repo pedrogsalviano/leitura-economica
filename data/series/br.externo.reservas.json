@@ -12,13 +12,13 @@
  "licenca": "ODbL (dados abertos do BCB)",
  "verificacao_nome": "catalogo_bcb",
  "derivada": false,
- "data_referencia": "2026-12-14",
- "ultimo_valor": 366127.0,
- "valor_anterior": 366661.0,
- "coletado_em": "2026-12-16T04:26:19+00:00",
- "atualizado_em": "2026-12-16T04:26:19+00:00",
+ "data_referencia": "2026-12-15",
+ "ultimo_valor": 366486.0,
+ "valor_anterior": 366127.0,
+ "coletado_em": "2026-12-16T19:32:00+00:00",
+ "atualizado_em": "2026-12-16T19:32:00+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 3503,
+ "n_observacoes": 3504,
  "observacoes": [
   ["2013-01-02", 378828.0],
   ["2013-01-03", 378341.0],
@@ -3522,6 +3522,7 @@
   ["2026-12-09", 366897.0],
   ["2026-12-10", 366343.0],
   ["2026-12-11", 366661.0],
-  ["2026-12-14", 366127.0]
+  ["2026-12-14", 366127.0],
+  ["2026-12-15", 366486.0]
  ]
 }

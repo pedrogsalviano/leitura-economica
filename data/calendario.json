@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-16T06:00:52+00:00",
+ "gerado_em": "2026-12-16T19:32:00+00:00",
  "eventos": [
   {
    "quando": "2026-12-21T08:25:00-03:00",
@@ -25,6 +25,23 @@
    "series": [
     "br.ipca15.mensal",
     "br.ipca15.12m"
+   ]
+  },
+  {
+   "quando": "2026-12-23T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2026-12-23T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
    ]
   },
   {
@@ -76,6 +93,23 @@
    ]
   },
   {
+   "quando": "2027-01-28T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-01-28T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
+   ]
+  },
+  {
    "quando": "2027-01-29T09:00:00-03:00",
    "origem": "ibge",
    "evento": "Divulgação mensal",
@@ -114,6 +148,23 @@
    ]
   },
   {
+   "quando": "2027-02-25T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-02-25T10:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
+   ]
+  },
+  {
    "quando": "2027-03-02T09:00:00-03:00",
    "origem": "ibge",
    "evento": "Sistema de Contas Nacionais Trimestrais",
@@ -122,6 +173,57 @@
     "br.pib.aa",
     "br.pib.4tri",
     "br.pib.indice_dessaz"
+   ]
+  },
+  {
+   "quando": "2027-03-31T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-03-31T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
+   ]
+  },
+  {
+   "quando": "2027-04-29T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-04-29T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
+   ]
+  },
+  {
+   "quando": "2027-05-27T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-05-27T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
    ]
   }
  ]

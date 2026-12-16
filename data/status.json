@@ -1,19 +1,21 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-16T06:00:52+00:00",
+ "gerado_em": "2026-12-16T19:32:00+00:00",
  "resumo": {
-  "atualizada": 5,
-  "erro_fonte": 59,
-  "sem_novidade": 73
+  "atualizada": 11,
+  "revisada": 1,
+  "sem_novidade": 125
  },
- "n_alertas": 59,
+ "n_alertas": 0,
  "series": {
   "br.caged.estoque": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 48374598.0,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.caged.saldo": {
@@ -28,106 +30,132 @@
   },
   "br.cambio.ptax_compra": {
    "conector": "bcb_ptax",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@a,dataFinalCotacao=@b): '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://w",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-15",
-   "idade_dias": 1
+   "data_referencia": "2026-12-16",
+   "ultimo_valor": 5.7685,
+   "n_observacoes": 3505,
+   "idade_dias": 0
   },
   "br.cambio.ptax_venda": {
    "conector": "bcb_ptax",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@a,dataFinalCotacao=@b): '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://w",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-15",
-   "idade_dias": 1
+   "data_referencia": "2026-12-16",
+   "ultimo_valor": 5.7691,
+   "n_observacoes": 3505,
+   "idade_dias": 0
   },
   "br.cdi.anualizado": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 13.65,
+   "n_observacoes": 3504,
+   "idade_dias": 1
   },
   "br.confianca.consumidor": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4393/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-01",
+   "ultimo_valor": 126.43,
+   "n_observacoes": 168,
    "idade_dias": 15
   },
   "br.credito.concessoes": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20631/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 703931.0,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.inadimplencia": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.21082/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 5.1,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.inadimplencia_pf": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.21084/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 6.13,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.saldo": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20539/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 7466155.0,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.saldo_livres": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20542/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 4179572.0,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.saldo_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20622/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 55.18,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.spread": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20783/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 22.15,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.taxa_media": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20714/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 32.93,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.credito.taxa_media_pf_livres": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.20740/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 62.57,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.desocupacao": {
@@ -272,178 +300,222 @@
   },
   "br.externo.idp_mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.22885/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 9086.3,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.externo.reservas": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13982/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "atualizada",
+   "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 366486.0,
+   "n_observacoes": 3504,
+   "idade_dias": 1
   },
   "br.externo.tc_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.23079/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": -2.34,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.externo.tc_mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.22701/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": -3965.7,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.familias.comprometimento": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-09-01",
+   "ultimo_valor": 29.02,
+   "n_observacoes": 165,
    "idade_dias": 106
   },
   "br.familias.endividamento": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-09-01",
+   "ultimo_valor": 50.02,
+   "n_observacoes": 165,
    "idade_dias": 106
   },
   "br.fiscal.dbgg_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 83.28,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.fiscal.dlsp_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 69.34,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.fiscal.nominal_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5727/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 9.38,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.fiscal.primario_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 0.4,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.fiscal.primario_mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4649/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": -49057.06,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.focus.cambio.ano0": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.6,
+   "n_observacoes": 3489,
    "idade_dias": 5
   },
   "br.focus.cambio.ano1": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.5022,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.ipca.12m_suavizada": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,Suavizada,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\">\\n",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.5137,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.ipca.ano0": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\">\\n\\n<h",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.2,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.ipca.ano1": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\">\\n\\n<h",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 5.3188,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.pib.ano0": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 1.6974,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.pib.ano1": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 0.7,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.focus.selic.ano0": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\">\\n\\n<",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-09",
+   "ultimo_valor": 13.75,
+   "n_observacoes": 3283,
    "idade_dias": 7
   },
   "br.focus.selic.ano1": {
    "conector": "bcb_focus",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: '<!doctype html>\\n<html lang=\"en\">\\n\\n<",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-11",
+   "ultimo_valor": 13.0,
+   "n_observacoes": 3502,
    "idade_dias": 5
   },
   "br.ibcbr": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.24363/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 109.21477,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.ibcbr.dessaz": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 109.94936,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "br.ibovespa": {
@@ -458,18 +530,22 @@
   },
   "br.igpm.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 1.24,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.inflacao.meta": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13521/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-01-01",
+   "ultimo_valor": 3.0,
+   "n_observacoes": 14,
    "idade_dias": 349
   },
   "br.inpc.mensal": {
@@ -504,18 +580,22 @@
   },
   "br.ipca.comercializaveis.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4447/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.14,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.difusao": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.21379/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 58.36,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.duraveis.12m": {
@@ -530,10 +610,12 @@
   },
   "br.ipca.duraveis.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.10843/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": -0.62,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.livres.12m": {
@@ -548,10 +630,12 @@
   },
   "br.ipca.livres.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11428/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.47,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.mensal": {
@@ -576,10 +660,12 @@
   },
   "br.ipca.monitorados.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4449/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.06,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nao_comercializaveis.12m": {
@@ -594,10 +680,12 @@
   },
   "br.ipca.nao_comercializaveis.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4448/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.71,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nao_duraveis.12m": {
@@ -612,10 +700,12 @@
   },
   "br.ipca.nao_duraveis.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.10841/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 1.2,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nucleo_dp.12m": {
@@ -630,10 +720,12 @@
   },
   "br.ipca.nucleo_dp.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16122/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.25,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nucleo_ex0.12m": {
@@ -648,10 +740,12 @@
   },
   "br.ipca.nucleo_ex0.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11427/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.06,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nucleo_ex2.12m": {
@@ -666,10 +760,12 @@
   },
   "br.ipca.nucleo_ex2.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.16121/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.08,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nucleo_ma.12m": {
@@ -684,10 +780,12 @@
   },
   "br.ipca.nucleo_ma.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11426/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.15,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.nucleo_ms.12m": {
@@ -702,10 +800,12 @@
   },
   "br.ipca.nucleo_ms.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.24,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.semiduraveis.12m": {
@@ -720,10 +820,12 @@
   },
   "br.ipca.semiduraveis.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.10842/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": -0.1,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca.servicos.12m": {
@@ -738,10 +840,12 @@
   },
   "br.ipca.servicos.mensal": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.10844/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 0.37,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.ipca15.12m": {
@@ -816,10 +920,12 @@
   },
   "br.pib.nominal_12m": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-11-01",
+   "ultimo_valor": 13609695.0,
+   "n_observacoes": 167,
    "idade_dias": 45
   },
   "br.pib.tt_dessaz": {
@@ -904,26 +1010,32 @@
   },
   "br.selic.anualizada": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.1178/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-15",
+   "ultimo_valor": 13.65,
+   "n_observacoes": 3504,
    "idade_dias": 1
   },
   "br.selic.diaria": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-15",
+   "ultimo_valor": 0.050788,
+   "n_observacoes": 3504,
    "idade_dias": 1
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "erro_fonte",
-   "detalhe": "HTTP 403 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
+   "ultimo_valor": 13.75,
+   "n_observacoes": 5098,
    "idade_dias": 0
   },
   "br.tesouro_direto.ntnb_2035": {
@@ -931,44 +1043,44 @@
    "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "ultimo_valor": 7.46,
-   "n_observacoes": 3479,
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 7.48,
+   "n_observacoes": 3480,
+   "idade_dias": 1
   },
   "br.tesouro_direto.ntnb_2045": {
    "conector": "tesouro",
    "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "ultimo_valor": 7.19,
-   "n_observacoes": 3479,
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 7.21,
+   "n_observacoes": 3480,
+   "idade_dias": 1
   },
   "br.tesouro_direto.ntnf_2031": {
    "conector": "tesouro",
    "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "ultimo_valor": 14.18,
-   "n_observacoes": 1705,
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 14.06,
+   "n_observacoes": 1706,
+   "idade_dias": 1
   },
   "br.tesouro_direto.ntnf_2037": {
    "conector": "tesouro",
    "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
-   "ultimo_valor": 14.44,
-   "n_observacoes": 216,
-   "idade_dias": 2
+   "data_referencia": "2026-12-15",
+   "ultimo_valor": 14.34,
+   "n_observacoes": 217,
+   "idade_dias": 1
   },
   "curva.br_di_b3": {
    "conector": "b3",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "data_referencia": "2026-12-15",
    "n_contratos": 42
   },
@@ -1054,33 +1166,33 @@
   },
   "us.fed.effr": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
+   "data_referencia": "2026-12-15",
    "ultimo_valor": 4.14,
-   "n_observacoes": 3503,
-   "idade_dias": 2
+   "n_observacoes": 3504,
+   "idade_dias": 1
   },
   "us.fed.meta_max": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
+   "data_referencia": "2026-12-15",
    "ultimo_valor": 4.25,
-   "n_observacoes": 3503,
-   "idade_dias": 2
+   "n_observacoes": 3504,
+   "idade_dias": 1
   },
   "us.fed.meta_min": {
    "conector": "nyfed",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-14",
+   "data_referencia": "2026-12-15",
    "ultimo_valor": 4.0,
-   "n_observacoes": 3503,
-   "idade_dias": 2
+   "n_observacoes": 3504,
+   "idade_dias": 1
   },
   "us.ganho_hora": {
    "conector": "bls",
@@ -1094,11 +1206,13 @@
   },
   "us.gdpnow": {
    "conector": "fred",
-   "situacao": "sem_novidade",
+   "situacao": "revisada",
    "detalhe": null,
-   "avisos": [],
+   "avisos": [
+    "1 valor(es) revisado(s); ultimo: 2026-10-01 1.508 -> 1.6601"
+   ],
    "data_referencia": "2026-10-01",
-   "ultimo_valor": 1.508,
+   "ultimo_valor": 1.6601,
    "n_observacoes": 56,
    "idade_dias": 76
   },
@@ -1144,10 +1258,12 @@
   },
   "us.pce.indice": {
    "conector": "bea",
-   "situacao": "erro_fonte",
-   "detalhe": "BEA: HTTP 403 em https://apps.bea.gov/national/Release/TXT/FlatFiles.zip: \"<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>\\n<html xmlns='http://www.w3.org/1999/xhtml'>\\n\\n<head>\\n    <meta content='text/ht\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 132.703,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "us.pce_nucleo.12m": {
@@ -1162,18 +1278,22 @@
   },
   "us.pce_nucleo.indice": {
    "conector": "bea",
-   "situacao": "erro_fonte",
-   "detalhe": "BEA: HTTP 403 em https://apps.bea.gov/national/Release/TXT/FlatFiles.zip: \"<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>\\n<html xmlns='http://www.w3.org/1999/xhtml'>\\n\\n<head>\\n    <meta content='text/ht\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-10-01",
+   "ultimo_valor": 131.312,
+   "n_observacoes": 166,
    "idade_dias": 76
   },
   "us.pib.tt_anualizado": {
    "conector": "bea",
-   "situacao": "erro_fonte",
-   "detalhe": "BEA: HTTP 403 em https://apps.bea.gov/national/Release/TXT/FlatFiles.zip: \"<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>\\n<html xmlns='http://www.w3.org/1999/xhtml'>\\n\\n<head>\\n    <meta content='text/ht\"",
+   "situacao": "sem_novidade",
+   "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-07-01",
+   "ultimo_valor": 4.3,
+   "n_observacoes": 55,
    "idade_dias": 168
   },
   "us.treasury.10a": {
