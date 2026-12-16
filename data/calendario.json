@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-16T04:26:19+00:00",
+ "gerado_em": "2026-12-16T06:00:52+00:00",
  "eventos": [
   {
    "quando": "2026-12-21T08:25:00-03:00",
@@ -19,105 +19,109 @@
    ]
   },
   {
-   "quando": "2026-12-23T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2026-12-23T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Índice Nacional de Preços ao Consumidor Amplo 15",
    "series": [
-    "us.pib.tt_anualizado"
+    "br.ipca15.mensal",
+    "br.ipca15.12m"
    ]
   },
   {
-   "quando": "2026-12-23T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
+   "quando": "2026-12-29T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Divulgação mensal",
    "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.desocupacao",
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
    ]
   },
   {
-   "quando": "2027-01-28T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2027-01-07T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "PIM-PF Brasil",
    "series": [
-    "us.pib.tt_anualizado"
+    "br.pim.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-01-28T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
+   "quando": "2027-01-12T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Índice Nacional de Preços ao Consumidor Amplo",
    "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.ipca.mensal",
+    "br.ipca.12m",
+    "br.inpc.mensal"
    ]
   },
   {
-   "quando": "2027-02-25T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2027-01-13T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Serviços",
    "series": [
-    "us.pib.tt_anualizado"
+    "br.pms.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-02-25T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
+   "quando": "2027-01-15T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Comércio",
    "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.pmc.mm_dessaz",
+    "br.pmc_ampliado.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-03-31T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2027-01-29T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Divulgação mensal",
    "series": [
-    "us.pib.tt_anualizado"
+    "br.desocupacao",
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
    ]
   },
   {
-   "quando": "2027-03-31T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
+   "quando": "2027-02-03T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "PIM-PF Brasil",
    "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.pim.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-04-29T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2027-02-16T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Serviços",
    "series": [
-    "us.pib.tt_anualizado"
+    "br.pms.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-04-29T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
+   "quando": "2027-02-17T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Comércio",
    "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.pmc.mm_dessaz",
+    "br.pmc_ampliado.mm_dessaz"
    ]
   },
   {
-   "quando": "2027-05-27T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
+   "quando": "2027-03-02T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Sistema de Contas Nacionais Trimestrais",
    "series": [
-    "us.pib.tt_anualizado"
-   ]
-  },
-  {
-   "quando": "2027-05-27T09:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
-   "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
+    "br.pib.tt_dessaz",
+    "br.pib.aa",
+    "br.pib.4tri",
+    "br.pib.indice_dessaz"
    ]
   }
  ]

@@ -12,13 +12,13 @@
  "licenca": "ODbL (Tesouro Transparente)",
  "verificacao_nome": "arquivo_oficial",
  "derivada": false,
- "data_referencia": "2026-12-11",
- "ultimo_valor": 7.44,
- "valor_anterior": 7.45,
- "coletado_em": "2026-12-15T10:11:20+00:00",
- "atualizado_em": "2026-12-13T01:20:51+00:00",
+ "data_referencia": "2026-12-14",
+ "ultimo_valor": 7.46,
+ "valor_anterior": 7.44,
+ "coletado_em": "2026-12-16T06:00:52+00:00",
+ "atualizado_em": "2026-12-16T06:00:52+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 3478,
+ "n_observacoes": 3479,
  "observacoes": [
   ["2013-01-02", 3.91],
   ["2013-01-03", 3.87],
@@ -3497,6 +3497,7 @@
   ["2026-12-08", 7.59],
   ["2026-12-09", 7.45],
   ["2026-12-10", 7.45],
-  ["2026-12-11", 7.44]
+  ["2026-12-11", 7.44],
+  ["2026-12-14", 7.46]
  ]
 }

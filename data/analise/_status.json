@@ -1,42 +1,39 @@
 {
- "gerado_em": "2026-12-16T04:47:02+00:00",
+ "gerado_em": "2026-12-16T06:01:54+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 0.9,
+   "segundos": 1.0,
    "data_referencia": "2026-11-01"
   },
   "compostos": {
-   "situacao": "ok",
-   "segundos": 23.0,
-   "data_referencia": "2026-12-16"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: \\'<!doctype html>\\\\n<html lan"
   },
   "nowcast": {
-   "situacao": "ok",
-   "segundos": 0.4,
-   "data_referencia": "2026-12-16"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTrimestrais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: \\'<!doctype html>"
   },
   "curvas": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte(\"falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutErro"
+   "situacao": "ok",
+   "segundos": 4.9,
+   "data_referencia": "2026-12-14"
   },
   "copom": {
-   "situacao": "ok",
-   "segundos": 6.1,
-   "data_referencia": "2026-12-14"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('HTTP 403 em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400: \\'<!doctype html>\\\\n<html lang=\"en\">\\\\n\\\\n<head>\\\\n\\\\t<meta charset=\"utf-8\">\\\\n\\\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\\\n\\\\n\\\\t<link href=\"https://www.bcb.gov.br/svr_cs"
   },
   "taylor": {
    "situacao": "erro",
-   "detalhe": "ErroFonte('HTTP 403 em https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/584/p/all/c11255/90707?formato=json: \\'<!DOCTYPE html>\\\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 8]>"
+   "detalhe": "ErroFonte('HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: \\'<!doctype html>\\\\n<html la"
   },
   "trabalho_fiscal": {
-   "situacao": "ok",
-   "segundos": 7.0,
-   "data_referencia": "2026-10-01"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('HTTP 403 em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: \\'<!doctype html>\\\\n<html la"
   },
   "eua": {
    "situacao": "ok",
-   "segundos": 0.8,
+   "segundos": 1.0,
    "data_referencia": "2026-12-16"
   }
  }
