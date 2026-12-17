@@ -12,13 +12,13 @@
  "licenca": "ODbL (dados abertos do BCB)",
  "verificacao_nome": "conferencia_cruzada",
  "derivada": false,
- "data_referencia": "2026-12-15",
+ "data_referencia": "2026-12-16",
  "ultimo_valor": 13.65,
  "valor_anterior": 13.65,
- "coletado_em": "2026-12-16T19:32:00+00:00",
- "atualizado_em": "2026-12-16T19:32:00+00:00",
+ "coletado_em": "2026-12-17T15:54:15+00:00",
+ "atualizado_em": "2026-12-17T15:54:15+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 3504,
+ "n_observacoes": 3505,
  "observacoes": [
   ["2013-01-02", 6.92],
   ["2013-01-03", 6.92],
@@ -3523,6 +3523,7 @@
   ["2026-12-10", 13.65],
   ["2026-12-11", 13.65],
   ["2026-12-14", 13.65],
-  ["2026-12-15", 13.65]
+  ["2026-12-15", 13.65],
+  ["2026-12-16", 13.65]
  ]
 }

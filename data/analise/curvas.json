@@ -2,29 +2,29 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-16T21:24:41+00:00",
+ "gerado_em": "2026-12-17T15:58:59+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
  "fonte": "Tesouro Nacional (Tesouro Direto, PrecoTaxaTesouroDireto.csv)",
- "data_referencia": "2026-12-15",
+ "data_referencia": "2026-12-16",
  "ultimo": {
-  "pre_1a": 13.6341,
-  "pre_2a": 13.7415,
-  "pre_3a": 13.9342,
-  "pre_5a": 14.3004,
-  "pre_10a": 14.4927,
-  "pre_erro_bp": 3.1227,
+  "pre_1a": 13.6254,
+  "pre_2a": 13.712,
+  "pre_3a": 13.8981,
+  "pre_5a": 14.2693,
+  "pre_10a": 14.4767,
+  "pre_erro_bp": 3.1715,
   "pre_n": 9,
-  "real_3a": 7.3281,
-  "real_5a": 7.588,
-  "real_10a": 7.4455,
-  "real_erro_bp": 2.3227,
+  "real_3a": 7.3076,
+  "real_5a": 7.5946,
+  "real_10a": 7.4494,
+  "real_erro_bp": 2.7693,
   "real_n": 15,
-  "implicita_3a": 6.1551,
-  "implicita_5a": 6.239,
-  "implicita_10a": 6.5588,
-  "implicita_5a5a": 6.8796
+  "implicita_3a": 6.1417,
+  "implicita_5a": 6.2036,
+  "implicita_10a": 6.5401,
+  "implicita_5a5a": 6.8776
  },
  "fim_do_ano_anterior": {
   "data": "2025-12-09",
@@ -34,22 +34,22 @@
   "implicita_5a5a": 6.6114
  },
  "variacao_no_ano_pb": {
-  "pre_10a": 72.7765,
-  "real_10a": 16.559,
-  "implicita_10a": 51.3902,
-  "implicita_5a5a": 26.8207
+  "pre_10a": 71.1756,
+  "real_10a": 16.9502,
+  "implicita_10a": 49.5124,
+  "implicita_5a5a": 26.6175
  },
  "leitura": {
   "pergunta": "Por que os juros longos se moveram no ano?",
-  "prefixado_10a_pb": 72.7765,
-  "implicita_10a_pb": 51.3902,
-  "real_10a_pb": 16.559
+  "prefixado_10a_pb": 71.1756,
+  "implicita_10a_pb": 49.5124,
+  "real_10a_pb": 16.9502
  },
  "premio_inflacao_aprox": {
   "descricao": "Implícita 5y5y menos a mediana Focus do IPCA para o ano t+4 (proxy grosseira do prêmio de risco de inflação + convexidade + liquidez; não é expectativa pura).",
-  "implicita_5a5a": 6.8796,
-  "focus_ipca_t4": null,
-  "diferenca_pp": null
+  "implicita_5a5a": 6.8776,
+  "focus_ipca_t4": 3.925,
+  "diferenca_pp": 2.9526
  },
  "serie": {
   "pre_1a": [
@@ -2535,11 +2535,11 @@
    ],
    [
     "2026-12-07",
-    13.779
+    13.781
    ],
    [
     "2026-12-08",
-    13.88
+    13.882
    ],
    [
     "2026-12-09",
@@ -2551,15 +2551,19 @@
    ],
    [
     "2026-12-11",
-    13.703
+    13.704
    ],
    [
     "2026-12-14",
-    13.727
+    13.724
    ],
    [
     "2026-12-15",
     13.634
+   ],
+   [
+    "2026-12-16",
+    13.625
    ]
   ],
   "pre_2a": [
@@ -5065,11 +5069,11 @@
    ],
    [
     "2026-12-07",
-    13.947
+    13.945
    ],
    [
     "2026-12-08",
-    14.12
+    14.118
    ],
    [
     "2026-12-09",
@@ -5077,19 +5081,23 @@
    ],
    [
     "2026-12-10",
-    13.864
+    13.863
    ],
    [
     "2026-12-11",
-    13.841
+    13.84
    ],
    [
     "2026-12-14",
-    13.834
+    13.836
    ],
    [
     "2026-12-15",
     13.741
+   ],
+   [
+    "2026-12-16",
+    13.712
    ]
   ],
   "pre_3a": [
@@ -7595,11 +7603,11 @@
    ],
    [
     "2026-12-07",
-    14.181
+    14.184
    ],
    [
     "2026-12-08",
-    14.357
+    14.359
    ],
    [
     "2026-12-09",
@@ -7611,15 +7619,19 @@
    ],
    [
     "2026-12-11",
-    14.065
+    14.066
    ],
    [
     "2026-12-14",
-    14.047
+    14.044
    ],
    [
     "2026-12-15",
     13.934
+   ],
+   [
+    "2026-12-16",
+    13.898
    ]
   ],
   "pre_5a": [
@@ -10125,7 +10137,7 @@
    ],
    [
     "2026-12-07",
-    14.564
+    14.563
    ],
    [
     "2026-12-08",
@@ -10145,11 +10157,15 @@
    ],
    [
     "2026-12-14",
-    14.417
+    14.418
    ],
    [
     "2026-12-15",
     14.3
+   ],
+   [
+    "2026-12-16",
+    14.269
    ]
   ],
   "pre_10a": [
@@ -12479,11 +12495,11 @@
    ],
    [
     "2026-12-07",
-    14.725
+    14.726
    ],
    [
     "2026-12-08",
-    14.82
+    14.822
    ],
    [
     "2026-12-09",
@@ -12499,11 +12515,15 @@
    ],
    [
     "2026-12-14",
-    14.597
+    14.596
    ],
    [
     "2026-12-15",
     14.493
+   ],
+   [
+    "2026-12-16",
+    14.477
    ]
   ],
   "real_1a": [
@@ -18090,6 +18110,10 @@
    [
     "2026-12-15",
     7.328
+   ],
+   [
+    "2026-12-16",
+    7.308
    ]
   ],
   "real_5a": [
@@ -20620,6 +20644,10 @@
    [
     "2026-12-15",
     7.588
+   ],
+   [
+    "2026-12-16",
+    7.595
    ]
   ],
   "real_10a": [
@@ -23150,6 +23178,10 @@
    [
     "2026-12-15",
     7.445
+   ],
+   [
+    "2026-12-16",
+    7.449
    ]
   ],
   "implicita_1a": [
@@ -28711,11 +28743,11 @@
    ],
    [
     "2026-12-07",
-    6.32
+    6.323
    ],
    [
     "2026-12-08",
-    6.379
+    6.38
    ],
    [
     "2026-12-09",
@@ -28727,15 +28759,19 @@
    ],
    [
     "2026-12-11",
-    6.258
+    6.259
    ],
    [
     "2026-12-14",
-    6.244
+    6.241
    ],
    [
     "2026-12-15",
     6.155
+   ],
+   [
+    "2026-12-16",
+    6.142
    ]
   ],
   "implicita_5a": [
@@ -31241,7 +31277,7 @@
    ],
    [
     "2026-12-07",
-    6.494
+    6.493
    ],
    [
     "2026-12-08",
@@ -31257,15 +31293,19 @@
    ],
    [
     "2026-12-11",
-    6.408
+    6.407
    ],
    [
     "2026-12-14",
-    6.351
+    6.352
    ],
    [
     "2026-12-15",
     6.239
+   ],
+   [
+    "2026-12-16",
+    6.204
    ]
   ],
   "implicita_10a": [
@@ -33595,11 +33635,11 @@
    ],
    [
     "2026-12-07",
-    6.764
+    6.765
    ],
    [
     "2026-12-08",
-    6.775
+    6.778
    ],
    [
     "2026-12-09",
@@ -33615,11 +33655,15 @@
    ],
    [
     "2026-12-14",
-    6.683
+    6.681
    ],
    [
     "2026-12-15",
     6.559
+   ],
+   [
+    "2026-12-16",
+    6.54
    ]
   ],
   "implicita_5a5a": [
@@ -35949,11 +35993,11 @@
    ],
    [
     "2026-12-07",
-    7.034
+    7.037
    ],
    [
     "2026-12-08",
-    7.028
+    7.033
    ],
    [
     "2026-12-09",
@@ -35965,42 +36009,46 @@
    ],
    [
     "2026-12-11",
-    7.061
+    7.062
    ],
    [
     "2026-12-14",
-    7.016
+    7.012
    ],
    [
     "2026-12-15",
     6.88
+   ],
+   [
+    "2026-12-16",
+    6.878
    ]
   ]
  },
  "qualidade_ajuste": {
-  "erro_medio_bp_pre": 3.6972,
+  "erro_medio_bp_pre": 3.6963,
   "erro_medio_bp_real": 2.7293,
-  "dias_ajustados": 632
+  "dias_ajustados": 633
  },
  "validacao_anbima": {
   "pre_1a": {
-   "dias": 13,
-   "dif_media_pb": 9.7254,
+   "dias": 14,
+   "dif_media_pb": 9.5777,
    "dif_max_abs_pb": 20.21
   },
   "pre_2a": {
-   "dias": 13,
-   "dif_media_pb": 4.3952,
-   "dif_max_abs_pb": 14.3168
+   "dias": 14,
+   "dif_media_pb": 4.3041,
+   "dif_max_abs_pb": 14.5034
   },
   "pre_5a": {
-   "dias": 13,
-   "dif_media_pb": 0.8717,
+   "dias": 14,
+   "dif_media_pb": 1.2142,
    "dif_max_abs_pb": 18.28
   },
   "pre_10a": {
    "dias": 10,
-   "dif_media_pb": -1.853,
+   "dif_media_pb": -1.8147,
    "dif_max_abs_pb": 24.33
   },
   "real_1a": {
@@ -36012,13 +36060,13 @@
    "obs": "vertice fora da faixa dos titulos do Tesouro Direto"
   },
   "real_5a": {
-   "dias": 13,
-   "dif_media_pb": 1.9722,
+   "dias": 14,
+   "dif_media_pb": 2.5205,
    "dif_max_abs_pb": 22.16
   },
   "real_10a": {
-   "dias": 13,
-   "dif_media_pb": 2.1455,
+   "dias": 14,
+   "dif_media_pb": 2.665,
    "dif_max_abs_pb": 20.72
   },
   "implicita_1a": {
@@ -36030,14 +36078,14 @@
    "obs": "vertice fora da faixa dos titulos do Tesouro Direto"
   },
   "implicita_5a": {
-   "dias": 13,
-   "dif_media_pb": -1.1377,
+   "dias": 14,
+   "dif_media_pb": -1.3608,
    "dif_max_abs_pb": 18.9258
   },
   "implicita_10a": {
    "dias": 10,
-   "dif_media_pb": -3.7756,
-   "dif_max_abs_pb": 13.2143
+   "dif_media_pb": -3.7398,
+   "dif_max_abs_pb": 13.2145
   }
  }
 }
