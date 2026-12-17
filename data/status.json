@@ -1,10 +1,9 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-17T15:54:15+00:00",
+ "gerado_em": "2026-12-17T17:58:34+00:00",
  "resumo": {
-  "atualizada": 24,
-  "revisada": 1,
-  "sem_novidade": 112
+  "atualizada": 2,
+  "sem_novidade": 135
  },
  "n_alertas": 0,
  "series": {
@@ -30,27 +29,27 @@
   },
   "br.cambio.ptax_compra": {
    "conector": "bcb_ptax",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-16",
-   "ultimo_valor": 5.7685,
-   "n_observacoes": 3505,
-   "idade_dias": 1
+   "data_referencia": "2026-12-17",
+   "ultimo_valor": 5.725,
+   "n_observacoes": 3506,
+   "idade_dias": 0
   },
   "br.cambio.ptax_venda": {
    "conector": "bcb_ptax",
-   "situacao": "sem_novidade",
+   "situacao": "atualizada",
    "detalhe": null,
    "avisos": [],
-   "data_referencia": "2026-12-16",
-   "ultimo_valor": 5.7691,
-   "n_observacoes": 3505,
-   "idade_dias": 1
+   "data_referencia": "2026-12-17",
+   "ultimo_valor": 5.7256,
+   "n_observacoes": 3506,
+   "idade_dias": 0
   },
   "br.cdi.anualizado": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -180,7 +179,7 @@
   },
   "br.ettj.implicita.1a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -190,7 +189,7 @@
   },
   "br.ettj.implicita.2a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -200,7 +199,7 @@
   },
   "br.ettj.implicita.5a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -220,7 +219,7 @@
   },
   "br.ettj.ipca.10a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -230,7 +229,7 @@
   },
   "br.ettj.ipca.1a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -240,7 +239,7 @@
   },
   "br.ettj.ipca.2a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -250,7 +249,7 @@
   },
   "br.ettj.ipca.5a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -270,7 +269,7 @@
   },
   "br.ettj.pre.1a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -280,7 +279,7 @@
   },
   "br.ettj.pre.2a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -290,7 +289,7 @@
   },
   "br.ettj.pre.5a": {
    "conector": "anbima",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -310,7 +309,7 @@
   },
   "br.externo.reservas": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -520,7 +519,7 @@
   },
   "br.ibovespa": {
    "conector": "b3",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1010,7 +1009,7 @@
   },
   "br.selic.anualizada": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1020,7 +1019,7 @@
   },
   "br.selic.diaria": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1030,7 +1029,7 @@
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-17",
@@ -1040,7 +1039,7 @@
   },
   "br.tesouro_direto.ntnb_2035": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1050,7 +1049,7 @@
   },
   "br.tesouro_direto.ntnb_2045": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1060,7 +1059,7 @@
   },
   "br.tesouro_direto.ntnf_2031": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1070,7 +1069,7 @@
   },
   "br.tesouro_direto.ntnf_2037": {
    "conector": "tesouro",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1080,7 +1079,7 @@
   },
   "curva.br_di_b3": {
    "conector": "b3",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "data_referencia": "2026-12-16",
    "n_contratos": 42
   },
@@ -1166,7 +1165,7 @@
   },
   "us.fed.effr": {
    "conector": "nyfed",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1176,7 +1175,7 @@
   },
   "us.fed.meta_max": {
    "conector": "nyfed",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1186,7 +1185,7 @@
   },
   "us.fed.meta_min": {
    "conector": "nyfed",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-16",
@@ -1206,11 +1205,9 @@
   },
   "us.gdpnow": {
    "conector": "fred",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "1 valor(es) revisado(s); ultimo: 2026-10-01 1.6601 -> 1.4654"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 1.4654,
    "n_observacoes": 56,
