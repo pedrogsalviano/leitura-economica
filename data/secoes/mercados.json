@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "mercados",
- "gerado_em": "2026-12-18T15:51:52+00:00",
+ "gerado_em": "2026-12-18T17:47:02+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -17,13 +17,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-17",
-   "ultimo_valor": 5.7256,
-   "valor_anterior": 5.7691,
-   "coletado_em": "2026-12-18T15:51:52+00:00",
-   "atualizado_em": "2026-12-17T17:58:34+00:00",
+   "data_referencia": "2026-12-18",
+   "ultimo_valor": 5.6807,
+   "valor_anterior": 5.7256,
+   "coletado_em": "2026-12-18T17:47:02+00:00",
+   "atualizado_em": "2026-12-18T17:47:02+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3506,
+   "n_observacoes": 3507,
    "observacoes": [
     [
      "2013-01-02",
@@ -14048,6 +14048,10 @@
     [
      "2026-12-17",
      5.7256
+    ],
+    [
+     "2026-12-18",
+     5.6807
     ]
    ]
   },
@@ -14065,13 +14069,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-17",
-   "ultimo_valor": 5.725,
-   "valor_anterior": 5.7685,
-   "coletado_em": "2026-12-18T15:51:52+00:00",
-   "atualizado_em": "2026-12-17T17:58:34+00:00",
+   "data_referencia": "2026-12-18",
+   "ultimo_valor": 5.6801,
+   "valor_anterior": 5.725,
+   "coletado_em": "2026-12-18T17:47:02+00:00",
+   "atualizado_em": "2026-12-18T17:47:02+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3506,
+   "n_observacoes": 3507,
    "observacoes": [
     [
      "2013-01-02",
@@ -28096,6 +28100,10 @@
     [
      "2026-12-17",
      5.725
+    ],
+    [
+     "2026-12-18",
+     5.6801
     ]
    ]
   },
@@ -28117,7 +28125,7 @@
    "data_referencia": "2026-12-17",
    "ultimo_valor": 165026.19,
    "valor_anterior": 163610.0,
-   "coletado_em": "2026-12-18T15:51:52+00:00",
+   "coletado_em": "2026-12-18T17:47:02+00:00",
    "atualizado_em": "2026-12-18T15:51:52+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 40,
