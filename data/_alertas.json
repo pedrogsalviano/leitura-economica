@@ -1,4 +1,20 @@
 {
- "gerado_em": "2026-12-17T17:58:34+00:00",
- "alertas": []
+ "gerado_em": "2026-12-18T15:51:52+00:00",
+ "alertas": [
+  {
+   "serie": "br.ettj.pre.10a",
+   "tipo": "desatualizada",
+   "mensagem": "ultimo dado e de 2026-12-10 (8 dias; limite 7)"
+  },
+  {
+   "serie": "br.ettj.implicita.10a",
+   "tipo": "desatualizada",
+   "mensagem": "ultimo dado e de 2026-12-10 (8 dias; limite 7)"
+  },
+  {
+   "serie": "br.ettj.inclinacao_10a_2a",
+   "tipo": "desatualizada",
+   "mensagem": "ultimo dado e de 2026-12-10 (8 dias; limite 7)"
+  }
+ ]
 }
