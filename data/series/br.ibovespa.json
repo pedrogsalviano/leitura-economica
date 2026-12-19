@@ -13,13 +13,13 @@
  "verificacao_nome": "arquivo_oficial",
  "derivada": false,
  "historico": "a partir de ~45 dias antes da primeira coleta",
- "data_referencia": "2026-12-17",
- "ultimo_valor": 165026.19,
- "valor_anterior": 163610.0,
- "coletado_em": "2026-12-18T17:47:02+00:00",
- "atualizado_em": "2026-12-18T15:51:52+00:00",
+ "data_referencia": "2026-12-18",
+ "ultimo_valor": 165061.41,
+ "valor_anterior": 165026.19,
+ "coletado_em": "2026-12-19T15:05:13+00:00",
+ "atualizado_em": "2026-12-19T15:05:13+00:00",
  "proxima_divulgacao": null,
- "n_observacoes": 40,
+ "n_observacoes": 41,
  "observacoes": [
   ["2026-10-21", 206495.23],
   ["2026-10-22", 204120.12],
@@ -60,6 +60,7 @@
   ["2026-12-14", 163550.43],
   ["2026-12-15", 162465.66],
   ["2026-12-16", 163610.0],
-  ["2026-12-17", 165026.19]
+  ["2026-12-17", 165026.19],
+  ["2026-12-18", 165061.41]
  ]
 }
