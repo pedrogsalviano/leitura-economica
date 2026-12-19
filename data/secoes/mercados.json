@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "mercados",
- "gerado_em": "2026-12-19T15:05:13+00:00",
+ "gerado_em": "2026-12-19T17:12:59+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -20,7 +20,7 @@
    "data_referencia": "2026-12-18",
    "ultimo_valor": 5.6807,
    "valor_anterior": 5.7256,
-   "coletado_em": "2026-12-19T15:05:13+00:00",
+   "coletado_em": "2026-12-19T17:12:59+00:00",
    "atualizado_em": "2026-12-18T17:47:02+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 3507,
@@ -14072,7 +14072,7 @@
    "data_referencia": "2026-12-18",
    "ultimo_valor": 5.6801,
    "valor_anterior": 5.725,
-   "coletado_em": "2026-12-19T15:05:13+00:00",
+   "coletado_em": "2026-12-19T17:12:59+00:00",
    "atualizado_em": "2026-12-18T17:47:02+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 3507,
@@ -28125,7 +28125,7 @@
    "data_referencia": "2026-12-18",
    "ultimo_valor": 165061.41,
    "valor_anterior": 165026.19,
-   "coletado_em": "2026-12-19T15:05:13+00:00",
+   "coletado_em": "2026-12-19T17:12:59+00:00",
    "atualizado_em": "2026-12-19T15:05:13+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 41,
