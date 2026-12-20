@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-19T17:14:41+00:00",
+ "gerado_em": "2026-12-20T15:24:56+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -36129,22 +36129,22 @@
  "validacao_anbima": {
   "pre_1a": {
    "dias": 16,
-   "dif_media_pb": 10.055,
+   "dif_media_pb": 10.0549,
    "dif_max_abs_pb": 20.21
   },
   "pre_2a": {
    "dias": 16,
-   "dif_media_pb": 4.8903,
+   "dif_media_pb": 4.8906,
    "dif_max_abs_pb": 14.5035
   },
   "pre_5a": {
    "dias": 16,
-   "dif_media_pb": 2.4155,
+   "dif_media_pb": 2.4157,
    "dif_max_abs_pb": 18.28
   },
   "pre_10a": {
    "dias": 10,
-   "dif_media_pb": -1.8152,
+   "dif_media_pb": -1.8153,
    "dif_max_abs_pb": 24.33
   },
   "real_1a": {
@@ -36157,12 +36157,12 @@
   },
   "real_5a": {
    "dias": 16,
-   "dif_media_pb": 3.3249,
+   "dif_media_pb": 3.325,
    "dif_max_abs_pb": 22.16
   },
   "real_10a": {
    "dias": 16,
-   "dif_media_pb": 2.6727,
+   "dif_media_pb": 2.6729,
    "dif_max_abs_pb": 20.72
   },
   "implicita_1a": {
@@ -36180,7 +36180,7 @@
   },
   "implicita_10a": {
    "dias": 10,
-   "dif_media_pb": -3.7405,
+   "dif_media_pb": -3.7409,
    "dif_max_abs_pb": 13.213
   }
  }
