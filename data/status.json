@@ -1,10 +1,8 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-20T15:20:28+00:00",
+ "gerado_em": "2026-12-20T17:25:27+00:00",
  "resumo": {
-  "atualizada": 1,
-  "revisada": 4,
-  "sem_novidade": 132
+  "sem_novidade": 137
  },
  "n_alertas": 3,
  "series": {
@@ -120,11 +118,9 @@
   },
   "br.credito.saldo_pib": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "1 valor(es) revisado(s); ultimo: 2017-10-01 46.99 -> 46.98"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 55.18,
    "n_observacoes": 166,
@@ -365,11 +361,9 @@
   },
   "br.fiscal.dbgg_pib": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "1 valor(es) revisado(s); ultimo: 2016-08-01 69.34 -> 69.33"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 83.28,
    "n_observacoes": 166,
@@ -387,11 +381,9 @@
   },
   "br.fiscal.nominal_12m_pib": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "1 valor(es) revisado(s); ultimo: 2015-10-01 9.18 -> 9.19"
-   ],
+   "avisos": [],
    "data_referencia": "2026-10-01",
    "ultimo_valor": 9.38,
    "n_observacoes": 166,
@@ -929,11 +921,9 @@
   },
   "br.pib.nominal_12m": {
    "conector": "bcb_sgs",
-   "situacao": "revisada",
+   "situacao": "sem_novidade",
    "detalhe": null,
-   "avisos": [
-    "61 valor(es) revisado(s); ultimo: 2021-10-01 8814129.2 -> 8814233.9"
-   ],
+   "avisos": [],
    "data_referencia": "2026-11-01",
    "ultimo_valor": 13609695.0,
    "n_observacoes": 167,
@@ -1041,7 +1031,7 @@
   },
   "br.selic.meta": {
    "conector": "bcb_sgs",
-   "situacao": "atualizada",
+   "situacao": "sem_novidade",
    "detalhe": null,
    "avisos": [],
    "data_referencia": "2026-12-20",
