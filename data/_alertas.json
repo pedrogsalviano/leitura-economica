@@ -1,11 +1,6 @@
 {
- "gerado_em": "2026-12-21T19:14:38+00:00",
+ "gerado_em": "2026-12-21T21:10:57+00:00",
  "alertas": [
-  {
-   "serie": "br.selic.diaria",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 11: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
   {
    "serie": "br.ettj.pre.10a",
    "tipo": "desatualizada",

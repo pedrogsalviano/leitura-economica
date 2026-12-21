@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-21T19:17:28+00:00",
+ "gerado_em": "2026-12-21T21:14:05+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -34,16 +34,16 @@
   "implicita_5a5a": 6.6114
  },
  "variacao_no_ano_pb": {
-  "pre_10a": 50.5231,
-  "real_10a": 7.35,
-  "implicita_10a": 39.802,
-  "implicita_5a5a": 14.777
+  "pre_10a": 50.5228,
+  "real_10a": 7.3499,
+  "implicita_10a": 39.8018,
+  "implicita_5a5a": 14.7767
  },
  "leitura": {
   "pergunta": "Por que os juros longos se moveram no ano?",
-  "prefixado_10a_pb": 50.5231,
-  "implicita_10a_pb": 39.802,
-  "real_10a_pb": 7.35
+  "prefixado_10a_pb": 50.5228,
+  "implicita_10a_pb": 39.8018,
+  "real_10a_pb": 7.3499
  },
  "premio_inflacao_aprox": {
   "descricao": "Implícita 5y5y menos a mediana Focus do IPCA para o ano t+4 (proxy grosseira do prêmio de risco de inflação + convexidade + liquidez; não é expectativa pura).",
@@ -36129,22 +36129,22 @@
  "validacao_anbima": {
   "pre_1a": {
    "dias": 16,
-   "dif_media_pb": 10.0549,
+   "dif_media_pb": 10.055,
    "dif_max_abs_pb": 20.21
   },
   "pre_2a": {
    "dias": 16,
-   "dif_media_pb": 4.8906,
+   "dif_media_pb": 4.8905,
    "dif_max_abs_pb": 14.5035
   },
   "pre_5a": {
    "dias": 16,
-   "dif_media_pb": 2.4157,
+   "dif_media_pb": 2.4158,
    "dif_max_abs_pb": 18.28
   },
   "pre_10a": {
    "dias": 10,
-   "dif_media_pb": -1.8153,
+   "dif_media_pb": -1.8148,
    "dif_max_abs_pb": 24.33
   },
   "real_1a": {
@@ -36175,12 +36175,12 @@
   },
   "implicita_5a": {
    "dias": 16,
-   "dif_media_pb": -1.0362,
+   "dif_media_pb": -1.0361,
    "dif_max_abs_pb": 18.9192
   },
   "implicita_10a": {
    "dias": 10,
-   "dif_media_pb": -3.7409,
+   "dif_media_pb": -3.7404,
    "dif_max_abs_pb": 13.213
   }
  }
