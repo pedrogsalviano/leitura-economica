@@ -1,20 +1,25 @@
 {
- "gerado_em": "2026-12-20T17:25:27+00:00",
+ "gerado_em": "2026-12-21T19:14:38+00:00",
  "alertas": [
+  {
+   "serie": "br.selic.diaria",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 11: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
   {
    "serie": "br.ettj.pre.10a",
    "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-12-10 (10 dias; limite 7)"
+   "mensagem": "ultimo dado e de 2026-12-10 (11 dias; limite 7)"
   },
   {
    "serie": "br.ettj.implicita.10a",
    "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-12-10 (10 dias; limite 7)"
+   "mensagem": "ultimo dado e de 2026-12-10 (11 dias; limite 7)"
   },
   {
    "serie": "br.ettj.inclinacao_10a_2a",
    "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-12-10 (10 dias; limite 7)"
+   "mensagem": "ultimo dado e de 2026-12-10 (11 dias; limite 7)"
   }
  ]
 }
