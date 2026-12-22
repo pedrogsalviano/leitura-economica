@@ -1,6 +1,36 @@
 {
- "gerado_em": "2026-12-22T16:59:30+00:00",
+ "gerado_em": "2026-12-22T19:29:01+00:00",
  "alertas": [
+  {
+   "serie": "br.selic.anualizada",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.1178/dados"
+  },
+  {
+   "serie": "br.igpm.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados"
+  },
+  {
+   "serie": "br.ipca.nucleo_ex0.mensal",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 4 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.11427/dados"
+  },
+  {
+   "serie": "br.externo.reservas",
+   "tipo": "erro_fonte",
+   "mensagem": "SGS 13982: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+  },
+  {
+   "serie": "br.ibovespa",
+   "tipo": "erro_fonte",
+   "mensagem": "falhou apos 3 tentativas: HTTPSConnectionPool(host='www.b3.com.br', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+   "serie": "curva.br_di_b3",
+   "tipo": "erro_fonte",
+   "mensagem": "B3 sem resposta nesta coleta; PR261222.zip nao pedido (falhou apos 3 tentativas: HTTPSConnectionPool(host='www.b3.com.br', port=443): Read timed out. (read timeout=30))"
+  },
   {
    "serie": "br.ettj.pre.10a",
    "tipo": "desatualizada",

@@ -1,44 +1,44 @@
 {
- "gerado_em": "2026-12-22T17:02:00+00:00",
+ "gerado_em": "2026-12-22T19:37:00+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 1.6,
+   "segundos": 1.2,
    "data_referencia": "2026-11-01"
   },
   "compostos": {
    "situacao": "ok",
-   "segundos": 20.5,
+   "segundos": 84.0,
    "data_referencia": "2026-12-22"
   },
   "nowcast": {
    "situacao": "ok",
-   "segundos": 0.8,
+   "segundos": 0.6,
    "data_referencia": "2026-12-22"
   },
   "curvas": {
    "situacao": "ok",
-   "segundos": 10.0,
+   "segundos": 9.2,
    "data_referencia": "2026-12-21"
   },
   "copom": {
    "situacao": "ok",
-   "segundos": 2.8,
+   "segundos": 5.9,
    "data_referencia": "2026-12-21"
   },
   "taylor": {
    "situacao": "ok",
-   "segundos": 4.8,
+   "segundos": 3.3,
    "data_referencia": "2026-12-01"
   },
   "trabalho_fiscal": {
    "situacao": "ok",
-   "segundos": 6.0,
+   "segundos": 3.2,
    "data_referencia": "2026-10-01"
   },
   "eua": {
    "situacao": "ok",
-   "segundos": 2.0,
+   "segundos": 1.2,
    "data_referencia": "2026-12-22"
   }
  }

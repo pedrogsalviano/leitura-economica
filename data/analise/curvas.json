@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-22T17:01:44+00:00",
+ "gerado_em": "2026-12-22T19:36:47+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -34,16 +34,16 @@
   "implicita_5a5a": 6.6114
  },
  "variacao_no_ano_pb": {
-  "pre_10a": 47.3443,
-  "real_10a": 14.5453,
-  "implicita_10a": 29.7134,
-  "implicita_5a5a": -3.9138
+  "pre_10a": 47.3439,
+  "real_10a": 14.5454,
+  "implicita_10a": 29.7129,
+  "implicita_5a5a": -3.9149
  },
  "leitura": {
   "pergunta": "Por que os juros longos se moveram no ano?",
-  "prefixado_10a_pb": 47.3443,
-  "implicita_10a_pb": 29.7134,
-  "real_10a_pb": 14.5453
+  "prefixado_10a_pb": 47.3439,
+  "implicita_10a_pb": 29.7129,
+  "real_10a_pb": 14.5454
  },
  "premio_inflacao_aprox": {
   "descricao": "Implícita 5y5y menos a mediana Focus do IPCA para o ano t+4 (proxy grosseira do prêmio de risco de inflação + convexidade + liquidez; não é expectativa pura).",
@@ -5093,7 +5093,7 @@
    ],
    [
     "2026-12-10",
-    13.863
+    13.864
    ],
    [
     "2026-12-11",
@@ -36192,7 +36192,7 @@
   },
   "pre_10a": {
    "dias": 10,
-   "dif_media_pb": -1.6783,
+   "dif_media_pb": -1.6785,
    "dif_max_abs_pb": 24.33
   },
   "real_1a": {
@@ -36228,7 +36228,7 @@
   },
   "implicita_10a": {
    "dias": 10,
-   "dif_media_pb": -3.6133,
+   "dif_media_pb": -3.6135,
    "dif_max_abs_pb": 13.213
   }
  }
