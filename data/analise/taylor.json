@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.taylor",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-22T19:36:56+00:00",
+ "gerado_em": "2026-12-23T16:47:18+00:00",
  "nome": "Regra de Taylor",
  "data_referencia": "2026-12-01",
  "nota": "docs/metodologia/06-regra-de-taylor.md",
@@ -12,15 +12,15 @@
   "selic_meta": 13.75,
   "regra_mediana": 12.5212,
   "regra_minima": 11.2806,
-  "regra_maxima": 13.8489,
+  "regra_maxima": 13.8483,
   "regra_suavizada": 13.5657,
   "variantes_ultimo": {
    "focus_longo_prazo|hp_pib": 12.3617,
    "focus_longo_prazo|desemprego_okun": 12.6807,
    "media_historica_ex_ante|hp_pib": 11.2806,
    "media_historica_ex_ante|desemprego_okun": 11.5997,
-   "juro_real_10a_mercado|hp_pib": 13.5298,
-   "juro_real_10a_mercado|desemprego_okun": 13.8489
+   "juro_real_10a_mercado|hp_pib": 13.5293,
+   "juro_real_10a_mercado|desemprego_okun": 13.8483
   },
   "insumos_ultimo": {
    "expectativa_12m": 5.4903,
@@ -30,7 +30,7 @@
    "coef_okun_estimado": -0.9957,
    "neutro_focus": 6.25,
    "neutro_media_hist": 5.1689,
-   "neutro_mercado_10a": 7.4181,
+   "neutro_mercado_10a": 7.4176,
    "juro_real_ex_ante": 7.8298
   },
   "serie": {
@@ -4077,17 +4077,17 @@
   }
  },
  "eua": {
-  "data_referencia": "2026-10-01",
-  "pce_nucleo_12m": 3.2611,
-  "hiato_okun": 0.5769,
+  "data_referencia": "2026-11-01",
+  "pce_nucleo_12m": 3.4131,
+  "hiato_okun": 0.7769,
   "u_estrela": 4.3884,
   "origem_u_estrela": "CBO (NROU, via FRED)",
-  "effr": 4.0233,
+  "effr": 4.0306,
   "variantes_ultimo": {
-   "taylor1993_r0.5": 4.6801,
-   "balanced_r0.5": 4.9685,
-   "taylor1993_r2.0": 6.1801,
-   "balanced_r2.0": 6.4685
+   "taylor1993_r0.5": 5.008,
+   "balanced_r0.5": 5.3965,
+   "taylor1993_r2.0": 6.508,
+   "balanced_r2.0": 6.8965
   },
   "serie": {
    "taylor1993_r0.5": [
@@ -4693,15 +4693,19 @@
     ],
     [
      "2026-08-01",
-     4.36
+     4.38
     ],
     [
      "2026-09-01",
-     4.41
+     4.46
     ],
     [
      "2026-10-01",
-     4.68
+     4.77
+    ],
+    [
+     "2026-11-01",
+     5.01
     ]
    ],
    "balanced_r0.5": [
@@ -5307,15 +5311,19 @@
     ],
     [
      "2026-08-01",
-     4.66
+     4.67
     ],
     [
      "2026-09-01",
-     4.6
+     4.66
     ],
     [
      "2026-10-01",
-     4.97
+     5.06
+    ],
+    [
+     "2026-11-01",
+     5.4
     ]
    ],
    "taylor1993_r2.0": [
@@ -5921,15 +5929,19 @@
     ],
     [
      "2026-08-01",
-     5.86
+     5.88
     ],
     [
      "2026-09-01",
-     5.91
+     5.96
     ],
     [
      "2026-10-01",
-     6.18
+     6.27
+    ],
+    [
+     "2026-11-01",
+     6.51
     ]
    ],
    "balanced_r2.0": [
@@ -6535,15 +6547,19 @@
     ],
     [
      "2026-08-01",
-     6.16
+     6.17
     ],
     [
      "2026-09-01",
-     6.1
+     6.16
     ],
     [
      "2026-10-01",
-     6.47
+     6.56
+    ],
+    [
+     "2026-11-01",
+     6.9
     ]
    ],
    "effr": [
@@ -7217,7 +7233,7 @@
     ],
     [
      "2026-12-01",
-     4.02
+     4.03
     ]
    ]
   }

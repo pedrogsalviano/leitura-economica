@@ -1,33 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-22T19:29:01+00:00",
+ "gerado_em": "2026-12-23T16:45:28+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-23T09:00:00-03:00",
-   "origem": "ibge",
-   "evento": "Índice Nacional de Preços ao Consumidor Amplo 15",
-   "series": [
-    "br.ipca15.mensal",
-    "br.ipca15.12m"
-   ]
-  },
-  {
-   "quando": "2026-12-23T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Gross Domestic Product",
-   "series": [
-    "us.pib.tt_anualizado"
-   ]
-  },
-  {
-   "quando": "2026-12-23T10:30:00-03:00",
-   "origem": "bea",
-   "evento": "Personal Income and Outlays",
-   "series": [
-    "us.pce.indice",
-    "us.pce_nucleo.indice"
-   ]
-  },
   {
    "quando": "2026-12-28T08:25:00-03:00",
    "origem": "regra",
@@ -219,6 +193,23 @@
   },
   {
    "quando": "2027-05-27T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Personal Income and Outlays",
+   "series": [
+    "us.pce.indice",
+    "us.pce_nucleo.indice"
+   ]
+  },
+  {
+   "quando": "2027-06-25T09:30:00-03:00",
+   "origem": "bea",
+   "evento": "Gross Domestic Product",
+   "series": [
+    "us.pib.tt_anualizado"
+   ]
+  },
+  {
+   "quando": "2027-06-25T09:30:00-03:00",
    "origem": "bea",
    "evento": "Personal Income and Outlays",
    "series": [
