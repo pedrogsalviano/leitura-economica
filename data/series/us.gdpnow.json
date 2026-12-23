@@ -13,10 +13,10 @@
  "verificacao_nome": "catalogo_fred",
  "derivada": false,
  "data_referencia": "2026-10-01",
- "ultimo_valor": 1.4654,
+ "ultimo_valor": 0.7758,
  "valor_anterior": 3.2721,
- "coletado_em": "2026-12-23T16:45:28+00:00",
- "atualizado_em": "2026-12-17T15:54:15+00:00",
+ "coletado_em": "2026-12-23T19:10:35+00:00",
+ "atualizado_em": "2026-12-23T19:10:35+00:00",
  "proxima_divulgacao": null,
  "n_observacoes": 56,
  "observacoes": [
@@ -75,6 +75,6 @@
   ["2026-01-01", 1.2392],
   ["2026-04-01", 1.54],
   ["2026-07-01", 3.2721],
-  ["2026-10-01", 1.4654]
+  ["2026-10-01", 0.7758]
  ]
 }

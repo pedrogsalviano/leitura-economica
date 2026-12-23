@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.eua",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-23T16:47:23+00:00",
+ "gerado_em": "2026-12-23T19:12:47+00:00",
  "nome": "Estados Unidos (resumo)",
  "data_referencia": "2026-12-23",
  "nota": "docs/metodologia/09-eua.md",
@@ -11117,7 +11117,7 @@
   }
  },
  "gdpnow": {
-  "ultimo": 1.4654,
+  "ultimo": 0.7758,
   "data": "2026-10-01"
  },
  "compostos": {

@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.curvas",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-23T16:47:13+00:00",
+ "gerado_em": "2026-12-23T19:12:37+00:00",
  "nome": "Curvas de juros e decomposição dos juros longos",
  "metodo": "Nelson-Siegel-Svensson ajustado aos preços dos títulos do Tesouro Direto (média das taxas de compra e venda), dias úteis base 252; implícita por Fisher; 5y5y forward.",
  "nota": "docs/metodologia/04-curvas-e-decomposicao.md",
@@ -23,7 +23,7 @@
   "real_n": 15,
   "implicita_3a": 6.0633,
   "implicita_5a": 6.1017,
-  "implicita_10a": 6.2768,
+  "implicita_10a": 6.2767,
   "implicita_5a5a": 6.4521
  },
  "fim_do_ano_anterior": {
@@ -34,16 +34,16 @@
   "implicita_5a5a": 6.6114
  },
  "variacao_no_ano_pb": {
-  "pre_10a": 38.617,
-  "real_10a": 12.9359,
-  "implicita_10a": 23.1815,
-  "implicita_5a5a": -15.9371
+  "pre_10a": 38.6169,
+  "real_10a": 12.9361,
+  "implicita_10a": 23.1813,
+  "implicita_5a5a": -15.9378
  },
  "leitura": {
   "pergunta": "Por que os juros longos se moveram no ano?",
-  "prefixado_10a_pb": 38.617,
-  "implicita_10a_pb": 23.1815,
-  "real_10a_pb": 12.9359
+  "prefixado_10a_pb": 38.6169,
+  "implicita_10a_pb": 23.1813,
+  "real_10a_pb": 12.9361
  },
  "premio_inflacao_aprox": {
   "descricao": "Implícita 5y5y menos a mediana Focus do IPCA para o ano t+4 (proxy grosseira do prêmio de risco de inflação + convexidade + liquidez; não é expectativa pura).",
@@ -5097,7 +5097,7 @@
    ],
    [
     "2026-12-10",
-    13.864
+    13.863
    ],
    [
     "2026-12-11",
@@ -36225,13 +36225,13 @@
  "validacao_anbima": {
   "pre_1a": {
    "dias": 18,
-   "dif_media_pb": 10.651,
+   "dif_media_pb": 10.6509,
    "dif_max_abs_pb": 20.21
   },
   "pre_2a": {
    "dias": 18,
-   "dif_media_pb": 5.1698,
-   "dif_max_abs_pb": 14.317
+   "dif_media_pb": 5.1699,
+   "dif_max_abs_pb": 14.3169
   },
   "pre_5a": {
    "dias": 18,
@@ -36240,7 +36240,7 @@
   },
   "pre_10a": {
    "dias": 10,
-   "dif_media_pb": -1.814,
+   "dif_media_pb": -1.8144,
    "dif_max_abs_pb": 24.33
   },
   "real_1a": {
@@ -36276,7 +36276,7 @@
   },
   "implicita_10a": {
    "dias": 10,
-   "dif_media_pb": -3.7399,
+   "dif_media_pb": -3.7403,
    "dif_max_abs_pb": 13.213
   }
  }
