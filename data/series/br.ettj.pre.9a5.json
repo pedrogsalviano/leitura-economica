@@ -1,0 +1,32 @@
+{
+ "esquema": "1.0",
+ "id": "br.ettj.pre.9a5",
+ "nome": "Juro prefixado - 9,5 anos (ETTJ Anbima)",
+ "pais": "BR",
+ "secao": "juros",
+ "unidade": "% a.a.",
+ "frequencia": "diaria",
+ "fonte": "Anbima (ETTJ)",
+ "codigo": "ETTJ PRE / vertice 2394 d.u.",
+ "url": "https://www.anbima.com.br/informacoes/est-termo/CZ.asp",
+ "licenca": "Anbima: termos de uso a confirmar antes de publicar (decisao D1)",
+ "verificacao_nome": "arquivo_oficial",
+ "derivada": false,
+ "historico": "a partir de 16/12/2026 (a fonte guarda ~5 dias uteis)",
+ "data_referencia": "2026-12-24",
+ "ultimo_valor": 14.0507,
+ "valor_anterior": 14.0511,
+ "coletado_em": "2026-12-24T16:38:51+00:00",
+ "atualizado_em": "2026-12-24T16:38:51+00:00",
+ "proxima_divulgacao": null,
+ "n_observacoes": 7,
+ "observacoes": [
+  ["2026-12-16", 14.4073],
+  ["2026-12-17", 14.2488],
+  ["2026-12-18", 14.1591],
+  ["2026-12-21", 14.109],
+  ["2026-12-22", 14.0128],
+  ["2026-12-23", 14.0511],
+  ["2026-12-24", 14.0507]
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-23T19:10:35+00:00",
+ "gerado_em": "2026-12-24T16:38:51+00:00",
  "indicadores": [
   {
    "rotulo": "PIB (t/t, com ajuste sazonal)",
@@ -13,7 +13,7 @@
    "frequencia": "trimestral",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 5932 / v6564",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": "2027-03-02T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -28,7 +28,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.caged.estoque",
    "codigo": "diferenca(br.caged.estoque)",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -43,7 +43,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 6381 / v4099",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": "2026-12-29T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -58,7 +58,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 1737 / v2265",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": "2027-01-12T09:00:00-03:00",
    "verificacao_nome": "sidra"
   },
@@ -73,7 +73,7 @@
    "frequencia": "mensal",
    "fonte": "IBGE (SIDRA)",
    "codigo": "SIDRA 3065 / v1120",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "sidra"
   },
@@ -88,7 +88,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.ipca.nucleo_ms.mensal",
    "codigo": "acumulado_12m(br.ipca.nucleo_ms.mensal)",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -108,32 +108,32 @@
    "verificacao_nome": "catalogo_bcb"
   },
   {
-   "rotulo": "Prefixado 10 anos",
-   "serie": "br.ettj.pre.10a",
+   "rotulo": "Prefixado 9,5 anos",
+   "serie": "br.ettj.pre.9a5",
    "disponivel": true,
-   "ultimo_valor": 14.6749,
-   "valor_anterior": 14.6796,
+   "ultimo_valor": 14.0507,
+   "valor_anterior": 14.0511,
    "unidade": "% a.a.",
-   "data_referencia": "2026-12-10",
+   "data_referencia": "2026-12-24",
    "frequencia": "diaria",
    "fonte": "Anbima (ETTJ)",
-   "codigo": "ETTJ PRE / vertice 2520 d.u.",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "codigo": "ETTJ PRE / vertice 2394 d.u.",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
   {
-   "rotulo": "Inclinacao 10a - 2a",
-   "serie": "br.ettj.inclinacao_10a_2a",
+   "rotulo": "Inclinacao 9,5a - 2a",
+   "serie": "br.ettj.inclinacao_9a5_2a",
    "disponivel": true,
-   "ultimo_valor": 0.7871,
-   "valor_anterior": 0.7749,
+   "ultimo_valor": 0.6264,
+   "valor_anterior": 0.6271,
    "unidade": "p.p.",
-   "data_referencia": "2026-12-10",
+   "data_referencia": "2026-12-24",
    "frequencia": "diaria",
-   "fonte": "Calculo proprietario sobre br.ettj.pre.10a, br.ettj.pre.2a",
-   "codigo": "subtracao(br.ettj.pre.10a, br.ettj.pre.2a)",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "fonte": "Calculo proprietario sobre br.ettj.pre.9a5, br.ettj.pre.2a",
+   "codigo": "subtracao(br.ettj.pre.9a5, br.ettj.pre.2a)",
+   "coletado_em": "2026-12-24T16:38:51+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },

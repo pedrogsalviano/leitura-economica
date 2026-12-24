@@ -1,45 +1,40 @@
 {
- "gerado_em": "2026-12-23T19:12:47+00:00",
+ "gerado_em": "2026-12-24T16:40:03+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 1.6,
+   "segundos": 0.8,
    "data_referencia": "2026-12-01"
   },
   "compostos": {
-   "situacao": "ok",
-   "segundos": 25.7,
-   "data_referencia": "2026-12-23"
+   "situacao": "erro",
+   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Req"
   },
   "nowcast": {
-   "situacao": "ok",
-   "segundos": 0.8,
-   "data_referencia": "2026-12-23"
+   "situacao": "erro",
+   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTrimestrais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><hea"
   },
   "curvas": {
    "situacao": "ok",
-   "segundos": 9.9,
-   "data_referencia": "2026-12-22"
+   "segundos": 5.2,
+   "data_referencia": "2026-12-23"
   },
   "copom": {
-   "situacao": "ok",
-   "segundos": 3.5,
-   "data_referencia": "2026-12-22"
+   "situacao": "erro",
+   "detalhe": "ErroFonte('JSON invalido em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400: b\\'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\\\r\\\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\\\r\\\\n  \"http://www.w3.org/T\\'')"
   },
   "taylor": {
-   "situacao": "ok",
-   "segundos": 1.5,
-   "data_referencia": "2026-12-01"
+   "situacao": "erro",
+   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
   },
   "trabalho_fiscal": {
-   "situacao": "ok",
-   "segundos": 3.4,
-   "data_referencia": "2026-10-01"
+   "situacao": "erro",
+   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
   },
   "eua": {
    "situacao": "ok",
-   "segundos": 2.0,
-   "data_referencia": "2026-12-23"
+   "segundos": 0.8,
+   "data_referencia": "2026-12-24"
   }
  }
 }

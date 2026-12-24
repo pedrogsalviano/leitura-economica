@@ -1,0 +1,31 @@
+{
+ "esquema": "1.0",
+ "id": "br.ettj.inclinacao_9a5_2a",
+ "nome": "Inclinacao da curva prefixada: 9,5 anos - 2 anos",
+ "pais": "BR",
+ "secao": "juros",
+ "unidade": "p.p.",
+ "frequencia": "diaria",
+ "fonte": "Calculo proprietario sobre br.ettj.pre.9a5, br.ettj.pre.2a",
+ "codigo": "subtracao(br.ettj.pre.9a5, br.ettj.pre.2a)",
+ "url": null,
+ "licenca": "derivada das series de origem",
+ "verificacao_nome": "derivada",
+ "derivada": true,
+ "data_referencia": "2026-12-24",
+ "ultimo_valor": 0.6264,
+ "valor_anterior": 0.6271,
+ "coletado_em": "2026-12-24T16:38:51+00:00",
+ "atualizado_em": "2026-12-24T16:38:51+00:00",
+ "proxima_divulgacao": null,
+ "n_observacoes": 7,
+ "observacoes": [
+  ["2026-12-16", 0.7294],
+  ["2026-12-17", 0.6753],
+  ["2026-12-18", 0.6477],
+  ["2026-12-21", 0.567],
+  ["2026-12-22", 0.5659],
+  ["2026-12-23", 0.6271],
+  ["2026-12-24", 0.6264]
+ ]
+}
