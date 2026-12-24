@@ -79,11 +79,12 @@ As datas são as dos commits e dos relatórios.
 
 ## 4. O que ficou pendente
 
-### 4.1 Problemas encontrados em 24/12/2026 (não corrigidos)
+### 4.1 Problemas encontrados em 24/12/2026 (só o primeiro foi corrigido)
 
-1. **A coleta roda duas vezes por dia, contra a decisão D3.** O commit `4d39926` mudou o cron de reserva para
-   `25 12 * * *`, mas o passo "Decidir se coleta" de `coleta.yml` ainda compara com `30 12 * * *`. A
-   comparação nunca é verdadeira, então a rede de segurança sempre coleta de novo. Correção: igualar os textos.
+1. **A coleta rodava duas vezes por dia, contra a decisão D3 (corrigido em 24/12/2026).** O commit `4d39926`
+   mudou o cron de reserva para `25 12 * * *`, mas o passo "Decidir se coleta" de `coleta.yml` continuou
+   comparando com `30 12 * * *`, então a rede de segurança sempre coletava de novo. Os dois textos agora são
+   iguais; ao mudar um, mudar o outro.
 2. **A meta das 07:00 não está sendo cumprida.** O cron pede 06:25 de Brasília, mas de 17/12 a 23/12 a
    primeira gravação do dia saiu entre 12:09 e 16:18. O atraso é do agendador do GitHub; uma saída é um
    disparador externo, já citado em `docs/03-horarios.md`.

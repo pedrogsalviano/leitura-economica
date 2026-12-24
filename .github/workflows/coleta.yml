@@ -45,7 +45,8 @@ jobs:
         id: decidir
         run: |
           rodar=true
-          if [ "${{ github.event.schedule }}" = "30 12 * * *" ]; then
+          # este texto tem de ser igual ao segundo cron do topo do arquivo
+          if [ "${{ github.event.schedule }}" = "25 12 * * *" ]; then
             ultima=$(jq -r '.gerado_em // ""' data/status.json 2>/dev/null | cut -c1-10)
             if [ "$ultima" = "$(date -u +%F)" ]; then
               echo "A coleta de hoje ($ultima) já rodou; rede de segurança não precisa agir."
