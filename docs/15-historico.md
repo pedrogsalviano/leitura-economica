@@ -26,6 +26,7 @@ As datas são as dos commits e dos relatórios.
 | 08/12 | A B3 não responde e a coleta estoura o limite de 30 minutos, perdendo também as outras fontes. | (execução cancelada) | |
 | 09/12 | Correção: espera curta e teto de tempo para a B3, cuja falha não derruba mais a coleta. **Última mudança de código.** | `ecb1309` | |
 | 10/12 em diante | Só commits automáticos de dados. | `rio-brembo-bot` | |
+| 24/12 | **Página Vieses**, terceira área do site: 14 vieses e 10 conceitos, a partir de um artifact do Pedro. O topo foi refeito no celular para caber três áreas. | (este commit) | CLAUDE.md, "Página Vieses" |
 
 ## 2. Decisões e motivos
 
@@ -65,6 +66,12 @@ As datas são as dos commits e dos relatórios.
 | Contorno dos continentes do Natural Earth | Exceção declarada à regra de fontes oficiais: só desenho, nenhum número. |
 | Sem união conjugal | Decisão do Pedro. A pesquisa não achou no SIDRA uma tabela de estado civil legal do Censo 2022. |
 | Coleta única, congelada em 08/12/2026 | Decisão do Pedro; motivo não registrado. Atualizar só a pedido. |
+
+### Página Vieses
+
+- Nome "Vieses", sem acento, e "Biases" em inglês. Topo do site com o miolo do artifact, sem reescrever os textos.
+- Exceção à regra de fontes oficiais: é conteúdo editorial. Créditos aos autores no fim da página.
+- As frases que citavam os cards de origem foram reescritas, porque o visitante não os vê.
 
 ## 3. Erros que ensinaram algo
 

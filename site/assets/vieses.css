@@ -1,0 +1,57 @@
+/* Vieses: só o miolo da página, preso ao contêiner .vieses. As cores e as fontes vêm de estilo.css.
+   Gerado a partir do artifact original; o topo e o rodapé são os do site. */
+main.vieses { max-width: none; padding: 0; overflow-x: clip; overflow-wrap: normal; font: 300 18px/1.6 var(--titulo); }
+.vieses, .vieses * { min-width: 0; }
+.vieses section { padding-bottom: 0; }
+/* só o idioma do site aparece no miolo; não vale para o botão de idioma, que fica no topo */
+html:not([lang="en"]) .vieses [lang="en"], html[lang="en"] .vieses [lang="pt"] { display: none; }
+/* duas partes no menu: juntas à esquerda, em vez de uma em cada ponta */
+@media (min-width: 72rem) { .menu-vieses nav { justify-content: flex-start; gap: 1.5rem; } }
+.vieses .wrap { max-width:1120px;margin:0 auto;padding:0 max(5vw,16px) }
+.vieses h1, .vieses h2, .vieses h3 { font-weight:300;margin:0;text-wrap:pretty }
+.vieses .kick, .vieses .lab, .vieses .cap { font-family:var(--corpo);color:var(--thin) }
+.vieses .kick { font-size:15px;font-weight:500;margin:0 0 12px }
+.vieses .cap { font-size:14px }
+.vieses svg.line { display:block;width:100vw;margin-left:calc(50% - 50vw);overflow:visible }
+.vieses .ln { fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round }
+.vieses .ln.red { stroke:var(--pencil) }
+.vieses .ln.thin { stroke:var(--thin);stroke-width:1.6 }
+.vieses .ln.dash { stroke:var(--thin);stroke-width:1.5;stroke-dasharray:3 8 }
+.vieses .ln.faint { stroke:var(--faint);stroke-width:2 }
+.vieses .lab { font-size:13px;font-weight:500;fill:var(--thin);opacity:0;transition:opacity .6s ease }
+.vieses .lab.r { fill:var(--pencil) }
+.vieses svg.line .ln { opacity:0 }
+.vieses svg.line.in .ln { opacity:1 }
+.vieses svg.line.in .lab { opacity:1 }
+.vieses .reveal { opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1) }
+.vieses .reveal.in { opacity:1;transform:none }
+.vieses :where(.abertura) { padding-top:clamp(40px,8vw,104px) }
+.vieses h1 { font-size:clamp(50px,9vw,118px);line-height:1;letter-spacing:-.025em;max-width:1000px }
+.vieses .lede { font-size:clamp(20px,2.2vw,26px);line-height:1.4;max-width:40rem;margin:22px 0 0 }
+.vieses .chap { padding-top:clamp(28px,5vw,64px);padding-bottom:8px }
+.vieses .chap h2 { font-size:clamp(36px,5.4vw,62px);line-height:1.02;letter-spacing:-.01em }
+.vieses .chap p.l { font-size:20px;max-width:36rem;margin:16px 0 0 }
+.vieses .idx { display:flex;flex-wrap:wrap;gap:4px 18px;margin:24px 0 0;padding:0;list-style:none;font:500 14px/1.8 var(--corpo) }
+.vieses .idx a { color:var(--thin);text-decoration:none;border-bottom:1px solid var(--grid2) }
+.vieses .idx a:hover { color:var(--ink);border-color:var(--ink) }
+.vieses .item { padding:clamp(36px,5vw,64px) 0 8px;border-top:1px solid var(--grid) }
+.vieses .item:first-of-type { border-top:0 }
+.vieses .tag { font:500 14px var(--corpo);color:var(--thin);margin:0 0 8px }
+.vieses .item h3 { font-size:clamp(34px,4.4vw,52px);line-height:1.02;letter-spacing:-.01em }
+.vieses .thesis { font-size:clamp(21px,2.3vw,27px);line-height:1.32;margin:14px 0 0;max-width:46rem;font-weight:300 }
+.vieses .item svg.line { height:180px;margin-top:6px;margin-bottom:6px }
+.vieses .cols { display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start }
+.vieses .cols p { margin:0 }
+.vieses .do { background:var(--wash);padding:18px 22px;border-top:1px dashed var(--grid2) }
+.vieses .do b { display:block;font:600 13px var(--corpo);color:var(--pencil);margin-bottom:6px }
+.vieses .do span { font-size:20px;line-height:1.35 }
+.vieses .note { font:400 14px/1.55 var(--corpo);color:var(--thin);margin:14px 0 0!important }
+@media(max-width:760px) {
+  .vieses .cols { grid-template-columns:minmax(0,1fr) }
+}
+.vieses :where(.creditos) { padding:30px 0 70px }
+.vieses .creditos p { font:400 14px/1.6 var(--corpo);color:var(--thin);max-width:44rem;margin:0 }
+/* respiro entre o topo fixo e a abertura */
+.vieses .abertura { padding-top: clamp(28px,4vw,56px); }
+.vieses .creditos { padding-bottom: 32px; }
+.vieses .creditos a { color: inherit; }

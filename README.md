@@ -11,6 +11,9 @@ Além do painel, o site tem a página **Gente**: quem são os brasileiros por tr
 trabalho, renda, escolaridade e onde moram), com dados do Censo 2022 e da PNAD Contínua do IBGE,
 coletados uma vez e conferidos um a um.
 
+A página **Vieses** é um guia ilustrado de 14 vieses cognitivos e 10 conceitos do mundo moderno. É conteúdo
+editorial, sem dados oficiais.
+
 O código, os testes e os textos foram produzidos por IA, sob direção e revisão humanas. Não é
 recomendação de investimento.
 
@@ -39,7 +42,7 @@ fontes oficiais ──► connectors/ ──► pipeline/ ──► data/*.json 
 | `pipeline/` | Catálogo de séries, orquestração, validação, calendário de divulgações, monitor de prazos. |
 | `analise/` | Indicadores próprios, um módulo por método. |
 | `data/` | JSON publicados (séries, seções, análises, status). Gravados pelo robô da coleta. |
-| `site/` | Páginas estáticas: painel, Sobre e Status. Sem biblioteca externa além das fontes tipográficas. |
+| `site/` | Páginas estáticas: painel, Gente, Vieses, Sobre e Status. Sem biblioteca externa além das fontes tipográficas. |
 | `tests/` | Testes unitários, teste de integração e verificações independentes contra as fontes. |
 | `docs/` | Pesquisa de fontes, esquema dos dados, notas metodológicas, relatórios de cada fase e o guia de manutenção. |
 | `.github/workflows/` | `coleta.yml` (diária), `monitor.yml` (prazos), `publicar.yml` (site sem coleta), `testes.yml`. |

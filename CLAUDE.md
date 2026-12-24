@@ -103,8 +103,8 @@ economista de banco central.
 - O arrasto gira só na abertura (globo) e nas cidades (órbita). Zoom no ponto: duplo clique, Ctrl + roda, pinça.
 - Mais de 4 grupos: tinta e tinta fina alternadas e rótulo; clicar na legenda destaca o grupo. Renda: cinco
   faixas do claro ao escuro, com régua de valores nas divisas.
-- **Áreas do site (Pedro, 08/12/2026):** o topo de todas as páginas tem `<nav class="areas">` com Painel e
-  Gente em destaque; novas áreas (ex.: fiscal didático) entram ali. Gente tem menu próprio de temas.
+- **Áreas do site (Pedro, 08/12/2026):** o topo de todas as páginas tem `<nav class="areas">` com Painel,
+  Gente e Vieses em destaque; novas áreas (ex.: fiscal didático) entram ali. Gente tem menu próprio de temas.
 - **Todo PNG baixado leva "leituraeconomica.com"** (mapa da Gente e gráficos do painel, em graficos.js).
 - Todo percentual é sobre a base declarada do recorte; quem está fora da base continua no desenho, apagado.
 - Exceção à regra de fontes oficiais: o contorno dos continentes vem do Natural Earth (domínio público),
@@ -114,6 +114,19 @@ economista de banco central.
   A página mostra a data de cada dado. Atualizar só quando o Pedro pedir, rodando o comando abaixo à mão.
 - Rodar: `.venv\Scripts\python -m pipeline.gente`; aceite: `.venv\Scripts\python tests\verify_gente.py`
   (não pode importar /connectors nem /pipeline; confere todos os valores na API servicodados do IBGE).
+
+## Página Vieses (decisões do Pedro, 24/12/2026)
+- `site/vieses.html` + assets/vieses.css e vieses.js, terceira área do topo (inglês: "Biases"). 14 vieses cognitivos
+  e 10 conceitos, cada um com um traço. Veio de um artifact do Pedro e entra como está: textos, desenhos e animação.
+- **Exceção à regra de dados:** é conteúdo editorial, sem dados oficiais. Não entra na coleta, no monitor nem nos
+  verificadores, e o rodapé da página não diz que ela usa dados oficiais.
+- Única reescrita: as frases que citavam os "cards" de origem (6 em cada língua). Créditos no fim da página, sem
+  mencionar autorização.
+- O miolo usa pares `<span lang="pt">` / `<span lang="en">`, não `data-pt` (definirIdioma troca o textContent). Todo o
+  CSS fica preso a `.vieses`. A biblioteca `TR` de vieses.js é cópia própria: não trocar pela de traco.js.
+- `ajeitar()` só move rótulos em tela estreita, para não saírem da tela nem se sobreporem; os traços não mudam.
+- Com três áreas, no celular o botão de tema é um símbolo e o topo cabe numa linha a partir de 360 px. Uma quarta área
+  não cabe: antes de criar outra, repensar o topo.
 
 ## Marca (decisões do Pedro, 07/12/2026)
 - Produto = **Leitura Econômica**. A Rio Brembo é só a empresa e aparece UMA vez no site: no fim do

@@ -53,6 +53,7 @@ svg.traco.saida { height: 44px; width: calc(100% + 2rem); margin: 0 -1rem .75rem
 .marca-linha path { fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 /* áreas do site (Painel, Gente): ficam junto da marca, com o lápis vermelho marcando onde o leitor está */
 .areas { display: flex; gap: .2rem 1.1rem; align-items: baseline; margin: .12rem 0 0 .9rem; }
+.areas a, .topo-acoes button { white-space: nowrap; }
 .areas a { font-family: var(--titulo); font-weight: 400; font-size: 1.125rem; line-height: 1.3; color: var(--thin); text-decoration: none; border-bottom: 2px solid transparent; }
 .areas a:hover { color: var(--ink); }
 .areas a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--pencil); }
@@ -229,3 +230,18 @@ footer strong { font-family: var(--titulo); font-weight: 400; font-size: 1.0625r
   #b-idioma::after { font-size: .75rem; content: "EN"; }
   html[lang="en"] #b-idioma::after { content: "PT"; }
 }
+/* celular: com três áreas (Painel, Gente, Vieses), o botão de tema vira símbolo e tudo encolhe um pouco para caber numa linha */
+@media (max-width: 31.99rem) {
+  .topo-linha { padding: .5rem .65rem; }
+  .marca { font-size: 1.03rem; }
+  .areas { margin-left: .2rem; gap: .2rem .45rem; }
+  .areas a { font-size: .9375rem; }
+  html[lang="en"] .areas a { font-size: .8125rem; }
+  .topo-acoes button { padding: .2rem .35rem; }
+  #b-tema { font-size: 0; }
+  #b-tema::after { content: ""; display: block; width: .7rem; height: .7rem; border: 1.5px solid currentColor; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+}
+/* entre celular e tablet o link Sobre também fica só no menu */
+@media (min-width: 40rem) and (max-width: 47.99rem) { .topo:has(.menu) .so-largo { display: none; } }
+@media (max-width: 23.25rem) { html[lang="en"] .areas { gap: .2rem .35rem; } html[lang="en"] .areas a { font-size: .75rem; } html[lang="en"] .marca { font-size: 1rem; } }
+@media (max-width: 21.99rem) { .topo-linha { flex-wrap: wrap; } }
