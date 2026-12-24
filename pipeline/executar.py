@@ -102,6 +102,9 @@ def _conferir_atraso(dados: Path, hoje: date, status: dict, alertas: list) -> No
             continue
         idade = (hoje - date.fromisoformat(reg["data_referencia"])).days
         reg["idade_dias"] = idade
+        sub = status.get(spec.get("substituta") or "", {}).get("data_referencia")
+        if sub and (hoje - date.fromisoformat(sub)).days <= spec["max_atraso_dias"]:
+            continue  # a fonte parou de publicar este vértice e a substituta está em dia
         if idade > spec["max_atraso_dias"]:
             reg["desatualizada"] = True
             alertas.append({"serie": spec["id"], "tipo": "desatualizada",
@@ -151,8 +154,13 @@ def _publicar_agregados(dados: Path, cal: dict, agora: str, status: dict, alerta
         arm.gravar_json(dados / "secoes" / f"{secao}.json", {"esquema": arm.VERSAO_ESQUEMA, "secao": secao,
                                                              "gerado_em": agora, "series": docs})
     cartoes = []
+    catalogo_por_id = {s["id"]: s for s in catalogo.SERIES}
     for rotulo, sid in catalogo.FAIXA:
         doc = arm.ler_serie(dados, sid)
+        sub = catalogo_por_id.get(sid, {}).get("substituta")
+        doc_sub = arm.ler_serie(dados, sub) if sub else None
+        if doc_sub and (not doc or doc_sub["data_referencia"] > doc["data_referencia"]):
+            rotulo, sid, doc = catalogo.ROTULO_SUBSTITUTA.get(sub, doc_sub["nome"]), sub, doc_sub
         if not doc:
             cartoes.append({"rotulo": rotulo, "serie": sid, "disponivel": False})
             continue
@@ -168,6 +176,8 @@ def _publicar_agregados(dados: Path, cal: dict, agora: str, status: dict, alerta
         if doc:
             leve = {k: v for k, v in doc.items() if k != "observacoes"}
             leve["max_atraso_dias"] = spec["max_atraso_dias"]
+            if spec.get("substituta"):
+                leve["substituta"] = spec["substituta"]
             leves.append(leve)
     arm.gravar_json(dados / "catalogo.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora, "series": leves})
     arm.gravar_json(dados / "calendario.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora,

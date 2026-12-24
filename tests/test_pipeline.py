@@ -192,3 +192,19 @@ def test_conector_que_quebra_nao_derruba_os_outros(mini, tmp_path, monkeypatch):
     monkeypatch.setitem(CONECTORES, "falso", Quebrado)
     r = rodar(tmp_path)
     assert r["status"]["t.a"]["situacao"] == "erro_fonte" and (tmp_path / "status.json").exists()
+
+
+def test_substituta_entra_na_faixa_e_cala_o_alerta(mini, tmp_path, monkeypatch):
+    catalogo.SERIES[0]["substituta"] = "t.b"
+    monkeypatch.setitem(catalogo.ROTULO_SUBSTITUTA, "t.b", "B no lugar de A")
+    base = mensal(60)
+    mini.update({"t.a": base[:-8], "t.b": base})
+    r = rodar(tmp_path)
+    cartao = json.loads((tmp_path / "latest.json").read_text(encoding="utf-8"))["indicadores"][0]
+    assert cartao["serie"] == "t.b" and cartao["rotulo"] == "B no lugar de A"
+    assert "t.a" not in [a["serie"] for a in r["alertas"]]
+
+    # a série principal voltou: ela reassume o lugar
+    mini.update({"t.a": base, "t.b": base})
+    rodar(tmp_path)
+    assert json.loads((tmp_path / "latest.json").read_text(encoding="utf-8"))["indicadores"][0]["serie"] == "t.a"

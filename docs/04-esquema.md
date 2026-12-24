@@ -61,6 +61,7 @@ horários em ISO 8601 com fuso. Números com ponto decimal.
 | `atualizado_em` | Momento (UTC) da última coleta em que algum valor mudou. |
 | `proxima_divulgacao` | Próxima data oficial de divulgação, quando há calendário para a série (IBGE, BEA, Focus); senão `null`. |
 | `historico` | Só aparece em séries que não têm histórico desde 2013 na fonte, explicando o porquê. |
+| `substituta` | Só em `catalogo.json`: série mostrada no lugar desta enquanto tiver dado mais novo (vértice de 10 anos da Anbima em branco → 9,5 anos). |
 | `observacoes` | Lista `[data, valor]` em ordem crescente, sem datas repetidas. |
 
 ### Séries sem histórico desde 2013 (limite da fonte, verificado)

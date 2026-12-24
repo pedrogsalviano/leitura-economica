@@ -204,9 +204,22 @@ for _curva, _rot, _un in [("pre", "Juro prefixado", "% a.a."), ("ipca", "Juro re
               {"curva": _curva, "vertice": _du}, secao="juros", unidade=_un, freq="diaria", fonte="Anbima (ETTJ)",
               codigo=f"ETTJ {_curva.upper()} / vertice {_du} d.u.", url=ANBIMA_URL,
               licenca="Anbima: termos de uso a confirmar antes de publicar (decisao D1)",
-              verificacao="arquivo_oficial", historico="a partir da primeira coleta (a fonte guarda ~5 dias uteis)")
+              verificacao="arquivo_oficial", historico="a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
+              substituta=f"br.ettj.{_curva}.9a5" if _anos == 10 and _curva != "ipca" else None)
+# A Anbima não extrapola: quando o prefixado mais longo do Tesouro fica com menos de 2.520 dias úteis, o vértice
+# de 10 anos do prefixado e da implícita vem em branco (desde 11/12/2026). `substituta` é a série mostrada no
+# lugar enquanto tiver dado mais novo; quando o vértice de 10 anos voltar, ele volta sozinho ao site.
+for _curva, _rot in [("pre", "Juro prefixado"), ("implicita", "Inflacao implicita")]:
+    serie(f"br.ettj.{_curva}.9a5", f"{_rot} - 9,5 anos (ETTJ Anbima)", "anbima",
+          {"curva": _curva, "vertice": 2394}, secao="juros", unidade="% a.a.", freq="diaria", fonte="Anbima (ETTJ)",
+          codigo=f"ETTJ {_curva.upper()} / vertice 2394 d.u.", url=ANBIMA_URL,
+          licenca="Anbima: termos de uso a confirmar antes de publicar (decisao D1)",
+          verificacao="arquivo_oficial", historico="a partir de 16/12/2026 (a fonte guarda ~5 dias uteis)")
 derivada("br.ettj.inclinacao_10a_2a", "Inclinacao da curva prefixada: 10 anos - 2 anos", "subtracao",
-         ["br.ettj.pre.10a", "br.ettj.pre.2a"], secao="juros", unidade="p.p.", freq="diaria")
+         ["br.ettj.pre.10a", "br.ettj.pre.2a"], secao="juros", unidade="p.p.", freq="diaria",
+         substituta="br.ettj.inclinacao_9a5_2a")
+derivada("br.ettj.inclinacao_9a5_2a", "Inclinacao da curva prefixada: 9,5 anos - 2 anos", "subtracao",
+         ["br.ettj.pre.9a5", "br.ettj.pre.2a"], secao="juros", unidade="p.p.", freq="diaria")
 serie("br.ibovespa", "Ibovespa - fechamento", "b3", {"indice": "IBOV"}, secao="mercados", unidade="pontos",
       freq="diaria", fonte="B3 (boletim diario, BVBG.087)", codigo="IR{aammdd}.zip / IBOV / ClsgPric",
       url="https://www.b3.com.br/pesquisapregao/download?filelist=IR{aammdd}.zip",
@@ -304,6 +317,9 @@ FAIXA = [
     ("Dolar PTAX", "br.cambio.ptax_venda"),
     ("Divida bruta (DBGG)", "br.fiscal.dbgg_pib"),
 ]
+
+# rótulo do cartão quando a substituta está no lugar da série da faixa
+ROTULO_SUBSTITUTA = {"br.ettj.pre.9a5": "Prefixado 9,5 anos", "br.ettj.inclinacao_9a5_2a": "Inclinacao 9,5a - 2a"}
 
 POR_ID = {s["id"]: s for s in SERIES}
 assert len(POR_ID) == len(SERIES), "id de serie repetido no catalogo"

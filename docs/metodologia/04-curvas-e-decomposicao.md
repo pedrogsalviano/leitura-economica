@@ -17,7 +17,7 @@ da Anbima** nos dias em que temos as duas.
 - Curva: **Nelson-Siegel-Svensson** (Nelson e Siegel, 1987; Svensson, 1994) ajustada minimizando o erro de
   **preço** de cada título dividido por preço × duration (≈ erro em taxa, em p.b.) — mesma lógica da Anbima.
   Com menos de 8 títulos no dia, Nelson-Siegel (4 parâmetros) para não sobreajustar.
-- Vértices publicados: 1, 2, 3, 5 e 10 anos, **sem extrapolar** (no máximo 3 meses aquém do título mais curto
+- Vértices publicados: 1, 2, 3, 5 e 10 anos, com **extrapolação limitada** (no máximo 3 meses aquém do título mais curto
   e 1 ano além do mais longo). Por isso o juro real de 1 e 2 anos às vezes não existe: o IPCA+ mais curto à
   venda vence depois.
 - Decomposição (Fisher composto): `(1+prefixado) = (1+inflação implícita) × (1+juro real)`.
@@ -41,7 +41,7 @@ Sack e Wright, 2010). O site deve rotular assim.
 | Títulos sintéticos gerados por uma curva NSS conhecida | curva recuperada com erro < 3 p.b. (teste unitário) |
 
 O revisor cético pegou que o vértice real de 1 ano era extrapolado e saía 94 p.b. longe da Anbima; corrigido
-com a regra de não extrapolar.
+com a regra que limita a extrapolação.
 
 ## Limites
 - Taxas da **manhã** do Tesouro Direto vs. fechamento da Anbima: diferenças diárias de até ~25 p.b. em dias

@@ -41,8 +41,10 @@ def _quando(iso: str) -> datetime:
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
-def defasagem(meta: dict, agora: datetime) -> str | None:
-    """Mesma regra de site/assets/nucleo.js (função defasagem). Devolve o motivo ou None."""
+def defasagem(meta: dict, agora: datetime, por_id: dict | None = None) -> str | None:
+    """Mesma regra de site/assets/nucleo.js (função defasagem). Devolve o motivo ou None.
+
+    Série com `substituta` em dia não conta como defasada: a fonte parou de publicar aquele vértice."""
     if not meta.get("data_referencia"):
         return None
     if meta.get("proxima_divulgacao"):
@@ -53,6 +55,9 @@ def defasagem(meta: dict, agora: datetime) -> str | None:
     idade = (agora - _quando(meta["data_referencia"] + "T12:00:00+00:00")).days
     limite = meta.get("max_atraso_dias") or 100
     if idade > limite:
+        sub = (por_id or {}).get(meta.get("substituta"))
+        if sub and sub.get("data_referencia") and defasagem(sub, agora) is None:
+            return None
         return f"último dado é de {meta['data_referencia']} ({idade} dias; limite {limite})"
     return None
 
@@ -78,8 +83,9 @@ def avaliar(dados: Path, agora: datetime | None = None) -> dict:
     series = (catalogo or {}).get("series", [])
     if not series:
         problemas.append({"tipo": "coleta", "item": "catalogo.json", "motivo": "arquivo ausente ou vazio"})
+    por_id = {s["id"]: s for s in series}
     for meta in series:
-        motivo = defasagem(meta, agora)
+        motivo = defasagem(meta, agora, por_id)
         if motivo:
             problemas.append({"tipo": "prazo", "item": meta["id"], "motivo": f"{motivo} — {meta.get('fonte')}"})
 

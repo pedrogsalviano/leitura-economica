@@ -60,7 +60,8 @@ for nosso, anbima, tol in (("pre_10a", "br.ettj.pre.10a", 0.30), ("real_10a", "b
     d = comuns[-1]
     checar(f"{nosso} x Anbima ({d})", abs(serie[d] - a[d]) <= tol, f"nosso {serie[d]:.3f} x Anbima {a[d]:.3f}")
 
-# 4) Copom: próxima reunião refeita pelo método de um contrato (o primeiro DI1 que vence depois da vigência)
+# 4) Copom: próxima reunião refeita pelo método de um contrato (o primeiro DI1 com pelo menos
+# 10 dias úteis depois da vigência: com 2 dias, 1 p.b. de diferença no CDI vira mais de 10 p.b. no resultado)
 cp = ler("analise/copom.json")
 curva_doc = ler("curvas/br_di_b3.json")
 dia_s = max(curva_doc["curvas"])
@@ -110,7 +111,7 @@ if prox:
         venc = date(a, m, 1)
         while not util(venc):
             venc += timedelta(days=1)
-        if venc > vig:
+        if venc > vig and du(vig, venc) >= 10:
             break
     n_tot, n_pre = du(dia, venc), du(dia, vig)
     fator = (1 + taxa / 100) ** (n_tot / 252) / (1 + cdi / 100) ** (n_pre / 252)

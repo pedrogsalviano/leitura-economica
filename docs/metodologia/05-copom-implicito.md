@@ -45,8 +45,8 @@ mesmo calendário estimado da produção. Teste unitário: com uma curva gerada 
 (−25, −25, 0, −25), o método recupera o caminho com erro < 2 p.b.
 
 ## Verificação independente
-`tests/verify_analise.py` refaz a próxima reunião pelo método de um contrato (o primeiro DI1 que vence depois
-da vigência) com calendário e contagem de dias úteis próprios: 1,8 p.b. vs. 1,7 p.b. publicado.
+`tests/verify_analise.py` refaz a próxima reunião pelo método de um contrato (o primeiro DI1 com pelo menos
+10 dias úteis depois da vigência; com menos, o erro do CDI de partida é multiplicado) com calendário e contagem de dias úteis próprios: 1,8 p.b. vs. 1,7 p.b. publicado.
 
 ## Limites
 - Spread CDI−meta constante; prêmio de prazo ignorado no curto prazo (pequeno até 6 meses, crescente depois).

@@ -128,6 +128,8 @@ const TOLERANCIA_H = 30; // a coleta é diária (06:30): o dado novo pode levar 
 /**
  * Um dado está defasado quando (a) a divulgação seguinte já passou há mais de 30 h e a série não
  * foi atualizada depois dela, ou (b) a data de referência é mais velha que o limite da frequência.
+ * Série com `substituta` em dia não conta: a fonte parou de publicar aquele vértice (mesma regra em
+ * pipeline/monitor.py; mudar as duas juntas).
  * Devolve null (em dia) ou um texto curto com o motivo.
  */
 export function defasagem(meta, agora = new Date()) {
@@ -142,6 +144,10 @@ export function defasagem(meta, agora = new Date()) {
   }
   const idade = (agora - new Date(meta.data_referencia + "T12:00:00Z")) / 864e5;
   const limite = meta.max_atraso_dias || LIMITE_DIAS[meta.frequencia] || 100;
+  if (idade > limite) {
+    const sub = meta.substituta && estado.catalogo && estado.catalogo[meta.substituta];
+    if (sub && sub.data_referencia && defasagem(sub, agora) === null) return null;
+  }
   if (idade > limite) return tx(`último dado tem ${Math.round(idade)} dias`, `latest data point is ${Math.round(idade)} days old`);
   return null;
 }

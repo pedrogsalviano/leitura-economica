@@ -79,7 +79,7 @@ As datas são as dos commits e dos relatórios.
 
 ## 4. O que ficou pendente
 
-### 4.1 Problemas encontrados em 24/12/2026 (só o primeiro foi corrigido)
+### 4.1 Problemas encontrados em 24/12/2026 (corrigidos: 1, 3 e 4)
 
 1. **A coleta rodava duas vezes por dia, contra a decisão D3 (corrigido em 24/12/2026).** O commit `4d39926`
    mudou o cron de reserva para `25 12 * * *`, mas o passo "Decidir se coleta" de `coleta.yml` continuou
@@ -88,13 +88,13 @@ As datas são as dos commits e dos relatórios.
 2. **A meta das 07:00 não está sendo cumprida.** O cron pede 06:25 de Brasília, mas de 17/12 a 23/12 a
    primeira gravação do dia saiu entre 12:09 e 16:18. O atraso é do agendador do GitHub; uma saída é um
    disparador externo, já citado em `docs/03-horarios.md`.
-3. **Curva da Anbima de 10 anos parada em 10/12.** Afeta a taxa prefixada, a inflação implícita e a inclinação
-   10a menos 2a. Os vértices de 1, 2 e 5 anos e a taxa real de 10 anos seguem até 22/12. O padrão sugere que
-   o arquivo da Anbima deixou de trazer esse vértice; falta abrir o arquivo para confirmar. O monitor falha
-   todo dia desde 18/12 por isso (issue 5 aberta; a issue 2 também recebe o alerta).
-4. **Uma conferência do Copom implícito falha.** Para a primeira reunião de 2027, o método simples dá 20,3
-   pontos-base e o site publica 4,3 (23/12). De 10/12 a 23/12, falhou em 12 dos 14 dias (última coleta de cada dia).
-   Não se sabe se o erro está no cálculo publicado, na data estimada da reunião ou no método simples.
+3. **Curva da Anbima de 10 anos parada em 10/12 (contornado em 24/12/2026).** A Anbima deixa em branco a taxa
+   prefixada e a implícita quando não há prefixado tão longo. O vencimento de janeiro de 2037 tinha exatos
+   2.520 dias úteis em 10/12 e 2.519 no dia seguinte. Enquanto isso, o site mostra o prazo de 9,5 anos (vértice
+   2.394), com esse nome e histórico desde 16/12. Quando o de 10 anos voltar, ele volta sozinho.
+4. **Conferência do Copom implícito que falhava (corrigida em 24/12/2026).** O número publicado se sustenta
+   (4,3 p.b. em 22/12). O erro era da conferência: usava um contrato com 2 dias úteis depois da reunião, o que
+   multiplica por 13 qualquer diferença no CDI. Agora exige 10 dias úteis, e o resultado é 3,4 p.b.
 5. **Links antigos:** o README e o aviso do `monitor.yml` ainda apontam para o endereço github.io.
 
 ### 4.2 Pendências herdadas, em ordem de importância
@@ -102,7 +102,7 @@ As datas são as dos commits e dos relatórios.
 1. **Ler os termos de uso de Anbima e B3.** O relatório final chama de risco mais sério, com o site já no ar.
 2. **Ler os termos das malhas e da API de localidades do IBGE**, usadas na Gente. Não há registro de leitura.
 3. **Preencher o calendário oficial do Copom** em `analise/config/copom_calendario.json`. Está vazio, e as
-   reuniões além da próxima são estimadas. É tarefa de todo dezembro e pode ter relação com o item 4 acima.
+   reuniões além da próxima são estimadas. É tarefa de todo dezembro.
 4. **Ver a página Gente num celular de verdade:** toque, pinça e fluidez.
 5. **Confirmar os códigos dos núcleos EX3 e P55.**
 6. **Revisão humana dos textos**, em português e em inglês.

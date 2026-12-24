@@ -35,6 +35,8 @@ const FAIXA = {
   "br.selic.meta": ["Juro básico (meta Selic)", "Policy rate (Selic target)", 2, "% a.a."],
   "br.ettj.pre.10a": ["Juro prefixado de 10 anos", "10-year nominal yield", 2, "% a.a."],
   "br.ettj.inclinacao_10a_2a": ["Inclinação da curva (10a − 2a)", "Curve slope (10y − 2y)", 2, "p.p."],
+  "br.ettj.pre.9a5": ["Juro prefixado de 9,5 anos", "9.5-year nominal yield", 2, "% a.a."],
+  "br.ettj.inclinacao_9a5_2a": ["Inclinação da curva (9,5a − 2a)", "Curve slope (9.5y − 2y)", 2, "p.p."],
   "br.ibovespa": ["Ibovespa", "Ibovespa", 0, tx("pontos", "points")],
   "br.cambio.ptax_venda": ["Dólar (PTAX)", "US dollar (PTAX)", 4, "R$"],
   "br.fiscal.dbgg_pib": ["Dívida bruta do governo", "Gross government debt", 1, tx("% do PIB", "% of GDP")],
@@ -242,13 +244,20 @@ function variacoes(s, tipo) {
 }
 export async function juros() {
   const [cv, s] = await Promise.all([analise("curvas"), S(["br.selic.meta", "br.cdi.anualizado", "br.ettj.pre.2a", "br.ettj.pre.10a", "br.ettj.ipca.10a", "br.ettj.implicita.10a",
-    "br.cambio.ptax_venda", "br.ibovespa", "br.tesouro_direto.ntnb_2035"])]);
+    "br.ettj.pre.9a5", "br.ettj.implicita.9a5", "br.cambio.ptax_venda", "br.ibovespa", "br.tesouro_direto.ntnb_2035"])]);
   const fmt = (v, tipo) => (v === null ? "<td>–</td>" : `<td${cls(v)}>${tipo === "pb" ? sinal(v, 0) : sinal(v, 1) + "%"}</td>`);
   const linha = (id, nome, casas, tipo, suf = "") => {
     const x = s[id]; if (!x) return "";
     const [d1, d7, da] = variacoes(x, tipo);
     return `<tr><th scope="row">${nome}${seloDefasado(x)}<small>${ref(x.data_referencia)}</small></th><td>${oficial(x, { casas, sufixo: suf })}</td>${fmt(d1, tipo)}<td class="some-estreito"${cls(d7)}>${d7 === null ? "–" : tipo === "pb" ? sinal(d7, 0) : sinal(d7, 1) + "%"}</td>${fmt(da, tipo)}</tr>`;
   };
+  // a Anbima deixa o vértice de 10 anos em branco quando não há prefixado tão longo; aí entra o de 9,5 anos
+  const linha10 = (curva, pt, en) => {
+    const dez = s[`br.ettj.${curva}.10a`], nove = s[`br.ettj.${curva}.9a5`];
+    const usa9 = nove && (!dez || nove.data_referencia > dez.data_referencia);
+    return linha(`br.ettj.${curva}.${usa9 ? "9a5" : "10a"}`, usa9 ? tx(`${pt} 9,5 anos`, `9.5-year ${en}`) : tx(`${pt} 10 anos`, `10-year ${en}`), 2, "pb");
+  };
+  const sem10 = s["br.ettj.pre.9a5"] && (!s["br.ettj.pre.10a"] || s["br.ettj.pre.9a5"].data_referencia > s["br.ettj.pre.10a"].data_referencia);
   const grupo = (t) => `<tr class="grupo"><th colspan="5" scope="colgroup">${t}</th></tr>`;
   const u = cv.ultimo, v = cv.variacao_no_ano_pb;
   const vert = [["1a", tx("1 ano", "1 year")], ["2a", tx("2 anos", "2 years")], ["3a", tx("3 anos", "3 years")], ["5a", tx("5 anos", "5 years")], ["10a", tx("10 anos", "10 years")]];
@@ -256,11 +265,11 @@ export async function juros() {
   ${caixa(tx("Mercados: fechamento do dia útil anterior", "Markets: previous business day close"), tx("Juros: variação em pontos-base · câmbio e bolsa: variação em %", "Rates: change in basis points · FX and equities: percent change"),
     [tx("Mercado", "Market"), tx("Último", "Latest"), tx("1 dia", "1 day"), { t: tx("1 semana", "1 week"), estreito: true }, tx("No ano", "YTD")],
     grupo(tx("Juros (% ao ano)", "Rates (% per year)")) + linha("br.selic.meta", tx("Meta Selic", "Selic target"), 2, "pb") + linha("br.cdi.anualizado", "CDI", 2, "pb") +
-    linha("br.ettj.pre.2a", tx("Prefixado 2 anos", "2-year nominal"), 2, "pb") + linha("br.ettj.pre.10a", tx("Prefixado 10 anos", "10-year nominal"), 2, "pb") +
-    grupo(tx("Inflação nos preços", "Inflation-priced")) + linha("br.ettj.ipca.10a", tx("Juro real 10 anos (NTN-B)", "10-year real rate (NTN-B)"), 2, "pb") + linha("br.ettj.implicita.10a", tx("Inflação implícita 10 anos", "10-year breakeven inflation"), 2, "pb") +
+    linha("br.ettj.pre.2a", tx("Prefixado 2 anos", "2-year nominal"), 2, "pb") + linha10("pre", "Prefixado", "nominal") +
+    grupo(tx("Inflação nos preços", "Inflation-priced")) + linha("br.ettj.ipca.10a", tx("Juro real 10 anos (NTN-B)", "10-year real rate (NTN-B)"), 2, "pb") + linha10("implicita", "Inflação implícita", "breakeven inflation") +
     grupo(tx("Câmbio e bolsa", "FX and equities")) + linha("br.cambio.ptax_venda", tx("Dólar PTAX (R$)", "US dollar PTAX (R$)"), 4, "pct") + linha("br.ibovespa", "Ibovespa", 0, "pct"),
     notaFonte([s["br.selic.meta"], s["br.ettj.pre.10a"], s["br.cambio.ptax_venda"], s["br.ibovespa"]]),
-    `<p class="fonte">${tx("Não há cotação durante o pregão: os dados são do fechamento oficial. A curva da Anbima e o Ibovespa só têm histórico a partir do início da coleta, por isso a variação no ano aparece vazia.", "There are no intraday quotes: figures are official closes. The Anbima curve and the Ibovespa only have history since collection started, so year-to-date changes are blank.")}</p>`)}
+    `<p class="fonte">${tx("Não há cotação durante o pregão: os dados são do fechamento oficial. A curva da Anbima e o Ibovespa só têm histórico a partir do início da coleta, por isso a variação no ano aparece vazia.", "There are no intraday quotes: figures are official closes. The Anbima curve and the Ibovespa only have history since collection started, so year-to-date changes are blank.")}${sem10 ? " " + tx("O prefixado e a inflação implícita aparecem no prazo de 9,5 anos porque a Anbima não publica o de 10 anos enquanto não há título prefixado tão longo.", "Nominal and breakeven rates are shown at 9.5 years because Anbima does not publish the 10-year point while no nominal bond is that long.") : ""}</p>`)}
   <div class="bloco grade">
   <div class="kpis" style="grid-template-columns:repeat(3,minmax(0,1fr))">
     ${kpi(tx("Prefixado 10 anos, no ano", "10-year nominal, YTD"), pb(v.pre_10a), `${num(u.pre_10a, 2)}%`, true)}
@@ -271,7 +280,7 @@ export async function juros() {
     [tx("Prazo", "Maturity"), tx("Prefixado", "Nominal"), tx("Real", "Real"), tx("Inflação implícita", "Breakeven")],
     vert.map(([k, r]) => `<tr><th scope="row">${r}</th>${td(u["pre_" + k] ?? null, 2)}${td(u["real_" + k] ?? null, 2)}${td(u["implicita_" + k] ?? null, 2)}</tr>`).join(""),
     tx("cálculo proprietário (curva ajustada aos títulos do Tesouro Direto)", "proprietary estimate (curve fitted to Tesouro Direto bonds)"),
-    `<p class="fonte">${tx("Prazos sem título de referência ficam em branco: a curva não é extrapolada.", "Maturities without a reference bond are left blank: the curve is not extrapolated.")} ${metodo("04-curvas-e-decomposicao.md")}</p>`)}
+    `<p class="fonte">${tx("Prazos sem título de referência ficam em branco: a curva vai no máximo 1 ano além do título mais longo e 3 meses aquém do mais curto.", "Maturities without a reference bond are left blank: the curve goes at most 1 year beyond the longest bond and 3 months short of the shortest.")} ${metodo("04-curvas-e-decomposicao.md")}</p>`)}
   </div>
   ${grafico({ id: "g-decomposicao", titulo: tx("O juro de 10 anos em duas partes", "The 10-year rate in two parts"), sub: tx("Prefixado = juro real + inflação implícita, em % ao ano", "Nominal = real rate + breakeven inflation, percent per year"), original: true, casas: 2, freq: "diaria", data: cv.data_referencia,
     fonte: tx("cálculo proprietário sobre Tesouro Nacional (Tesouro Direto)", "proprietary estimate on National Treasury (Tesouro Direto) data"),

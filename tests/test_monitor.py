@@ -70,3 +70,12 @@ def test_linha_de_comando(tmp_path, capsys):
     saida = tmp_path / "corpo.md"
     assert monitor.main(["--dados", str(tmp_path), "--saida", str(saida)]) == 1
     assert "Coleta" in saida.read_text(encoding="utf-8")
+
+
+def test_serie_com_substituta_em_dia_nao_acusa(tmp_path):
+    dez = {"id": "x.10a", "fonte": "Anbima", "data_referencia": "2026-11-20", "frequencia": "diaria",
+           "max_atraso_dias": 7, "substituta": "x.9a5"}
+    nove = {"id": "x.9a5", "fonte": "Anbima", "data_referencia": "2026-12-11", "frequencia": "diaria", "max_atraso_dias": 7}
+    assert montar(tmp_path, series=[dez, nove])["ok"]
+    r = montar(tmp_path, series=[dez, dict(nove, data_referencia="2026-11-30")])  # as duas paradas: acusa as duas
+    assert [p["item"] for p in r["problemas"]] == ["x.10a", "x.9a5"]
