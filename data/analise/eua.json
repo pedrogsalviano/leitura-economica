@@ -2,9 +2,9 @@
  "esquema": "1.0",
  "id": "analise.eua",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-24T16:40:03+00:00",
+ "gerado_em": "2026-12-25T17:02:34+00:00",
  "nome": "Estados Unidos (resumo)",
- "data_referencia": "2026-12-24",
+ "data_referencia": "2026-12-25",
  "nota": "docs/metodologia/09-eua.md",
  "metodo": "Ritmos anualizados sobre índices dessazonalizados do BLS/BEA; decomposição nominal = implícita + real (curvas par do Tesouro); compostos pelo mesmo método do Brasil.",
  "inflacao": [
@@ -5180,15 +5180,15 @@
   "ganho_hora_12m": 2.973
  },
  "juros_10a": {
-  "data_referencia": "2026-12-23",
+  "data_referencia": "2026-12-24",
   "base_fim_do_ano": "2025-12-31",
-  "nominal_10a": 5.03,
-  "real_10a": 2.86,
+  "nominal_10a": 5.04,
+  "real_10a": 2.87,
   "implicita_10a": 2.17,
   "variacao_no_ano_pb": {
-   "nominal": 85.0,
+   "nominal": 86.0,
    "implicita": -8.0,
-   "real": 93.0
+   "real": 94.0
   },
   "obs": "Implícita = nominal - real (curvas par do Tesouro dos EUA), aproximação usual; inclui prêmios.",
   "serie": {
@@ -7168,6 +7168,10 @@
     [
      "2026-12-23",
      5.03
+    ],
+    [
+     "2026-12-24",
+     5.04
     ]
    ],
    "real": [
@@ -9146,6 +9150,10 @@
     [
      "2026-12-23",
      2.86
+    ],
+    [
+     "2026-12-24",
+     2.87
     ]
    ],
    "implicita": [
@@ -11123,6 +11131,10 @@
     ],
     [
      "2026-12-23",
+     2.17
+    ],
+    [
+     "2026-12-24",
      2.17
     ]
    ]
@@ -13844,6 +13856,10 @@
     [
      "2026-12-18",
      -0.287
+    ],
+    [
+     "2026-12-25",
+     -0.287
     ]
    ]
   },
@@ -16557,6 +16573,10 @@
     ],
     [
      "2026-12-18",
+     0.802
+    ],
+    [
+     "2026-12-25",
      0.802
     ]
    ]

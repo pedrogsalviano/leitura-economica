@@ -1,40 +1,43 @@
 {
- "gerado_em": "2026-12-24T16:40:03+00:00",
+ "gerado_em": "2026-12-25T17:02:34+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 0.8,
+   "segundos": 1.2,
    "data_referencia": "2026-12-01"
   },
   "compostos": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Req"
+   "situacao": "ok",
+   "segundos": 18.0,
+   "data_referencia": "2026-12-25"
   },
   "nowcast": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTrimestrais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><hea"
+   "situacao": "ok",
+   "segundos": 0.5,
+   "data_referencia": "2026-12-25"
   },
   "curvas": {
-   "situacao": "ok",
-   "segundos": 5.2,
-   "data_referencia": "2026-12-23"
+   "situacao": "erro",
+   "detalhe": "ErroFonte(\"falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutErro"
   },
   "copom": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte('JSON invalido em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400: b\\'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\\\r\\\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\\\r\\\\n  \"http://www.w3.org/T\\'')"
+   "situacao": "ok",
+   "segundos": 4.0,
+   "data_referencia": "2026-12-22"
   },
   "taylor": {
    "situacao": "erro",
-   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
+   "detalhe": "ErroFonte('HTTP 403 em https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/584/p/all/c11255/90707?formato=json: \\'<!DOCTYPE html>\\\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 8]>"
   },
   "trabalho_fiscal": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
+   "situacao": "ok",
+   "segundos": 5.3,
+   "data_referencia": "2026-10-01"
   },
   "eua": {
    "situacao": "ok",
-   "segundos": 0.8,
-   "data_referencia": "2026-12-24"
+   "segundos": 1.2,
+   "data_referencia": "2026-12-25"
   }
  }
 }

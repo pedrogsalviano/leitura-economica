@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-24T16:38:51+00:00",
+ "gerado_em": "2026-12-25T16:42:44+00:00",
  "indicadores": [
   {
    "rotulo": "PIB (t/t, com ajuste sazonal)",
@@ -28,7 +28,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.caged.estoque",
    "codigo": "diferenca(br.caged.estoque)",
-   "coletado_em": "2026-12-24T16:38:51+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -88,7 +88,7 @@
    "frequencia": "mensal",
    "fonte": "Calculo proprietario sobre br.ipca.nucleo_ms.mensal",
    "codigo": "acumulado_12m(br.ipca.nucleo_ms.mensal)",
-   "coletado_em": "2026-12-24T16:38:51+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -99,11 +99,11 @@
    "ultimo_valor": 13.75,
    "valor_anterior": 13.75,
    "unidade": "% a.a.",
-   "data_referencia": "2026-12-23",
+   "data_referencia": "2026-12-25",
    "frequencia": "diaria",
    "fonte": "BCB (SGS)",
    "codigo": "SGS 432",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "catalogo_bcb"
   },
@@ -118,7 +118,7 @@
    "frequencia": "diaria",
    "fonte": "Anbima (ETTJ)",
    "codigo": "ETTJ PRE / vertice 2394 d.u.",
-   "coletado_em": "2026-12-24T16:38:51+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -133,7 +133,7 @@
    "frequencia": "diaria",
    "fonte": "Calculo proprietario sobre br.ettj.pre.9a5, br.ettj.pre.2a",
    "codigo": "subtracao(br.ettj.pre.9a5, br.ettj.pre.2a)",
-   "coletado_em": "2026-12-24T16:38:51+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "derivada"
   },
@@ -141,14 +141,14 @@
    "rotulo": "Ibovespa",
    "serie": "br.ibovespa",
    "disponivel": true,
-   "ultimo_valor": 165944.87,
-   "valor_anterior": 167388.4,
+   "ultimo_valor": 166987.43,
+   "valor_anterior": 165944.87,
    "unidade": "pontos",
-   "data_referencia": "2026-12-22",
+   "data_referencia": "2026-12-23",
    "frequencia": "diaria",
    "fonte": "B3 (boletim diario, BVBG.087)",
    "codigo": "IR{aammdd}.zip / IBOV / ClsgPric",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -156,14 +156,14 @@
    "rotulo": "Dolar PTAX",
    "serie": "br.cambio.ptax_venda",
    "disponivel": true,
-   "ultimo_valor": 5.6568,
-   "valor_anterior": 5.6635,
+   "ultimo_valor": 5.6779,
+   "valor_anterior": 5.6568,
    "unidade": "R$/US$",
-   "data_referencia": "2026-12-23",
+   "data_referencia": "2026-12-24",
    "frequencia": "diaria",
    "fonte": "BCB (Olinda PTAX)",
    "codigo": "PTAX CotacaoDolarPeriodo / cotacaoVenda",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "arquivo_oficial"
   },
@@ -178,7 +178,7 @@
    "frequencia": "mensal",
    "fonte": "BCB (SGS)",
    "codigo": "SGS 13762",
-   "coletado_em": "2026-12-23T19:10:35+00:00",
+   "coletado_em": "2026-12-25T16:42:44+00:00",
    "proxima_divulgacao": null,
    "verificacao_nome": "catalogo_bcb"
   }

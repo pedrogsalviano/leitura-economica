@@ -1,325 +1,140 @@
 {
- "gerado_em": "2026-12-24T16:38:51+00:00",
+ "gerado_em": "2026-12-25T16:42:44+00:00",
  "alertas": [
   {
-   "serie": "br.selic.meta",
+   "serie": "br.ipca.mensal",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 432: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.selic.diaria",
+   "serie": "br.ipca.12m",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 11: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.cdi.anualizado",
+   "serie": "br.ipca15.mensal",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4389: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/3065/n1/all/v/355/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.selic.anualizada",
+   "serie": "br.ipca15.12m",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 1178: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/3065/n1/all/v/1120/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.igpm.mensal",
+   "serie": "br.inpc.mensal",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 189: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/1736/n1/all/v/44/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.nucleo_ex0.mensal",
+   "serie": "br.pib.tt_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 11427: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/last%2036/c11255/90707?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <htm"
   },
   {
-   "serie": "br.ipca.nucleo_ex2.mensal",
+   "serie": "br.pib.aa",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 16121: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561/p/last%2036/c11255/90707?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <htm"
   },
   {
-   "serie": "br.ipca.nucleo_ms.mensal",
+   "serie": "br.pib.4tri",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4466: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6562/p/last%2036/c11255/90707?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <htm"
   },
   {
-   "serie": "br.ipca.nucleo_ma.mensal",
+   "serie": "br.pib.indice_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 11426: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/584/p/last%2036/c11255/90707?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html"
   },
   {
-   "serie": "br.ipca.nucleo_dp.mensal",
+   "serie": "br.pim.mm_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 16122: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/8888/n1/all/v/11601/p/last%2036/c544/129314?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <htm"
   },
   {
-   "serie": "br.ipca.monitorados.mensal",
+   "serie": "br.pmc.mm_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4449: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/8880/n1/all/v/11708/p/last%2036/c11046/56734?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <ht"
   },
   {
-   "serie": "br.ipca.livres.mensal",
+   "serie": "br.pmc_ampliado.mm_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 11428: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/8881/n1/all/v/11708/p/last%2036/c11046/56736?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <ht"
   },
   {
-   "serie": "br.ipca.comercializaveis.mensal",
+   "serie": "br.pms.mm_dessaz",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4447: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/5906/n1/all/v/11623/p/last%2036/c11046/56726?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <ht"
   },
   {
-   "serie": "br.ipca.nao_comercializaveis.mensal",
+   "serie": "br.desocupacao",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4448: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.servicos.mensal",
+   "serie": "br.rendimento.real",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 10844: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.nao_duraveis.mensal",
+   "serie": "br.pnad.ocupados",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 10841: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6320/n1/all/v/4090/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.semiduraveis.mensal",
+   "serie": "br.rendimento.nominal",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 10842: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5929/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.duraveis.mensal",
+   "serie": "br.massa.nominal",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 10843: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6392/n1/all/v/6288/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.inflacao.meta",
+   "serie": "br.massa.real",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 13521: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "HTTP 403 em https://apisidra.ibge.gov.br/values/t/6392/n1/all/v/6293/p/last%2036?formato=json: '<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 8]>    <html class=\"no-'"
   },
   {
-   "serie": "br.ipca.difusao",
+   "serie": "br.tesouro_direto.ntnb_2035",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 21379: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutError(<HTTPSCon"
   },
   {
-   "serie": "br.ibcbr.dessaz",
+   "serie": "br.tesouro_direto.ntnb_2045",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 24364: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutError(<HTTPSCon"
   },
   {
-   "serie": "br.ibcbr",
+   "serie": "br.tesouro_direto.ntnf_2031",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 24363: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
+   "mensagem": "falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutError(<HTTPSCon"
   },
   {
-   "serie": "br.confianca.consumidor",
+   "serie": "br.tesouro_direto.ntnf_2037",
    "tipo": "erro_fonte",
-   "mensagem": "SGS 4393: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.caged.estoque",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 28763: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.fiscal.primario_12m_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 5793: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.fiscal.nominal_12m_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 5727: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.fiscal.primario_mensal",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 4649: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.pib.nominal_12m",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 4382: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.fiscal.dlsp_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 4513: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.fiscal.dbgg_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 13762: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.saldo",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20539: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.saldo_livres",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20542: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.saldo_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20622: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.concessoes",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20631: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.taxa_media",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20714: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.taxa_media_pf_livres",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20740: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.spread",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 20783: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.inadimplencia",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 21082: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.credito.inadimplencia_pf",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 21084: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.familias.endividamento",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 29037: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.familias.comprometimento",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 29034: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.externo.tc_mensal",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 22701: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.externo.tc_12m_pib",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 23079: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.externo.idp_mensal",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 22885: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.externo.reservas",
-   "tipo": "erro_fonte",
-   "mensagem": "SGS 13982: resposta nao e JSON: b'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\r\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\r\\n  '"
-  },
-  {
-   "serie": "br.cambio.ptax_venda",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@a,dataFinalCotacao=@b): b'<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your adminis'"
-  },
-  {
-   "serie": "br.cambio.ptax_compra",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@a,dataFinalCotacao=@b): b'<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your adminis'"
-  },
-  {
-   "serie": "br.focus.ipca.ano0",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request Reject"
-  },
-  {
-   "serie": "br.focus.ipca.ano1",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request Reject"
-  },
-  {
-   "serie": "br.focus.pib.ano0",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request"
-  },
-  {
-   "serie": "br.focus.pib.ano1",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request"
-  },
-  {
-   "serie": "br.focus.selic.ano0",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request Rejec"
-  },
-  {
-   "serie": "br.focus.selic.ano1",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request Rejec"
-  },
-  {
-   "serie": "br.focus.cambio.ano0",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request"
-  },
-  {
-   "serie": "br.focus.cambio.ano1",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Request"
-  },
-  {
-   "serie": "br.focus.ipca.12m_suavizada",
-   "tipo": "erro_fonte",
-   "mensagem": "JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272026-11-04%27&$select=Data,Suavizada,Mediana&$format=json: b'<html><head><title>Request Re"
-  },
-  {
-   "serie": "br.ibovespa",
-   "tipo": "erro_fonte",
-   "mensagem": "falhou apos 3 tentativas: Exceeded 30 redirects."
+   "mensagem": "falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutError(<HTTPSCon"
   },
   {
    "serie": "curva.br_di_b3",
    "tipo": "erro_fonte",
-   "mensagem": "B3 sem resposta nesta coleta; PR261224.zip nao pedido (falhou apos 3 tentativas: Exceeded 30 redirects.)"
+   "mensagem": "B3: tempo maximo de 8 min esgotado; PR261225.zip nao pedido"
   },
   {
    "serie": "br.focus.selic.ano0",
    "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-12-09 (15 dias; limite 14)"
+   "mensagem": "ultimo dado e de 2026-12-09 (16 dias; limite 14)"
   },
   {
-   "serie": "analise.compostos",
+   "serie": "analise.curvas",
    "tipo": "erro_analise",
-   "mensagem": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?$filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Req"
-  },
-  {
-   "serie": "analise.nowcast",
-   "tipo": "erro_analise",
-   "mensagem": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoTrimestrais?$filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><hea"
-  },
-  {
-   "serie": "analise.copom",
-   "tipo": "erro_analise",
-   "mensagem": "ErroFonte('JSON invalido em https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados?quantidade=400: b\\'<?xml version=\"1.0\" encoding=\"pt-br\"?>\\\\r\\\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\\\r\\\\n  \"http://www.w3.org/T\\'')"
+   "mensagem": "ErroFonte(\"falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutErro"
   },
   {
    "serie": "analise.taylor",
    "tipo": "erro_analise",
-   "mensagem": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
-  },
-  {
-   "serie": "analise.trabalho_fiscal",
-   "tipo": "erro_analise",
-   "mensagem": "ErroFonte(\"JSON invalido em https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20%272012-06-01%27&$select=Data,DataReferencia,Mediana&$format=json: b'<html><head><title>Re"
+   "mensagem": "ErroFonte('HTTP 403 em https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/584/p/all/c11255/90707?formato=json: \\'<!DOCTYPE html>\\\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 8]>"
   }
  ]
 }
