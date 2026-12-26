@@ -1,6 +1,6 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-25T16:42:44+00:00",
+ "gerado_em": "2026-12-26T15:47:13+00:00",
  "eventos": [
   {
    "quando": "2026-12-28T08:25:00-03:00",
@@ -19,6 +19,54 @@
    ]
   },
   {
+   "quando": "2026-12-29T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Divulgação mensal",
+   "series": [
+    "br.desocupacao",
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
+   ]
+  },
+  {
+   "quando": "2027-01-07T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "PIM-PF Brasil",
+   "series": [
+    "br.pim.mm_dessaz"
+   ]
+  },
+  {
+   "quando": "2027-01-12T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Índice Nacional de Preços ao Consumidor Amplo",
+   "series": [
+    "br.ipca.mensal",
+    "br.ipca.12m",
+    "br.inpc.mensal"
+   ]
+  },
+  {
+   "quando": "2027-01-13T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Serviços",
+   "series": [
+    "br.pms.mm_dessaz"
+   ]
+  },
+  {
+   "quando": "2027-01-15T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Comércio",
+   "series": [
+    "br.pmc.mm_dessaz",
+    "br.pmc_ampliado.mm_dessaz"
+   ]
+  },
+  {
    "quando": "2027-01-28T10:30:00-03:00",
    "origem": "bea",
    "evento": "Gross Domestic Product",
@@ -36,6 +84,44 @@
    ]
   },
   {
+   "quando": "2027-01-29T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Divulgação mensal",
+   "series": [
+    "br.desocupacao",
+    "br.rendimento.real",
+    "br.pnad.ocupados",
+    "br.rendimento.nominal",
+    "br.massa.nominal",
+    "br.massa.real"
+   ]
+  },
+  {
+   "quando": "2027-02-03T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "PIM-PF Brasil",
+   "series": [
+    "br.pim.mm_dessaz"
+   ]
+  },
+  {
+   "quando": "2027-02-16T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Serviços",
+   "series": [
+    "br.pms.mm_dessaz"
+   ]
+  },
+  {
+   "quando": "2027-02-17T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Pesquisa Mensal de Comércio",
+   "series": [
+    "br.pmc.mm_dessaz",
+    "br.pmc_ampliado.mm_dessaz"
+   ]
+  },
+  {
    "quando": "2027-02-25T10:30:00-03:00",
    "origem": "bea",
    "evento": "Gross Domestic Product",
@@ -50,6 +136,17 @@
    "series": [
     "us.pce.indice",
     "us.pce_nucleo.indice"
+   ]
+  },
+  {
+   "quando": "2027-03-02T09:00:00-03:00",
+   "origem": "ibge",
+   "evento": "Sistema de Contas Nacionais Trimestrais",
+   "series": [
+    "br.pib.tt_dessaz",
+    "br.pib.aa",
+    "br.pib.4tri",
+    "br.pib.indice_dessaz"
    ]
   },
   {

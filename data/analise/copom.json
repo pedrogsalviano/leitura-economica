@@ -2,41 +2,41 @@
  "esquema": "1.0",
  "id": "analise.copom",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-25T17:02:28+00:00",
+ "gerado_em": "2026-12-26T15:49:46+00:00",
  "nome": "Copom implícito na curva de DI",
  "metodo": "Meta Selic após cada reunião extraída das taxas de ajuste dos DI1 (B3) por mínimos quadrados no log do fator acumulado; CDI = meta + spread do dia; probabilidades entre os dois múltiplos de 25 p.b. vizinhos. Reuniões além da próxima podem ter data estimada (ver 'origem_data').",
  "nota": "docs/metodologia/05-copom-implicito.md",
  "fonte": "B3 (BVBG.086, taxa de ajuste DI1), BCB (SGS 432, 4389, comunicados do Copom, Focus)",
- "data_referencia": "2026-12-22",
+ "data_referencia": "2026-12-23",
  "disponivel": true,
- "data_curva": "2026-12-22",
+ "data_curva": "2026-12-23",
  "meta_vigente": 13.75,
  "cdi": 13.65,
  "spread_cdi_meta": -0.1,
  "proxima_reuniao": {
   "reuniao_data": "2027-01-27",
   "vigencia": "2027-01-28",
-  "selic_implicita": 13.793,
-  "variacao_pb": 4.3024,
-  "acumulado_pb": 4.3024,
+  "selic_implicita": 13.7851,
+  "variacao_pb": 3.5106,
+  "acumulado_pb": 3.5106,
   "reuniao": "R1/2027",
   "origem_data": "SGS 432 (BCB)",
   "focus_mediana": 13.75,
   "probabilidades": {
-   "manutenção": 0.8279,
-   "alta de 25 p.b.": 0.1721
+   "manutenção": 0.8596,
+   "alta de 25 p.b.": 0.1404
   }
  },
  "selic_fim_do_ano": 13.75,
- "selic_fim_do_ano_seguinte": 13.3906,
+ "selic_fim_do_ano_seguinte": 13.3327,
  "focus_data": "2026-12-18",
  "reunioes": [
   {
    "reuniao_data": "2027-01-27",
    "vigencia": "2027-01-28",
-   "selic_implicita": 13.793,
-   "variacao_pb": 4.3024,
-   "acumulado_pb": 4.3024,
+   "selic_implicita": 13.7851,
+   "variacao_pb": 3.5106,
+   "acumulado_pb": 3.5106,
    "reuniao": "R1/2027",
    "origem_data": "SGS 432 (BCB)",
    "focus_mediana": 13.75
@@ -44,9 +44,9 @@
   {
    "reuniao_data": "2027-03-17",
    "vigencia": "2027-03-18",
-   "selic_implicita": 13.7567,
-   "variacao_pb": -3.6307,
-   "acumulado_pb": 0.6716,
+   "selic_implicita": 13.7155,
+   "variacao_pb": -6.964,
+   "acumulado_pb": -3.4534,
    "reuniao": "R2/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.75
@@ -54,9 +54,9 @@
   {
    "reuniao_data": "2027-05-05",
    "vigencia": "2027-05-06",
-   "selic_implicita": 13.7935,
-   "variacao_pb": 3.683,
-   "acumulado_pb": 4.3546,
+   "selic_implicita": 13.7378,
+   "variacao_pb": 2.2298,
+   "acumulado_pb": -1.2236,
    "reuniao": "R3/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.75
@@ -64,9 +64,9 @@
   {
    "reuniao_data": "2027-06-16",
    "vigencia": "2027-06-17",
-   "selic_implicita": 13.6503,
-   "variacao_pb": -14.3199,
-   "acumulado_pb": -9.9653,
+   "selic_implicita": 13.6241,
+   "variacao_pb": -11.364,
+   "acumulado_pb": -12.5876,
    "reuniao": "R4/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.75
@@ -74,9 +74,9 @@
   {
    "reuniao_data": "2027-07-28",
    "vigencia": "2027-07-29",
-   "selic_implicita": 13.6301,
-   "variacao_pb": -2.029,
-   "acumulado_pb": -11.9943,
+   "selic_implicita": 13.5623,
+   "variacao_pb": -6.1794,
+   "acumulado_pb": -18.767,
    "reuniao": "R5/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.5
@@ -84,9 +84,9 @@
   {
    "reuniao_data": "2027-09-15",
    "vigencia": "2027-09-16",
-   "selic_implicita": 13.3955,
-   "variacao_pb": -23.454,
-   "acumulado_pb": -35.4484,
+   "selic_implicita": 13.3538,
+   "variacao_pb": -20.8536,
+   "acumulado_pb": -39.6207,
    "reuniao": "R6/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.25
@@ -94,9 +94,9 @@
   {
    "reuniao_data": "2027-11-03",
    "vigencia": "2027-11-04",
-   "selic_implicita": 13.3555,
-   "variacao_pb": -4.0039,
-   "acumulado_pb": -39.4522,
+   "selic_implicita": 13.295,
+   "variacao_pb": -5.8828,
+   "acumulado_pb": -45.5034,
    "reuniao": "R7/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 13.0
@@ -104,9 +104,9 @@
   {
    "reuniao_data": "2027-12-08",
    "vigencia": "2027-12-09",
-   "selic_implicita": 13.3906,
-   "variacao_pb": 3.5171,
-   "acumulado_pb": -35.9351,
+   "selic_implicita": 13.3327,
+   "variacao_pb": 3.7736,
+   "acumulado_pb": -41.7298,
    "reuniao": "R8/2027",
    "origem_data": "estimada (mesma reunião do ano anterior + 52 semanas)",
    "focus_mediana": 12.75

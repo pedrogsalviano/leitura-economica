@@ -1,43 +1,45 @@
 {
- "gerado_em": "2026-12-25T17:02:34+00:00",
+ "gerado_em": "2026-12-26T15:49:53+00:00",
  "analises": {
   "dessaz": {
    "situacao": "ok",
-   "segundos": 1.2,
+   "segundos": 1.5,
    "data_referencia": "2026-12-01"
   },
   "compostos": {
    "situacao": "ok",
-   "segundos": 18.0,
-   "data_referencia": "2026-12-25"
+   "segundos": 20.6,
+   "data_referencia": "2026-12-26"
   },
   "nowcast": {
    "situacao": "ok",
-   "segundos": 0.5,
-   "data_referencia": "2026-12-25"
+   "segundos": 0.8,
+   "data_referencia": "2026-12-26"
   },
   "curvas": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte(\"falhou apos 4 tentativas: HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv (Caused by ConnectTimeoutErro"
+   "situacao": "ok",
+   "segundos": 8.9,
+   "data_referencia": "2026-12-23"
   },
   "copom": {
    "situacao": "ok",
-   "segundos": 4.0,
-   "data_referencia": "2026-12-22"
+   "segundos": 2.5,
+   "data_referencia": "2026-12-23"
   },
   "taylor": {
-   "situacao": "erro",
-   "detalhe": "ErroFonte('HTTP 403 em https://apisidra.ibge.gov.br/values/t/1621/n1/all/v/584/p/all/c11255/90707?formato=json: \\'<!DOCTYPE html>\\\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\\\\n<!--[if IE 8]>"
+   "situacao": "ok",
+   "segundos": 1.8,
+   "data_referencia": "2026-12-01"
   },
   "trabalho_fiscal": {
    "situacao": "ok",
-   "segundos": 5.3,
+   "segundos": 3.1,
    "data_referencia": "2026-10-01"
   },
   "eua": {
    "situacao": "ok",
-   "segundos": 1.2,
-   "data_referencia": "2026-12-25"
+   "segundos": 1.9,
+   "data_referencia": "2026-12-26"
   }
  }
 }

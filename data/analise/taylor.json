@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.taylor",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-23T19:12:42+00:00",
+ "gerado_em": "2026-12-26T15:49:48+00:00",
  "nome": "Regra de Taylor",
  "data_referencia": "2026-12-01",
  "nota": "docs/metodologia/06-regra-de-taylor.md",
@@ -12,15 +12,15 @@
   "selic_meta": 13.75,
   "regra_mediana": 12.5212,
   "regra_minima": 11.2806,
-  "regra_maxima": 13.8483,
+  "regra_maxima": 13.8467,
   "regra_suavizada": 13.5657,
   "variantes_ultimo": {
    "focus_longo_prazo|hp_pib": 12.3617,
    "focus_longo_prazo|desemprego_okun": 12.6807,
    "media_historica_ex_ante|hp_pib": 11.2806,
    "media_historica_ex_ante|desemprego_okun": 11.5997,
-   "juro_real_10a_mercado|hp_pib": 13.5293,
-   "juro_real_10a_mercado|desemprego_okun": 13.8483
+   "juro_real_10a_mercado|hp_pib": 13.5276,
+   "juro_real_10a_mercado|desemprego_okun": 13.8467
   },
   "insumos_ultimo": {
    "expectativa_12m": 5.4903,
@@ -30,7 +30,7 @@
    "coef_okun_estimado": -0.9957,
    "neutro_focus": 6.25,
    "neutro_media_hist": 5.1689,
-   "neutro_mercado_10a": 7.4176,
+   "neutro_mercado_10a": 7.4159,
    "juro_real_ex_ante": 7.8298
   },
   "serie": {
@@ -4082,7 +4082,7 @@
   "hiato_okun": 0.7769,
   "u_estrela": 4.3884,
   "origem_u_estrela": "CBO (NROU, via FRED)",
-  "effr": 4.0306,
+  "effr": 4.0371,
   "variantes_ultimo": {
    "taylor1993_r0.5": 5.008,
    "balanced_r0.5": 5.3965,
@@ -7233,7 +7233,7 @@
     ],
     [
      "2026-12-01",
-     4.03
+     4.04
     ]
    ]
   }
