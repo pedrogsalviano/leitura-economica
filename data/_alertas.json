@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-26T15:47:13+00:00",
+ "gerado_em": "2026-12-27T16:23:37+00:00",
  "alertas": [
   {
    "serie": "br.focus.selic.ano0",
    "tipo": "desatualizada",
-   "mensagem": "ultimo dado e de 2026-12-09 (17 dias; limite 14)"
+   "mensagem": "ultimo dado e de 2026-12-09 (18 dias; limite 14)"
   }
  ]
 }
