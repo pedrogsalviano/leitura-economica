@@ -19,7 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 HORAS_COLETA = 30       # coleta diária às 09:25 UTC; mais que isso = uma coleta perdida
@@ -41,11 +41,27 @@ def _quando(iso: str) -> datetime:
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+def em_pausa_anual(pausa: dict | None, data_referencia: str, hoje: date, ref: dict | None) -> bool:
+    """A fonte pausa a série todo fim de ano (ex.: Focus da Selic do ano corrente, após o último Copom)?
+
+    Só vale se o último dado é de `inicio` (MM-DD) em diante, se hoje não passou de `fim` (MM-DD do ano
+    seguinte) e se a série de `referencia`, da mesma pesquisa, está em dia: se ela também parar, é falha."""
+    if not pausa or not ref or not ref.get("data_referencia") or data_referencia[5:] < pausa["inicio"]:
+        return False
+    if hoje.isoformat() > f"{int(data_referencia[:4]) + 1}-{pausa['fim']}":
+        return False
+    return (hoje - date.fromisoformat(ref["data_referencia"])).days <= (ref.get("max_atraso_dias") or 100)
+
+
 def defasagem(meta: dict, agora: datetime, por_id: dict | None = None) -> str | None:
     """Mesma regra de site/assets/nucleo.js (função defasagem). Devolve o motivo ou None.
 
-    Série com `substituta` em dia não conta como defasada: a fonte parou de publicar aquele vértice."""
+    Série com `substituta` em dia não conta como defasada: a fonte parou de publicar aquele vértice.
+    Série em `pausa_anual` também não."""
     if not meta.get("data_referencia"):
+        return None
+    pausa = meta.get("pausa_anual")
+    if pausa and em_pausa_anual(pausa, meta["data_referencia"], agora.date(), (por_id or {}).get(pausa["referencia"])):
         return None
     if meta.get("proxima_divulgacao"):
         prox = _quando(meta["proxima_divulgacao"])

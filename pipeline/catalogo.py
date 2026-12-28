@@ -180,6 +180,10 @@ sgs("br.externo.reservas", "Reservas internacionais - conceito liquidez", 13982,
     unidade="US$ milhoes", freq="diaria", max_atraso=10)
 
 # ---------------------------------------------------------------- Brasil: expectativas (Focus)
+# Depois do último Copom do ano, o Focus deixa de trazer a Selic do ano corrente e só volta em janeiro. Foi assim
+# em todos os anos desde 2013 (último dado entre 25/11 e 13/12). A pausa não conta como atraso enquanto a Selic do
+# ano seguinte, da mesma pesquisa, estiver em dia.
+PAUSA_SELIC = {"inicio": "11-20", "fim": "01-15", "referencia": "br.focus.selic.ano1"}
 FOCUS_URL = "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/"
 for _ind, _slug, _un in [("IPCA", "ipca", "%"), ("PIB Total", "pib", "%"), ("Selic", "selic", "% a.a."), ("Câmbio", "cambio", "R$/US$")]:
     for _off, _rot in [(0, "ano corrente"), (1, "ano seguinte")]:
@@ -187,7 +191,8 @@ for _ind, _slug, _un in [("IPCA", "ipca", "%"), ("PIB Total", "pib", "%"), ("Sel
               {"recurso": "ExpectativasMercadoAnuais", "indicador": _ind, "ano_offset": _off}, secao="expectativas",
               unidade=_un, freq="semanal", fonte="BCB (Focus, Olinda)",
               codigo=f"ExpectativasMercadoAnuais / {_ind} / ano+{_off} / baseCalculo 0", url=FOCUS_URL + "ExpectativasMercadoAnuais",
-              licenca=ODBL, calendario=("regra", "focus"), verificacao="arquivo_oficial", sem_teste_salto=True)
+              licenca=ODBL, calendario=("regra", "focus"), verificacao="arquivo_oficial", sem_teste_salto=True,
+              pausa_anual=PAUSA_SELIC if (_slug, _off) == ("selic", 0) else None)
 serie("br.focus.ipca.12m_suavizada", "Focus - mediana IPCA 12 meses a frente (suavizada)", "bcb_focus",
       {"recurso": "ExpectativasMercadoInflacao12Meses", "indicador": "IPCA", "suavizada": "S"}, secao="expectativas",
       unidade="%", freq="semanal", fonte="BCB (Focus, Olinda)",

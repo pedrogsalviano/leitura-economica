@@ -37,7 +37,7 @@ Há dois tipos de issue automática.
 | `erro_fonte` | A fonte não respondeu depois de 4 tentativas. | Normalmente se resolve sozinho na coleta seguinte. Se repetir por 3 dias, abra o endereço da série (campo `url` do JSON) no navegador: a fonte pode ter mudado de endereço. |
 | `validacao` — salto implausível | O dado novo está muito longe do padrão da série. O site manteve o valor anterior. | Confira o número na fonte. Se for real (um choque de verdade), libere acrescentando `sem_teste_salto=True` à série em `pipeline/catalogo.py`, rode a coleta manualmente e depois remova a liberação. |
 | `validacao` — revisão ampla | Mais da metade do histórico mudou de uma vez: provável troca de base ou de unidade na fonte. | Confira na fonte. Se a mudança for legítima, acrescente `revisao_ampla_ok=True` à série. |
-| `desatualizada` | O último dado é mais velho que o limite da frequência. | Ver se a fonte atrasou a divulgação ou descontinuou a série. |
+| `desatualizada` | O último dado é mais velho que o limite da frequência. | Ver se a fonte atrasou a divulgação ou descontinuou a série. A Selic do ano corrente no Focus (`br.focus.selic.ano0`) para todo ano após o último Copom e volta em janeiro: só alerta se não voltar até 15/01 ou se a do ano seguinte também parar. |
 | Verificação externa falhou | Um valor publicado não bate com a fonte. | É o caso mais sério. A issue lista série, data, valor publicado e valor da fonte. Em geral é revisão da fonte entre a coleta e a conferência; se persistir no dia seguinte, o conector está lendo errado. |
 
 **Etiqueta `monitor`** (aberta pelo monitor de prazos). Lista o que está fora do prazo. Se o item for

@@ -208,3 +208,26 @@ def test_substituta_entra_na_faixa_e_cala_o_alerta(mini, tmp_path, monkeypatch):
     mini.update({"t.a": base, "t.b": base})
     rodar(tmp_path)
     assert json.loads((tmp_path / "latest.json").read_text(encoding="utf-8"))["indicadores"][0]["serie"] == "t.a"
+
+
+def test_pausa_anual_cala_o_alerta_so_com_a_referencia_em_dia(mini, tmp_path):
+    """O alerta da coleta segue a mesma regra do monitor, e a pausa chega ao catalogo.json."""
+    from datetime import date
+
+    from pipeline import executar
+    a, b = catalogo.SERIES[0], catalogo.SERIES[1]
+    a["max_atraso_dias"] = b["max_atraso_dias"] = 14
+    a["pausa_anual"] = {"inicio": "11-20", "fim": "01-15", "referencia": b["id"]}
+
+    def alertas(ref):
+        saida = []
+        executar._conferir_atraso(tmp_path, date(2026, 12, 27), {
+            a["id"]: {"data_referencia": "2026-12-09", "situacao": "sem_novidade"},
+            b["id"]: {"data_referencia": ref, "situacao": "sem_novidade"}}, saida)
+        return {x["serie"] for x in saida}
+    assert alertas("2026-12-18") == set()
+    assert alertas("2026-12-09") == {a["id"], b["id"]}
+    mini.update({"t.a": mensal(60), "t.b": mensal(60)})
+    rodar(tmp_path)
+    cat = json.loads((tmp_path / "catalogo.json").read_text(encoding="utf-8"))["series"]
+    assert {s["id"]: s.get("pausa_anual") for s in cat}[a["id"]] == a["pausa_anual"]

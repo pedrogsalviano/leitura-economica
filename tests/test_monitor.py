@@ -79,3 +79,30 @@ def test_serie_com_substituta_em_dia_nao_acusa(tmp_path):
     assert montar(tmp_path, series=[dez, nove])["ok"]
     r = montar(tmp_path, series=[dez, dict(nove, data_referencia="2026-11-30")])  # as duas paradas: acusa as duas
     assert [p["item"] for p in r["problemas"]] == ["x.10a", "x.9a5"]
+
+
+def test_pausa_anual_do_focus_da_selic():
+    from datetime import date
+
+    from pipeline import catalogo
+    pausa = next(s for s in catalogo.SERIES if s["id"] == "br.focus.selic.ano0")["pausa_anual"]
+    assert [s["id"] for s in catalogo.SERIES if s.get("pausa_anual")] == ["br.focus.selic.ano0"]
+
+    def motivo(agora, ultimo="2026-12-09", ref="2026-12-18"):
+        selic = {"id": "br.focus.selic.ano0", "data_referencia": ultimo, "max_atraso_dias": 14, "pausa_anual": pausa}
+        outra = {"id": pausa["referencia"], "data_referencia": ref, "max_atraso_dias": 14}
+        return monitor.defasagem(selic, agora, {s["id"]: s for s in (selic, outra)})
+
+    dez, jan = datetime(2026, 12, 27, 19, 0, tzinfo=timezone.utc), datetime(2027, 1, 16, 19, 0, tzinfo=timezone.utc)
+    assert motivo(dez) is None                                   # pausa normal
+    assert "18 dias" in motivo(dez, ref="2026-12-09")            # o Focus inteiro parou: acusa
+    assert motivo(jan.replace(day=15), ref="2027-01-08") is None
+    assert "38 dias" in motivo(jan, ref="2027-01-08")            # não voltou até 15/01: acusa
+    assert motivo(datetime(2026, 7, 1, tzinfo=timezone.utc), ultimo="2026-06-01", ref="2026-06-26")  # fora da época
+    # todo último dado do ano, de 2013 a 2025, cai dentro da janela
+    doc = json.loads((monitor.Path(__file__).parents[1] / "data/series/br.focus.selic.ano0.json").read_text(encoding="utf-8"))
+    datas = [o[0] for o in doc["observacoes"]]
+    for ano in range(2013, 2026):
+        ultimo, volta = max(d for d in datas if d[:4] == str(ano)), min(d for d in datas if d > f"{ano}-12-31")
+        assert ultimo[5:] >= pausa["inicio"] and volta < f"{ano + 1}-{pausa['fim']}"
+        assert monitor.em_pausa_anual(pausa, ultimo, date.fromisoformat(volta), {"data_referencia": volta})

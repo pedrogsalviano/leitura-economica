@@ -62,6 +62,7 @@ horários em ISO 8601 com fuso. Números com ponto decimal.
 | `proxima_divulgacao` | Próxima data oficial de divulgação, quando há calendário para a série (IBGE, BEA, Focus); senão `null`. |
 | `historico` | Só aparece em séries que não têm histórico desde 2013 na fonte, explicando o porquê. |
 | `substituta` | Só em `catalogo.json`: série mostrada no lugar desta enquanto tiver dado mais novo (vértice de 10 anos da Anbima em branco → 9,5 anos). |
+| `pausa_anual` | Só em `catalogo.json`: a fonte interrompe a série todo fim de ano. Traz `inicio` e `fim` (MM-DD) e `referencia`, a série da mesma pesquisa que precisa estar em dia para a pausa valer. Hoje só `br.focus.selic.ano0` (após o último Copom do ano, até 15/01). |
 | `observacoes` | Lista `[data, valor]` em ordem crescente, sem datas repetidas. |
 
 ### Séries sem histórico desde 2013 (limite da fonte, verificado)
@@ -137,7 +138,8 @@ Cada série recebe uma `situacao`:
 | `rejeitada` | A validação reprovou o dado novo. O JSON anterior foi mantido. | sim |
 
 Além disso, qualquer série cuja `data_referencia` esteja mais velha que `max_atraso_dias` (padrão:
-diária 7, semanal 14, mensal 100, trimestral 200) recebe `desatualizada: true` e abre alerta.
+diária 7, semanal 14, mensal 100, trimestral 200) recebe `desatualizada: true` e abre alerta,
+salvo se estiver em `pausa_anual` ou com a `substituta` em dia.
 
 ## 8. Regras de validação (antes de gravar)
 

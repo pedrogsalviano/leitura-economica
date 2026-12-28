@@ -129,11 +129,21 @@ const TOLERANCIA_H = 30; // a coleta é diária (06:30): o dado novo pode levar 
  * Um dado está defasado quando (a) a divulgação seguinte já passou há mais de 30 h e a série não
  * foi atualizada depois dela, ou (b) a data de referência é mais velha que o limite da frequência.
  * Série com `substituta` em dia não conta: a fonte parou de publicar aquele vértice (mesma regra em
- * pipeline/monitor.py; mudar as duas juntas).
+ * pipeline/monitor.py; mudar as duas juntas). Série em `pausa_anual` (ex.: Focus da Selic do ano corrente
+ * após o último Copom) também não conta, enquanto a série de referência estiver em dia.
  * Devolve null (em dia) ou um texto curto com o motivo.
  */
+function emPausaAnual(meta, agora) {
+  const cat = estado.catalogo || {};
+  const pausa = meta.pausa_anual || (cat[meta.id] || {}).pausa_anual;
+  const ref = pausa && cat[pausa.referencia];
+  if (!ref || !ref.data_referencia || meta.data_referencia.slice(5) < pausa.inicio) return false;
+  const hoje = agora.toISOString().slice(0, 10);
+  if (hoje > `${Number(meta.data_referencia.slice(0, 4)) + 1}-${pausa.fim}`) return false;
+  return (new Date(hoje) - new Date(ref.data_referencia)) / 864e5 <= (ref.max_atraso_dias || 100);
+}
 export function defasagem(meta, agora = new Date()) {
-  if (!meta || !meta.data_referencia) return null;
+  if (!meta || !meta.data_referencia || emPausaAnual(meta, agora)) return null;
   if (meta.proxima_divulgacao) {
     const prox = new Date(meta.proxima_divulgacao);
     const horas = (agora - prox) / 36e5;

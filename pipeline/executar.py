@@ -24,6 +24,7 @@ from connectors.base import INICIO_HISTORICO, ErroFonte, Http, NaoPublicado, Sem
 
 from . import armazenamento as arm
 from . import calendario, catalogo, transformacoes, validacao
+from .monitor import em_pausa_anual
 
 log = logging.getLogger("riobrembo.pipeline")
 MARGEM_REVISAO = {"diaria": 15, "semanal": 35, "mensal": 400, "trimestral": 800, "anual": 1500}  # dias recarregados
@@ -96,6 +97,7 @@ def _processar(spec: dict, resultado, dados: Path, cal: dict, hoje: date, agora:
 
 
 def _conferir_atraso(dados: Path, hoje: date, status: dict, alertas: list) -> None:
+    catalogo_por_id = {s["id"]: s for s in catalogo.SERIES}
     for spec in catalogo.SERIES:
         reg = status.get(spec["id"])
         if not reg or not reg.get("data_referencia") or reg["situacao"] in ("sem_chave",):
@@ -105,6 +107,10 @@ def _conferir_atraso(dados: Path, hoje: date, status: dict, alertas: list) -> No
         sub = status.get(spec.get("substituta") or "", {}).get("data_referencia")
         if sub and (hoje - date.fromisoformat(sub)).days <= spec["max_atraso_dias"]:
             continue  # a fonte parou de publicar este vértice e a substituta está em dia
+        pausa = spec.get("pausa_anual")
+        if pausa and em_pausa_anual(pausa, reg["data_referencia"], hoje,
+                                    {**catalogo_por_id.get(pausa["referencia"], {}), **status.get(pausa["referencia"], {})}):
+            continue  # pausa conhecida de fim de ano, com a série de referência em dia
         if idade > spec["max_atraso_dias"]:
             reg["desatualizada"] = True
             alertas.append({"serie": spec["id"], "tipo": "desatualizada",
@@ -178,6 +184,8 @@ def _publicar_agregados(dados: Path, cal: dict, agora: str, status: dict, alerta
             leve["max_atraso_dias"] = spec["max_atraso_dias"]
             if spec.get("substituta"):
                 leve["substituta"] = spec["substituta"]
+            if spec.get("pausa_anual"):
+                leve["pausa_anual"] = spec["pausa_anual"]
             leves.append(leve)
     arm.gravar_json(dados / "catalogo.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora, "series": leves})
     arm.gravar_json(dados / "calendario.json", {"esquema": arm.VERSAO_ESQUEMA, "gerado_em": agora,
