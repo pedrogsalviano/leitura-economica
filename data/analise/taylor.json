@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.taylor",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-27T16:29:25+00:00",
+ "gerado_em": "2026-12-28T20:13:54+00:00",
  "nome": "Regra de Taylor",
  "data_referencia": "2026-12-01",
  "nota": "docs/metodologia/06-regra-de-taylor.md",
@@ -10,20 +10,20 @@
  "brasil": {
   "data_referencia": "2026-12-01",
   "selic_meta": 13.75,
-  "regra_mediana": 12.5212,
-  "regra_minima": 11.2806,
-  "regra_maxima": 13.8467,
-  "regra_suavizada": 13.5657,
+  "regra_mediana": 12.5257,
+  "regra_minima": 11.285,
+  "regra_maxima": 13.8511,
+  "regra_suavizada": 13.5663,
   "variantes_ultimo": {
-   "focus_longo_prazo|hp_pib": 12.3617,
-   "focus_longo_prazo|desemprego_okun": 12.6807,
-   "media_historica_ex_ante|hp_pib": 11.2806,
-   "media_historica_ex_ante|desemprego_okun": 11.5997,
-   "juro_real_10a_mercado|hp_pib": 13.5276,
-   "juro_real_10a_mercado|desemprego_okun": 13.8467
+   "focus_longo_prazo|hp_pib": 12.3661,
+   "focus_longo_prazo|desemprego_okun": 12.6852,
+   "media_historica_ex_ante|hp_pib": 11.285,
+   "media_historica_ex_ante|desemprego_okun": 11.6041,
+   "juro_real_10a_mercado|hp_pib": 13.5321,
+   "juro_real_10a_mercado|desemprego_okun": 13.8511
   },
   "insumos_ultimo": {
-   "expectativa_12m": 5.4903,
+   "expectativa_12m": 5.4932,
    "meta_12m": 3.0,
    "hiato_hp_pib": -1.2475,
    "hiato_desemprego": -0.6093,
@@ -31,7 +31,7 @@
    "neutro_focus": 6.25,
    "neutro_media_hist": 5.1689,
    "neutro_mercado_10a": 7.4159,
-   "juro_real_ex_ante": 7.8298
+   "juro_real_ex_ante": 7.8268
   },
   "serie": {
    "selic_meta": [
@@ -1379,7 +1379,7 @@
     ],
     [
      "2026-12-01",
-     12.52
+     12.53
     ]
    ],
    "regra_minima": [
@@ -2053,7 +2053,7 @@
     ],
     [
      "2026-12-01",
-     11.28
+     11.29
     ]
    ],
    "regra_maxima": [
@@ -4082,7 +4082,7 @@
   "hiato_okun": 0.7769,
   "u_estrela": 4.3884,
   "origem_u_estrela": "CBO (NROU, via FRED)",
-  "effr": 4.0371,
+  "effr": 4.0428,
   "variantes_ultimo": {
    "taylor1993_r0.5": 5.008,
    "balanced_r0.5": 5.3965,
