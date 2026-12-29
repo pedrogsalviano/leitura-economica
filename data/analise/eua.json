@@ -2,9 +2,9 @@
  "esquema": "1.0",
  "id": "analise.eua",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-28T20:13:59+00:00",
+ "gerado_em": "2026-12-29T17:28:38+00:00",
  "nome": "Estados Unidos (resumo)",
- "data_referencia": "2026-12-28",
+ "data_referencia": "2026-12-29",
  "nota": "docs/metodologia/09-eua.md",
  "metodo": "Ritmos anualizados sobre índices dessazonalizados do BLS/BEA; decomposição nominal = implícita + real (curvas par do Tesouro); compostos pelo mesmo método do Brasil.",
  "inflacao": [
@@ -5180,7 +5180,7 @@
   "ganho_hora_12m": 2.973
  },
  "juros_10a": {
-  "data_referencia": "2026-12-24",
+  "data_referencia": "2026-12-28",
   "base_fim_do_ano": "2025-12-31",
   "nominal_10a": 5.04,
   "real_10a": 2.87,
@@ -7172,6 +7172,10 @@
     [
      "2026-12-24",
      5.04
+    ],
+    [
+     "2026-12-28",
+     5.04
     ]
    ],
    "real": [
@@ -9154,6 +9158,10 @@
     [
      "2026-12-24",
      2.87
+    ],
+    [
+     "2026-12-28",
+     2.87
     ]
    ],
    "implicita": [
@@ -11135,6 +11143,10 @@
     ],
     [
      "2026-12-24",
+     2.17
+    ],
+    [
+     "2026-12-28",
      2.17
     ]
    ]

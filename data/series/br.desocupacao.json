@@ -12,13 +12,13 @@
  "licenca": "IBGE: uso livre com citacao da fonte",
  "verificacao_nome": "sidra",
  "derivada": false,
- "data_referencia": "2026-10-01",
- "ultimo_valor": 5.1,
- "valor_anterior": 5.2,
- "coletado_em": "2026-12-28T20:11:57+00:00",
- "atualizado_em": "2026-12-05T21:08:17+00:00",
- "proxima_divulgacao": "2026-12-29T09:00:00-03:00",
- "n_observacoes": 166,
+ "data_referencia": "2026-11-01",
+ "ultimo_valor": 5.0,
+ "valor_anterior": 5.1,
+ "coletado_em": "2026-12-29T17:26:14+00:00",
+ "atualizado_em": "2026-12-29T17:26:14+00:00",
+ "proxima_divulgacao": "2027-01-29T09:00:00-03:00",
+ "n_observacoes": 167,
  "observacoes": [
   ["2013-01-01", 7.2],
   ["2013-02-01", 7.8],
@@ -185,6 +185,7 @@
   ["2026-07-01", 5.3],
   ["2026-08-01", 5.3],
   ["2026-09-01", 5.2],
-  ["2026-10-01", 5.1]
+  ["2026-10-01", 5.1],
+  ["2026-11-01", 5.0]
  ]
 }

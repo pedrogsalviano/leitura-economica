@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.trabalho_fiscal",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-28T20:13:57+00:00",
+ "gerado_em": "2026-12-29T17:28:36+00:00",
  "data_referencia": "2026-10-01",
  "nome": "Custo do trabalho e dinâmica da dívida",
  "nota": "docs/metodologia/07-custo-do-trabalho.md; docs/metodologia/08-fiscal.md",
@@ -13,7 +13,7 @@
    "cut_nominal_12m": 8.096,
    "produtividade_12m": -0.0728,
    "rendimento_nominal_12m": 8.0696,
-   "rendimento_real_12m": 3.5724,
+   "rendimento_real_12m": 3.584,
    "produtividade_tendencia": -0.4537,
    "inflacao_implicita_trabalho": 8.5233
   },
@@ -804,43 +804,43 @@
     ],
     [
      "2024-04-01",
-     5.73
+     6.21
     ],
     [
      "2024-07-01",
-     3.61
+     4.08
     ],
     [
      "2024-10-01",
-     4.22
+     4.69
     ],
     [
      "2025-01-01",
-     3.93
+     4.39
     ],
     [
      "2025-04-01",
-     3.25
+     3.26
     ],
     [
      "2025-07-01",
-     3.94
+     3.92
     ],
     [
      "2025-10-01",
-     5.03
+     5.01
     ],
     [
      "2026-01-01",
-     5.53
+     5.5
     ],
     [
      "2026-04-01",
-     2.84
+     2.83
     ],
     [
      "2026-07-01",
-     3.57
+     3.58
     ]
    ],
    "produtividade_tendencia": [

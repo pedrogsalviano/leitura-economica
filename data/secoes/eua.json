@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "eua",
- "gerado_em": "2026-12-28T20:11:57+00:00",
+ "gerado_em": "2026-12-29T17:26:14+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -17,13 +17,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
-   "ultimo_valor": 4.46,
+   "data_referencia": "2026-12-28",
+   "ultimo_valor": 4.5,
    "valor_anterior": 4.46,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -14008,6 +14008,10 @@
     [
      "2026-12-24",
      4.46
+    ],
+    [
+     "2026-12-28",
+     4.5
     ]
    ]
   },
@@ -14025,13 +14029,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 4.85,
-   "valor_anterior": 4.86,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "valor_anterior": 4.85,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -28016,6 +28020,10 @@
     [
      "2026-12-24",
      4.85
+    ],
+    [
+     "2026-12-28",
+     4.85
     ]
    ]
   },
@@ -28033,13 +28041,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
-   "ultimo_valor": 4.86,
-   "valor_anterior": 4.87,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "data_referencia": "2026-12-28",
+   "ultimo_valor": 4.87,
+   "valor_anterior": 4.86,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -42024,6 +42032,10 @@
     [
      "2026-12-24",
      4.86
+    ],
+    [
+     "2026-12-28",
+     4.87
     ]
    ]
   },
@@ -42041,13 +42053,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 5.04,
-   "valor_anterior": 5.03,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "valor_anterior": 5.04,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -56032,6 +56044,10 @@
     [
      "2026-12-24",
      5.04
+    ],
+    [
+     "2026-12-28",
+     5.04
     ]
    ]
   },
@@ -56049,13 +56065,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
-   "ultimo_valor": 5.43,
-   "valor_anterior": 5.42,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "data_referencia": "2026-12-28",
+   "ultimo_valor": 5.44,
+   "valor_anterior": 5.43,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -70040,6 +70056,10 @@
     [
      "2026-12-24",
      5.43
+    ],
+    [
+     "2026-12-28",
+     5.44
     ]
    ]
   },
@@ -70057,13 +70077,13 @@
    "licenca": "Dominio publico (governo federal dos EUA)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 2.87,
-   "valor_anterior": 2.86,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "valor_anterior": 2.87,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -84048,6 +84068,10 @@
     [
      "2026-12-24",
      2.87
+    ],
+    [
+     "2026-12-28",
+     2.87
     ]
    ]
   },
@@ -84065,13 +84089,13 @@
    "licenca": "derivada das series de origem",
    "verificacao_nome": "derivada",
    "derivada": true,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 0.19,
-   "valor_anterior": 0.17,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "valor_anterior": 0.19,
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -98056,6 +98080,10 @@
     [
      "2026-12-24",
      0.19
+    ],
+    [
+     "2026-12-28",
+     0.19
     ]
    ]
   },
@@ -98073,13 +98101,13 @@
    "licenca": "derivada das series de origem",
    "verificacao_nome": "derivada",
    "derivada": true,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 2.17,
    "valor_anterior": 2.17,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-25T16:42:44+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3496,
+   "n_observacoes": 3497,
    "observacoes": [
     [
      "2013-01-02",
@@ -112064,6 +112092,10 @@
     [
      "2026-12-24",
      2.17
+    ],
+    [
+     "2026-12-28",
+     2.17
     ]
    ]
   },
@@ -112081,13 +112113,13 @@
    "licenca": "NY Fed: termos de uso",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 4.14,
    "valor_anterior": 4.14,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3511,
+   "n_observacoes": 3512,
    "observacoes": [
     [
      "2013-01-02",
@@ -126132,6 +126164,10 @@
     [
      "2026-12-24",
      4.14
+    ],
+    [
+     "2026-12-28",
+     4.14
     ]
    ]
   },
@@ -126149,13 +126185,13 @@
    "licenca": "NY Fed: termos de uso",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 4.0,
    "valor_anterior": 4.0,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3511,
+   "n_observacoes": 3512,
    "observacoes": [
     [
      "2013-01-02",
@@ -140199,6 +140235,10 @@
     ],
     [
      "2026-12-24",
+     4.0
+    ],
+    [
+     "2026-12-28",
      4.0
     ]
    ]
@@ -140217,13 +140257,13 @@
    "licenca": "NY Fed: termos de uso",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-24",
+   "data_referencia": "2026-12-28",
    "ultimo_valor": 4.25,
    "valor_anterior": 4.25,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
-   "atualizado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "atualizado_em": "2026-12-29T17:26:14+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3511,
+   "n_observacoes": 3512,
    "observacoes": [
     [
      "2013-01-02",
@@ -154267,6 +154307,10 @@
     ],
     [
      "2026-12-24",
+     4.25
+    ],
+    [
+     "2026-12-28",
      4.25
     ]
    ]
@@ -154288,7 +154332,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 159209.0,
    "valor_anterior": 159215.0,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 167,
@@ -154980,7 +155024,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 4.0,
    "valor_anterior": 4.1,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -155668,7 +155712,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 61.8,
    "valor_anterior": 61.9,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -156356,7 +156400,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 38.1,
    "valor_anterior": 38.02,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 167,
@@ -157048,7 +157092,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 337.196,
    "valor_anterior": 337.476,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -157736,7 +157780,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 340.732,
    "valor_anterior": 339.9,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -158424,7 +158468,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": -6.0,
    "valor_anterior": 144.0,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 166,
@@ -159112,7 +159156,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 3.7325,
    "valor_anterior": 3.7173,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 153,
@@ -159748,7 +159792,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 2.9268,
    "valor_anterior": 2.5658,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 153,
@@ -160384,7 +160428,7 @@
    "data_referencia": "2026-07-01",
    "ultimo_valor": 4.3,
    "valor_anterior": 2.2,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-05T21:08:17+00:00",
    "proxima_divulgacao": "2027-01-28T10:30:00-03:00",
    "n_observacoes": 55,
@@ -160628,7 +160672,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 132.847,
    "valor_anterior": 132.773,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-23T16:45:28+00:00",
    "proxima_divulgacao": "2027-01-28T10:30:00-03:00",
    "n_observacoes": 167,
@@ -161320,7 +161364,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 131.71,
    "valor_anterior": 131.387,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-23T16:45:28+00:00",
    "proxima_divulgacao": "2027-01-28T10:30:00-03:00",
    "n_observacoes": 167,
@@ -162012,7 +162056,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 3.7502,
    "valor_anterior": 3.8994,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-23T16:45:28+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 155,
@@ -162656,7 +162700,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 3.4131,
    "valor_anterior": 3.3201,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-23T16:45:28+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 155,
@@ -163300,7 +163344,7 @@
    "data_referencia": "2026-10-01",
    "ultimo_valor": 0.7758,
    "valor_anterior": 3.2721,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-23T19:10:35+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 56,
@@ -163548,7 +163592,7 @@
    "data_referencia": "2026-11-01",
    "ultimo_valor": 3.489596768,
    "valor_anterior": 3.6649805553,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 167,
@@ -164240,7 +164284,7 @@
    "data_referencia": "2026-12-01",
    "ultimo_valor": 2.70436429,
    "valor_anterior": 2.66421053,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 168,
@@ -164936,7 +164980,7 @@
    "data_referencia": "2026-10-01",
    "ultimo_valor": 4.38842541458118,
    "valor_anterior": 4.39237196512007,
-   "coletado_em": "2026-12-28T20:11:57+00:00",
+   "coletado_em": "2026-12-29T17:26:14+00:00",
    "atualizado_em": "2026-12-06T17:04:44+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 56,

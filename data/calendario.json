@@ -1,20 +1,7 @@
 {
  "esquema": "1.0",
- "gerado_em": "2026-12-28T20:11:57+00:00",
+ "gerado_em": "2026-12-29T17:26:14+00:00",
  "eventos": [
-  {
-   "quando": "2026-12-29T09:00:00-03:00",
-   "origem": "ibge",
-   "evento": "Divulgação mensal",
-   "series": [
-    "br.desocupacao",
-    "br.rendimento.real",
-    "br.pnad.ocupados",
-    "br.rendimento.nominal",
-    "br.massa.nominal",
-    "br.massa.real"
-   ]
-  },
   {
    "quando": "2027-01-04T08:25:00-03:00",
    "origem": "regra",
