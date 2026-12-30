@@ -2,8 +2,8 @@
  "esquema": "1.0",
  "id": "analise.trabalho_fiscal",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-29T17:28:36+00:00",
- "data_referencia": "2026-10-01",
+ "gerado_em": "2026-12-30T17:12:52+00:00",
+ "data_referencia": "2026-11-01",
  "nome": "Custo do trabalho e dinâmica da dívida",
  "nota": "docs/metodologia/07-custo-do-trabalho.md; docs/metodologia/08-fiscal.md",
  "metodo": "CUT e produtividade com PNAD Contínua e PIB (IBGE); dívida: decomposição contábil e projeção com medianas do Focus.",
@@ -1170,18 +1170,18 @@
   }
  },
  "divida": {
-  "data_referencia": "2026-10-01",
+  "data_referencia": "2026-11-01",
   "ultimo": {
-   "d": 83.28,
-   "variacao_12m": 5.39,
-   "juros": 8.98,
-   "primario_deficit": 0.4,
-   "efeito_crescimento": -5.0485,
-   "residuo": 1.0585,
-   "taxa_implicita": 11.5291,
-   "primario_estabilizador": 3.5813,
-   "crescimento_pib_nominal_12m": 6.9308,
-   "superavit_primario_12m": -0.4
+   "d": 83.61,
+   "variacao_12m": 5.11,
+   "juros": 9.03,
+   "primario_deficit": 0.38,
+   "efeito_crescimento": -5.09,
+   "residuo": 0.79,
+   "taxa_implicita": 11.5032,
+   "primario_estabilizador": 3.5729,
+   "crescimento_pib_nominal_12m": 6.9336,
+   "superavit_primario_12m": -0.38
   },
   "serie": {
    "d": [
@@ -1848,6 +1848,10 @@
     [
      "2026-10-01",
      83.28
+    ],
+    [
+     "2026-11-01",
+     83.61
     ]
    ],
    "variacao_12m": [
@@ -2466,6 +2470,10 @@
     [
      "2026-10-01",
      5.39
+    ],
+    [
+     "2026-11-01",
+     5.11
     ]
    ],
    "juros": [
@@ -3132,6 +3140,10 @@
     [
      "2026-10-01",
      8.98
+    ],
+    [
+     "2026-11-01",
+     9.03
     ]
    ],
    "primario_deficit": [
@@ -3798,6 +3810,10 @@
     [
      "2026-10-01",
      0.4
+    ],
+    [
+     "2026-11-01",
+     0.38
     ]
    ],
    "efeito_crescimento": [
@@ -4416,6 +4432,10 @@
     [
      "2026-10-01",
      -5.05
+    ],
+    [
+     "2026-11-01",
+     -5.09
     ]
    ],
    "residuo": [
@@ -5034,6 +5054,10 @@
     [
      "2026-10-01",
      1.06
+    ],
+    [
+     "2026-11-01",
+     0.79
     ]
    ],
    "primario_estabilizador": [
@@ -5652,6 +5676,10 @@
     [
      "2026-10-01",
      3.58
+    ],
+    [
+     "2026-11-01",
+     3.57
     ]
    ]
   }
@@ -5663,10 +5691,10 @@
    {
     "ano": 2026,
     "dbgg_projetada": 84.0683,
-    "dbgg_projetada_custo_implicito": 81.9889,
+    "dbgg_projetada_custo_implicito": 81.97,
     "dbgg_focus": 83.7001,
     "selic_media": 14.375,
-    "custo_implicito": 11.5291,
+    "custo_implicito": 11.5032,
     "pib_nominal": 6.973,
     "superavit_focus": -0.5,
     "superavit_estabilizador": 5.8171
@@ -5674,10 +5702,10 @@
    {
     "ano": 2027,
     "dbgg_projetada": 90.0063,
-    "dbgg_projetada_custo_implicito": 86.4541,
+    "dbgg_projetada_custo_implicito": 86.4142,
     "dbgg_focus": 88.0541,
     "selic_media": 13.25,
-    "custo_implicito": 11.5291,
+    "custo_implicito": 11.5032,
     "pib_nominal": 6.0141,
     "superavit_focus": -0.2,
     "superavit_estabilizador": 6.1433
@@ -5685,10 +5713,10 @@
    {
     "ano": 2028,
     "dbgg_projetada": 95.3348,
-    "dbgg_projetada_custo_implicito": 91.2944,
+    "dbgg_projetada_custo_implicito": 91.2312,
     "dbgg_focus": 91.896,
     "selic_media": 11.875,
-    "custo_implicito": 11.5291,
+    "custo_implicito": 11.5032,
     "pib_nominal": 5.7607,
     "superavit_focus": -0.125,
     "superavit_estabilizador": 5.5115
@@ -5696,10 +5724,10 @@
    {
     "ano": 2029,
     "dbgg_projetada": 99.5501,
-    "dbgg_projetada_custo_implicito": 96.0001,
+    "dbgg_projetada_custo_implicito": 95.9113,
     "dbgg_focus": 94.2,
     "selic_media": 10.75,
-    "custo_implicito": 11.5291,
+    "custo_implicito": 11.5032,
     "pib_nominal": 6.0124,
     "superavit_focus": 0.0451,
     "superavit_estabilizador": 4.4488
@@ -5707,10 +5735,10 @@
    {
     "ano": 2030,
     "dbgg_projetada": 103.3132,
-    "dbgg_projetada_custo_implicito": 100.78,
+    "dbgg_projetada_custo_implicito": 100.6631,
     "dbgg_focus": 97.1,
     "selic_media": 10.25,
-    "custo_implicito": 11.5291,
+    "custo_implicito": 11.5032,
     "pib_nominal": 6.029,
     "superavit_focus": 0.2,
     "superavit_estabilizador": 4.1129

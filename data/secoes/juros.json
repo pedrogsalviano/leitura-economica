@@ -1,7 +1,7 @@
 {
  "esquema": "1.0",
  "secao": "juros",
- "gerado_em": "2026-12-29T17:26:14+00:00",
+ "gerado_em": "2026-12-30T17:10:42+00:00",
  "series": [
   {
    "esquema": "1.0",
@@ -17,13 +17,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "catalogo_bcb",
    "derivada": false,
-   "data_referencia": "2026-12-29",
+   "data_referencia": "2026-12-30",
    "ultimo_valor": 13.75,
    "valor_anterior": 13.75,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 5111,
+   "n_observacoes": 5112,
    "observacoes": [
     [
      "2013-01-01",
@@ -20468,6 +20468,10 @@
     [
      "2026-12-29",
      13.75
+    ],
+    [
+     "2026-12-30",
+     13.75
     ]
    ]
   },
@@ -20485,13 +20489,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "catalogo_bcb",
    "derivada": false,
-   "data_referencia": "2026-12-28",
+   "data_referencia": "2026-12-29",
    "ultimo_valor": 0.050788,
    "valor_anterior": 0.050788,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3512,
+   "n_observacoes": 3513,
    "observacoes": [
     [
      "2013-01-02",
@@ -34540,6 +34544,10 @@
     [
      "2026-12-28",
      0.050788
+    ],
+    [
+     "2026-12-29",
+     0.050788
     ]
    ]
   },
@@ -34557,13 +34565,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "conferencia_cruzada",
    "derivada": false,
-   "data_referencia": "2026-12-28",
+   "data_referencia": "2026-12-29",
    "ultimo_valor": 13.65,
    "valor_anterior": 13.65,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3512,
+   "n_observacoes": 3513,
    "observacoes": [
     [
      "2013-01-02",
@@ -48612,6 +48620,10 @@
     [
      "2026-12-28",
      13.65
+    ],
+    [
+     "2026-12-29",
+     13.65
     ]
    ]
   },
@@ -48629,13 +48641,13 @@
    "licenca": "ODbL (dados abertos do BCB)",
    "verificacao_nome": "catalogo_bcb",
    "derivada": false,
-   "data_referencia": "2026-12-28",
+   "data_referencia": "2026-12-29",
    "ultimo_valor": 13.65,
    "valor_anterior": 13.65,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3512,
+   "n_observacoes": 3513,
    "observacoes": [
     [
      "2013-01-02",
@@ -62684,6 +62696,10 @@
     [
      "2026-12-28",
      13.65
+    ],
+    [
+     "2026-12-29",
+     13.65
     ]
    ]
   },
@@ -62702,13 +62718,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 13.4037,
-   "valor_anterior": 13.4122,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 13.3586,
+   "valor_anterior": 13.4037,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -62793,6 +62809,10 @@
     [
      "2026-12-28",
      13.4037
+    ],
+    [
+     "2026-12-29",
+     13.3586
     ]
    ]
   },
@@ -62811,13 +62831,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 13.418,
-   "valor_anterior": 13.4243,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 13.3626,
+   "valor_anterior": 13.418,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -62902,6 +62922,10 @@
     [
      "2026-12-28",
      13.418
+    ],
+    [
+     "2026-12-29",
+     13.3626
     ]
    ]
   },
@@ -62920,13 +62944,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 13.8745,
-   "valor_anterior": 13.8615,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 13.8636,
+   "valor_anterior": 13.8745,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63011,6 +63035,10 @@
     [
      "2026-12-28",
      13.8745
+    ],
+    [
+     "2026-12-29",
+     13.8636
     ]
    ]
   },
@@ -63032,7 +63060,7 @@
    "data_referencia": "2026-12-10",
    "ultimo_valor": 14.6749,
    "valor_anterior": 14.6796,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 10,
@@ -63094,13 +63122,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 5.4139,
-   "valor_anterior": 5.496,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 5.423,
+   "valor_anterior": 5.4139,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63185,6 +63213,10 @@
     [
      "2026-12-28",
      5.4139
+    ],
+    [
+     "2026-12-29",
+     5.423
     ]
    ]
   },
@@ -63203,13 +63235,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 6.8098,
-   "valor_anterior": 6.816,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 6.7958,
+   "valor_anterior": 6.8098,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63294,6 +63326,10 @@
     [
      "2026-12-28",
      6.8098
+    ],
+    [
+     "2026-12-29",
+     6.7958
     ]
    ]
   },
@@ -63312,13 +63348,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 7.355,
-   "valor_anterior": 7.3056,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 7.3425,
+   "valor_anterior": 7.355,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63403,6 +63439,10 @@
     [
      "2026-12-28",
      7.355
+    ],
+    [
+     "2026-12-29",
+     7.3425
     ]
    ]
   },
@@ -63421,13 +63461,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 7.3912,
-   "valor_anterior": 7.3292,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 7.4003,
+   "valor_anterior": 7.3912,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63512,6 +63552,10 @@
     [
      "2026-12-28",
      7.3912
+    ],
+    [
+     "2026-12-29",
+     7.4003
     ]
    ]
   },
@@ -63530,13 +63574,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 7.5794,
-   "valor_anterior": 7.5037,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 7.5273,
+   "valor_anterior": 7.5794,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63621,6 +63665,10 @@
     [
      "2026-12-28",
      7.5794
+    ],
+    [
+     "2026-12-29",
+     7.5273
     ]
    ]
   },
@@ -63639,13 +63687,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 6.1868,
-   "valor_anterior": 6.1866,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 6.1489,
+   "valor_anterior": 6.1868,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63730,6 +63778,10 @@
     [
      "2026-12-28",
      6.1868
+    ],
+    [
+     "2026-12-29",
+     6.1489
     ]
    ]
   },
@@ -63748,13 +63800,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir da primeira coleta (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 6.0728,
-   "valor_anterior": 6.1095,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 6.075,
+   "valor_anterior": 6.0728,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 21,
+   "n_observacoes": 22,
    "observacoes": [
     [
      "2026-11-27",
@@ -63839,6 +63891,10 @@
     [
      "2026-12-28",
      6.0728
+    ],
+    [
+     "2026-12-29",
+     6.075
     ]
    ]
   },
@@ -63860,7 +63916,7 @@
    "data_referencia": "2026-12-10",
    "ultimo_valor": 6.7693,
    "valor_anterior": 6.7801,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 10,
@@ -63922,13 +63978,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir de 16/12/2026 (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 14.0715,
-   "valor_anterior": 14.0507,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 13.9899,
+   "valor_anterior": 14.0715,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 8,
+   "n_observacoes": 9,
    "observacoes": [
     [
      "2026-12-16",
@@ -63961,6 +64017,10 @@
     [
      "2026-12-28",
      14.0715
+    ],
+    [
+     "2026-12-29",
+     13.9899
     ]
    ]
   },
@@ -63979,13 +64039,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "a partir de 16/12/2026 (a fonte guarda ~5 dias uteis)",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 6.2171,
-   "valor_anterior": 6.2587,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 6.1326,
+   "valor_anterior": 6.2171,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 8,
+   "n_observacoes": 9,
    "observacoes": [
     [
      "2026-12-16",
@@ -64018,6 +64078,10 @@
     [
      "2026-12-28",
      6.2171
+    ],
+    [
+     "2026-12-29",
+     6.1326
     ]
    ]
   },
@@ -64038,7 +64102,7 @@
    "data_referencia": "2026-12-10",
    "ultimo_valor": 0.7871,
    "valor_anterior": 0.7749,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
    "atualizado_em": "2026-12-11T02:46:24+00:00",
    "proxima_divulgacao": null,
    "n_observacoes": 10,
@@ -64099,13 +64163,13 @@
    "licenca": "derivada das series de origem",
    "verificacao_nome": "derivada",
    "derivada": true,
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 0.6535,
-   "valor_anterior": 0.6264,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 0.6273,
+   "valor_anterior": 0.6535,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 8,
+   "n_observacoes": 9,
    "observacoes": [
     [
      "2026-12-16",
@@ -64138,6 +64202,10 @@
     [
      "2026-12-28",
      0.6535
+    ],
+    [
+     "2026-12-29",
+     0.6273
     ]
    ]
   },
@@ -64155,13 +64223,13 @@
    "licenca": "ODbL (Tesouro Transparente)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 7.33,
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 7.39,
    "valor_anterior": 7.33,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3487,
+   "n_observacoes": 3488,
    "observacoes": [
     [
      "2013-01-02",
@@ -78110,6 +78178,10 @@
     [
      "2026-12-28",
      7.33
+    ],
+    [
+     "2026-12-29",
+     7.39
     ]
    ]
   },
@@ -78127,13 +78199,13 @@
    "licenca": "ODbL (Tesouro Transparente)",
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 7.23,
-   "valor_anterior": 7.19,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 7.29,
+   "valor_anterior": 7.23,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 3487,
+   "n_observacoes": 3488,
    "observacoes": [
     [
      "2013-01-02",
@@ -92082,6 +92154,10 @@
     [
      "2026-12-28",
      7.23
+    ],
+    [
+     "2026-12-29",
+     7.29
     ]
    ]
   },
@@ -92100,13 +92176,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "titulo ofertado desde fev/2020",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 13.67,
-   "valor_anterior": 13.65,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 13.75,
+   "valor_anterior": 13.67,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 1713,
+   "n_observacoes": 1714,
    "observacoes": [
     [
      "2020-02-10",
@@ -98959,6 +99035,10 @@
     [
      "2026-12-28",
      13.67
+    ],
+    [
+     "2026-12-29",
+     13.75
     ]
    ]
   },
@@ -98977,13 +99057,13 @@
    "verificacao_nome": "arquivo_oficial",
    "derivada": false,
    "historico": "titulo ofertado desde fev/2026",
-   "data_referencia": "2026-12-28",
-   "ultimo_valor": 13.99,
-   "valor_anterior": 13.91,
-   "coletado_em": "2026-12-29T17:26:14+00:00",
-   "atualizado_em": "2026-12-29T17:26:14+00:00",
+   "data_referencia": "2026-12-29",
+   "ultimo_valor": 14.04,
+   "valor_anterior": 13.99,
+   "coletado_em": "2026-12-30T17:10:42+00:00",
+   "atualizado_em": "2026-12-30T17:10:42+00:00",
    "proxima_divulgacao": null,
-   "n_observacoes": 224,
+   "n_observacoes": 225,
    "observacoes": [
     [
      "2026-02-02",
@@ -99880,6 +99960,10 @@
     [
      "2026-12-28",
      13.99
+    ],
+    [
+     "2026-12-29",
+     14.04
     ]
    ]
   }
