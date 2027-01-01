@@ -2,7 +2,7 @@
  "esquema": "1.0",
  "id": "analise.taylor",
  "rio_brembo_original": true,
- "gerado_em": "2026-12-31T17:25:34+00:00",
+ "gerado_em": "2027-01-01T17:41:22+00:00",
  "nome": "Regra de Taylor",
  "data_referencia": "2026-12-01",
  "nota": "docs/metodologia/06-regra-de-taylor.md",
@@ -19,7 +19,7 @@
    "focus_longo_prazo|desemprego_okun": 12.6852,
    "media_historica_ex_ante|hp_pib": 11.285,
    "media_historica_ex_ante|desemprego_okun": 11.6041,
-   "juro_real_10a_mercado|hp_pib": 13.5368,
+   "juro_real_10a_mercado|hp_pib": 13.5369,
    "juro_real_10a_mercado|desemprego_okun": 13.8559
   },
   "insumos_ultimo": {
@@ -30,7 +30,7 @@
    "coef_okun_estimado": -0.9957,
    "neutro_focus": 6.25,
    "neutro_media_hist": 5.1689,
-   "neutro_mercado_10a": 7.4207,
+   "neutro_mercado_10a": 7.4208,
    "juro_real_ex_ante": 7.8268
   },
   "serie": {
